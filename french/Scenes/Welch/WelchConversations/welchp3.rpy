@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:14
 translate french welchp3_2afd835a:
@@ -16,7 +16,7 @@ translate french welchp3_efac1d79:
 translate french welchp3_114eb40f:
 
     # sst "Before I knew who {i}I{/i} really was."
-    sst "Avant que je sache qui {i}je{/i} suis vraiment."
+    sst "Avant que je sache qui {i}moi{/i}, j'étais vraiment."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:19
 translate french welchp3_3b2551fd:
@@ -34,7 +34,7 @@ translate french welchp3_ceb73f99:
 translate french welchp3_86448b59:
 
     # sst "And he was the type of man who was attracted to that type of woman."
-    sst "Et c'était le genre d'homme qui était attiré par ce genre de femme."
+    sst "Et c'était le genre d'homme attiré par ce genre de femme."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:23
 translate french welchp3_e03890c3:
@@ -76,7 +76,7 @@ translate french welchp3_046cc9dc:
 translate french welchp3_f4ff49aa:
 
     # pc "I'm so sorry."
-    pc "Je suis vraiment désolée."
+    pc "Je suis vraiment désolé."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:32
 translate french welchp3_fb4b2a44:
@@ -94,7 +94,7 @@ translate french welchp3_45b6cd5e:
 translate french welchp3_36f70b84:
 
     # sst "She's such a good friend. I'm so lucky that I had her."
-    sst "C'est une si bonne amie. J'ai tellement de chance de l'avoir eue."
+    sst "C'est une si bonne amie. J'ai eu tellement de chance de l'avoir à mes côtés."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:36
 translate french welchp3_b151b7a2:
@@ -106,7 +106,7 @@ translate french welchp3_b151b7a2:
 translate french welchp3_3ad6d20f:
 
     # sst "I think he's working for some tech company in California now."
-    sst "Je crois qu'il travaille pour une entreprise de technologie en Californie maintenant."
+    sst "Je crois qu'il travaille pour une boîte de tech en Californie maintenant."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:38
 translate french welchp3_e70c1557:
@@ -124,7 +124,7 @@ translate french welchp3_8ed71562:
 translate french welchp3_1276a89f:
 
     # sst "He was always so scared of Flora. And eventually, he became scared of me too."
-    sst "Il a toujours eu tellement peur de Flora. Et au final, il a fini par avoir peur de moi aussi."
+    sst "Il a toujours eu tellement peur de Flora. Et il a fini par avoir peur de moi aussi."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:42
 translate french welchp3_a743359b:
@@ -136,7 +136,7 @@ translate french welchp3_a743359b:
 translate french welchp3_32233872:
 
     # pc "Well I'm happy that you got away from all of that."
-    pc "Eh bien, je suis contente que tu aies pu t'en sortir."
+    pc "Eh bien, je suis content que tu aies pu t'en sortir."
 
 # game/Scenes/Welch/WelchConversations/welchp3.rpy:45
 translate french welchp3_c3a3d08a:
