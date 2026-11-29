@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs8.rpy:15
 translate french welchs8_a889a508:
@@ -28,7 +28,7 @@ translate french welchs8_dc469cd1:
 translate french welchs8_c8e18e28:
 
     # sst "I'm also not sure that this is a world that I want to bring a child into."
-    sst "Je ne suis pas sûre non plus que ce soit un monde dans lequel j’ai envie de mettre un enfant au monde."
+    sst "Je ne suis pas sûre non plus d’avoir envie de faire naître un enfant dans ce monde."
 
 # game/Scenes/Welch/WelchConversations/welchs8.rpy:22
 translate french welchs8_c8bb59a4:
@@ -64,7 +64,7 @@ translate french welchs8_5ec40255:
 translate french welchs8_d677489f:
 
     # sst "Maybe I'll adopt one day."
-    sst "Peut-être que j’en adopterai un un jour."
+    sst "Peut-être que j’adopterai, un jour."
 
 # game/Scenes/Welch/WelchConversations/welchs8.rpy:30
 translate french welchs8_ac2a9aa3:
@@ -76,5 +76,5 @@ translate french welchs8_ac2a9aa3:
 translate french welchs8_99eafc37:
 
     # pc "I guess so."
-    pc "Je suppose que oui."
+    pc "Sans doute."
 
