@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchpersonal.rpy:5
     old "Have you ever been with another student?"
-    new "Tu as déjà été avec un autre étudiant ?"
+    new "Tu es déjà sortie avec un autre étudiant ?"
 
     # game/Scenes/Welch/WelchConversations/welchpersonal.rpy:7
     old "What happened with your ex-husband?"
@@ -16,5 +16,5 @@ translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchpersonal.rpy:11
     old "Where's the weirdest place you've had sex?"
-    new "C'est où l'endroit le plus bizarre où tu as fait l'amour ?"
+    new "Quel est l'endroit le plus bizarre où tu as fait l'amour ?"
 
