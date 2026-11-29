@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchDates/welchpitdate.rpy:6
 translate french welchpitdatesetup_38ac03d4:
@@ -22,7 +22,7 @@ translate french welchpitdatesetup_83aa2ea0:
 translate french welchpit_5c7c43bf:
 
     # "I pick her up and we drive out to the bar together."
-    "Je passe la prendre et on roule ensemble jusqu’au bar."
+    "Je passe la prendre et on va au bar ensemble."
 
 # game/Scenes/Welch/WelchDates/welchpitdate.rpy:21
 translate french welchpit_b49549d0:
@@ -64,7 +64,7 @@ translate french welchpit_47ec2b31:
 translate french welchpit_593efb93:
 
     # sst "If I drink any more, I might not be awake for it. And I want to be awake for it."
-    sst "Si je bois encore, je risque de ne pas être réveillée pour ça. Et je veux être réveillée pour ça."
+    sst "Si je bois encore, je risque de m’endormir avant. Et je veux être bien réveillée."
 
 # game/Scenes/Welch/WelchDates/welchpitdate.rpy:44
 translate french welchpit_87397c24:
