@@ -1,22 +1,22 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:16
 translate french welchq1_90a40ec2:
 
     # sst "So, I was wondering... why are you in freshman classes as a senior?"
-    sst "Alors, je me demandais... pourquoi tu es en cours de première année alors que tu es en dernière année ?"
+    sst "Alors, je me demandais... pourquoi tu suis des cours de première année alors que tu es en dernière année ?"
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:17
 translate french welchq1_b0d4142b:
 
     # sst "Did you wait to do your basics at the end or something? I didn't think they would even let you do that."
-    sst "Tu as attendu pour faire tes cours de base à la fin ou quoi ? Je pensais pas qu'ils te laisseraient faire ça."
+    sst "Tu as attendu la fin pour faire tes cours de base, ou quoi ? Je ne pensais même pas qu'ils autorisaient ça."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:18
 translate french welchq1_2c8e0198:
 
     # pc "Sort of. I went to school in Brazil for the last three years."
-    pc "En quelque sorte. J’ai étudié au Brésil ces trois dernières années."
+    pc "En quelque sorte. J’ai fait mes études au Brésil ces trois dernières années."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:20
 translate french welchq1_8add5b68:
@@ -40,19 +40,19 @@ translate french welchq1_f1031ec0:
 translate french welchq1_2101f83b:
 
     # pc "It was okay."
-    pc "C’était pas mal."
+    pc "C’était sympa, sans plus."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:25
 translate french welchq1_a8c03e38:
 
     # pc "I mostly went to get away from my dad."
-    pc "J’y suis surtout allée pour m’éloigner de mon père."
+    pc "J’y suis surtout allé pour m’éloigner de mon Papa."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:26
 translate french welchq1_491bbf21:
 
     # pc "Then I came back because he went missing."
-    pc "Et puis je suis revenue parce qu’il a disparu."
+    pc "Et puis je suis revenu parce qu’il a disparu."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:27
 translate french welchq1_7d1ce916:
@@ -76,7 +76,7 @@ translate french welchq1_cd80a08e:
 translate french welchq1_5e522282:
 
     # sst "Oh shit. I think I've seen posters up of him now that I think about it."
-    sst "Oh merde. Je crois que j’ai vu des affiches de lui, maintenant que j’y pense."
+    sst "Oh merde. Je crois que j’ai vu des affiches avec sa photo, maintenant que j’y pense."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:31
 translate french welchq1_b92afc22:
@@ -94,7 +94,7 @@ translate french welchq1_c417e350:
 translate french welchq1_99556521:
 
     # sst "Fuck, I'm sorry honey. That's awful."
-    sst "Merde, je suis désolée, ma chérie. C’est horrible."
+    sst "Merde, je suis désolée, mon chéri. C’est horrible."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:35
 translate french welchq1_795ad0a8:
@@ -118,7 +118,7 @@ translate french welchq1_d331fa89:
 translate french welchq1_562f2c69:
 
     # pc "Thanks, Ms. Welch. I will."
-    pc "Merci, Mme Welch. Je le ferai."
+    pc "Merci, madame Welch. Je n'y manquerai pas."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:40
 translate french welchq1_7fdffe26:
@@ -130,13 +130,13 @@ translate french welchq1_7fdffe26:
 translate french welchq1_37d515c7:
 
     # pc "Oh, right. Sorry."
-    pc "Oh, c'est vrai. Désolée."
+    pc "Oh, c'est vrai. Désolé."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:42
 translate french welchq1_d46d6d96:
 
     # sst "It's okay, baby."
-    sst "C'est bon, ma chérie."
+    sst "C'est rien, mon chéri."
 
 # game/Scenes/Welch/WelchConversations/welchq1.rpy:44
 translate french welchq1_9023eaec:
