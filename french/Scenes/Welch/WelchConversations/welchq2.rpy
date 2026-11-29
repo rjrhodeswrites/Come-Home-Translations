@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:12
 translate french welchq2_bc07cffa:
 
     # sst "Hey, so I was wondering..."
-    sst "Hé, je me demandais..."
+    sst "Dis, je me demandais..."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:13
 translate french welchq2_a2e56972:
@@ -40,7 +40,7 @@ translate french welchq2_43da215f:
 translate french welchq2_92373e8a:
 
     # pc "I don't know..."
-    pc "Je sais pas..."
+    pc "Je ne sais pas..."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:23
 translate french welchq2_f2af809a:
@@ -58,7 +58,7 @@ translate french welchq2_e271548a:
 translate french welchq2_6e7ec2ed:
 
     # sst "You'd be balls deep before the end of the night, for sure."
-    sst "Tu serais à fond avant la fin de la soirée, c'est sûr."
+    sst "Tu serais au fond de moi avant la fin de la soirée, c'est sûr."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:29
 translate french welchq2_98f51b63:
@@ -70,13 +70,13 @@ translate french welchq2_98f51b63:
 translate french welchq2_7d4ad79c:
 
     # sst "No? They just fall into your lap at school, huh?"
-    sst "Ah bon ? Elles te tombent juste toutes dans les bras à l'école, hein ?"
+    sst "Ah bon ? Elles te tombent toutes dans les bras en cours, c'est ça ?"
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:31
 translate french welchq2_4afcedd5:
 
     # pc "At school. At the park. At cafés. On the side of the road. You know how it goes."
-    pc "À l'école. Au parc. Dans les cafés. Au bord de la route. Tu sais comment ça se passe."
+    pc "En cours. Au parc. Dans les cafés. Au bord de la route. Tu sais ce que c'est."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:33
 translate french welchq2_b81dafc1:
@@ -88,7 +88,7 @@ translate french welchq2_b81dafc1:
 translate french welchq2_32ac92f9:
 
     # pc "Hey, we can't all have toned bodies, perfect hair, and a huge dick, but somebody has to do it."
-    pc "Hé, on ne peut pas tous avoir un corps sculpté, des cheveux parfaits et une énorme bite, mais quelqu'un doit bien le faire."
+    pc "Hé, on ne peut pas tous avoir un corps sculpté, des cheveux parfaits et une énorme bite, mais il en faut bien un et autant que ce soit moi."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:35
 translate french welchq2_887258a4:
@@ -118,7 +118,7 @@ translate french welchq2_c06a4624:
 translate french welchq2_c65e1af8:
 
     # pc "Wow, really?"
-    pc "Wow, vraiment ?"
+    pc "Ouah, vraiment ?"
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:43
 translate french welchq2_8ee8f19e:
@@ -136,19 +136,19 @@ translate french welchq2_22ba9a22:
 translate french welchq2_f5e1f9f4:
 
     # sst "And a couple of drinks later, I'd be choking on your cock in the car."
-    sst "Et après quelques verres, je me serais étouffée avec ta bite dans la voiture."
+    sst "Et après quelques verres, je m'étoufferais avec ta bite dans la voiture."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:47
 translate french welchq2_56cf1a1c:
 
     # pc "Sounds like a good night."
-    pc "Ça a l'air d'être une bonne soirée."
+    pc "Ça promet une belle soirée."
 
 # game/Scenes/Welch/WelchConversations/welchq2.rpy:48
 translate french welchq2_606ce672:
 
     # sst "You better believe it."
-    sst "Tu peux le croire."
+    sst "Tu peux en être sûr."
 
 translate french strings:
 
