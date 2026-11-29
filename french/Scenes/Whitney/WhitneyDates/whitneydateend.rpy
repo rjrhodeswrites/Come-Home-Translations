@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Whitney/WhitneyDates/whitneydateend.rpy:3
 translate french whitneydateend_5d3b4f3f:
 
     # wt "Do you... want to come back to my place for a bit? To spend some time with me?"
-    wt "Tu... veux venir chez moi un petit moment ? Pour passer un peu de temps avec moi ?"
+    wt "Voudrais-tu... venir chez moi un moment ? Passer un peu de temps avec moi ?"
 
 # game/Scenes/Whitney/WhitneyDates/whitneydateend.rpy:6
 translate french whitneydateend_72df6614:
@@ -16,13 +16,13 @@ translate french whitneydateend_72df6614:
 translate french whitneydateend_e622f823:
 
     # wt "Oh okay, that's fine."
-    wt "Oh d'accord, ça me va."
+    wt "Oh, d'accord, cela me va."
 
 # game/Scenes/Whitney/WhitneyDates/whitneydateend.rpy:10
 translate french whitneydateend_b2d24667:
 
     # wt "I'll just drive you home then."
-    wt "Je vais juste te ramener chez toi alors."
+    wt "Dans ce cas, je vais simplement te ramener chez toi."
 
 # game/Scenes/Whitney/WhitneyDates/whitneydateend.rpy:14
 translate french whitneydateend_bd8a422e:
@@ -34,7 +34,7 @@ translate french whitneydateend_bd8a422e:
 translate french whitneydateend_945f9fdf:
 
     # wt "Well, I guess this is goodbye for now. I had a great time."
-    wt "Bon, je suppose qu'on se dit au revoir pour l'instant. J'ai passé un super moment."
+    wt "Eh bien, je suppose que c'est un au revoir pour l'instant. J'ai passé un excellent moment."
 
 # game/Scenes/Whitney/WhitneyDates/whitneydateend.rpy:18
 translate french whitneydateend_f25511f0:
@@ -70,7 +70,7 @@ translate french whitneydateend_1b81e9ad:
 translate french whitneydateend_2d25af02:
 
     # wt "Bye, [pcname]!"
-    wt "Salut, [pcname] !"
+    wt "Au revoir, [pcname] !"
 
 # game/Scenes/Whitney/WhitneyDates/whitneydateend.rpy:27
 translate french whitneydateend_7e9e1acf:
@@ -82,5 +82,5 @@ translate french whitneydateend_7e9e1acf:
 translate french whitneydateend_4046f802:
 
     # "The date went pretty well. Maybe next time things would go even better."
-    "Le rendez-vous s’est plutôt bien passé. Peut-être que la prochaine fois, ça se passera encore mieux."
+    "Le rendez-vous s’est plutôt bien passé. La prochaine fois, ça se passera peut-être encore mieux."
 
