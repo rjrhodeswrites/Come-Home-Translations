@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:17
 translate french welchs5_5512a7c3:
 
     # sst "Oh, that would be Flora."
-    sst "Oh, ça doit être Flora."
+    sst "Oh, ça, c'est Flora."
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:18
 translate french welchs5_5297860c:
@@ -76,7 +76,7 @@ translate french welchs5_c613154a:
 translate french welchs5_3fe761a2:
 
     # pc "But you're not in love with her?"
-    pc "Mais tu n'es pas amoureux d'elle ?"
+    pc "Mais tu n'es pas amoureuse d'elle ?"
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:34
 translate french welchs5_ab2bde78:
@@ -106,13 +106,13 @@ translate french welchs5_2b34459b:
 translate french welchs5_cb65f758:
 
     # sst "But we're very good friends. I care about her a lot."
-    sst "Mais on est de très bons amis. Je tiens beaucoup à elle."
+    sst "Mais on est de très bonnes amies. Je tiens beaucoup à elle."
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:41
 translate french welchs5_06a47599:
 
     # pc "Do you think it's a little weird that you are just friends with her, but she's in love with you?"
-    pc "Tu trouves pas ça un peu bizarre que vous soyez juste amis, alors qu’elle est amoureuse de toi ?"
+    pc "Tu ne trouves pas ça un peu bizarre que vous soyez juste amies, alors qu’elle est amoureuse de toi ?"
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:42
 translate french welchs5_e5498a93:
@@ -148,13 +148,13 @@ translate french welchs5_221cdb4c:
 translate french welchs5_691f6a18:
 
     # sst "I don't get fuzzy feelings in my chest when I'm around her, like I do when I'm around you."
-    sst "Je ne ressens pas ces papillons dans le ventre quand je suis avec elle, comme c'est le cas quand je suis avec toi."
+    sst "Je ne ressens pas ces papillons dans le ventre quand je suis avec elle, comme quand je suis avec toi."
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:52
 translate french welchs5_154a26fd:
 
     # sst "Hopefully some day she will find somebody who gives her those feelings too."
-    sst "J'espère qu'un jour, elle trouvera quelqu'un qui lui procurera ces sentiments aussi."
+    sst "J'espère qu'un jour, elle trouvera quelqu'un qui lui fera ressentir la même chose."
 
 # game/Scenes/Welch/WelchConversations/welchs5.rpy:53
 translate french welchs5_620e83da:
