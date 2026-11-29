@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp4.rpy:14
 translate french whitneyp4_6c964353:
@@ -46,19 +46,19 @@ translate french whitneyp4_2b8aab2a:
 translate french whitneyp4_51ae566b:
 
     # pc "Hey, that could work."
-    pc "Hé, ça pourrait marcher."
+    pc "Tiens, ça pourrait marcher."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp4.rpy:26
 translate french whitneyp4_7d07c63b:
 
     # wt "You don't think that would be too weird? Using devices like that?"
-    wt "Tu ne trouves pas que ce serait trop bizarre ? Utiliser des appareils comme ça ?"
+    wt "Ne trouves-tu pas que ce serait trop bizarre ? Utiliser de tels appareils ?"
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp4.rpy:27
 translate french whitneyp4_e3fc0e21:
 
     # pc "Hell no! It sounds hot to me. Let's do it."
-    pc "Mais non ! Ça me semble excitant. Allons-y."
+    pc "Pas du tout ! Moi, je trouve ça excitant. Allons-y."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp4.rpy:29
 translate french whitneyp4_1d1c37b4:
@@ -82,7 +82,7 @@ translate french whitneyp4_291a57cc:
 translate french whitneyp4_0893e2df:
 
     # wt "Okay, I'll work on it then."
-    wt "D'accord, je vais y réfléchir alors."
+    wt "Très bien, je vais m'y atteler, alors."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp4.rpy:33
 translate french whitneyp4_72475059:
@@ -104,5 +104,5 @@ translate french strings:
 
     # game/Scenes/Whitney/WhitneyConversations/whitneyp4.rpy:3
     old "It unlocks after you have had sex with her."
-    new "Elle se débloque après que tu aies couché avec elle."
+    new "Elle se débloque une fois que tu as couché avec elle."
 
