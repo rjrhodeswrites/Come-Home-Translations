@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:14
 translate french welchmoviedate_ba301308:
@@ -16,7 +16,7 @@ translate french welchmoviedate_994bf3fa:
 translate french welchmoviedate_3a85a17a:
 
     # pc "Absolutely, Ms. Welch, that sounds very nice."
-    pc "Absolument, Mme Welch, ça me dit bien."
+    pc "Absolument, madame Welch, ce serait avec plaisir."
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:18
 translate french welchmoviedate_c80f153e:
@@ -28,19 +28,19 @@ translate french welchmoviedate_c80f153e:
 translate french welchmoviedate_6f039882:
 
     # sst "We have a little time to chat before the movie starts."
-    sst "Nous avons un peu de temps pour discuter avant le début du film."
+    sst "On a un peu de temps pour discuter avant le début du film."
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:25
 translate french welchmoviedate_20b3a8b1:
 
     # "When the movie starts the room gets dark and we stop talking."
-    "Quand le film commence, la salle s’assombrit et nous arrêtons de parler."
+    "Quand le film commence, la salle s’assombrit et on arrête de parler."
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:30
 translate french welchmoviedate_fd60e14c:
 
     # "She reaches over and holds my hand on top of the arm rest."
-    "Elle tend la main et tient la mienne par-dessus l’accoudoir."
+    "Elle tend la main et prend la mienne sur l’accoudoir."
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:31
 translate french welchmoviedate_aee76b2d:
@@ -58,7 +58,7 @@ translate french welchmoviedate_13c96bc1:
 translate french welchmoviedate_5e156393:
 
     # "About halfway through the movie, we both completely lose interest and start making out, barely able to control ourselves."
-    "Vers le milieu du film, on perd tous les deux complètement tout intérêt et on commence à s’embrasser, à peine capables de se contrôler."
+    "Vers le milieu du film, on se désintéresse complètement de l’écran et on commence à s’embrasser, incapables de nous retenir."
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:46
 translate french welchmoviedate_739549ff:
@@ -70,7 +70,7 @@ translate french welchmoviedate_739549ff:
 translate french welchmoviedate_578a20f5:
 
     # sst "Do you remember anything that happened in the second half of that movie?"
-    sst "Tu te souviens de quoi que ce soit de ce qui s’est passé dans la deuxième moitié de ce film ?"
+    sst "Tu te rappelles quelque chose de la deuxième moitié du film ?"
 
 # game/Scenes/Welch/WelchDates/welchmoviedate.rpy:48
 translate french welchmoviedate_17f6f9d6:
