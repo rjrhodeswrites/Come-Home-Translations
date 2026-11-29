@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchp4.rpy:16
 translate french welchp4_ac3f3409:
@@ -10,7 +10,7 @@ translate french welchp4_ac3f3409:
 translate french welchp4_91b3d15e:
 
     # sst "That would really suck, but I'd figure it out."
-    sst "Ça serait vraiment nul, mais je m'en sortirais."
+    sst "Ce serait vraiment nul, mais je m'en sortirais."
 
 # game/Scenes/Welch/WelchConversations/welchp4.rpy:19
 translate french welchp4_af9bd906:
@@ -22,7 +22,7 @@ translate french welchp4_af9bd906:
 translate french welchp4_9039df6d:
 
     # sst "She's in real estate. Makes a ton of money too. Way more than I do teaching."
-    sst "Elle est dans l'immobilier. Elle gagne aussi une tonne d'argent. Bien plus que moi en enseignant."
+    sst "Elle est dans l'immobilier. Elle se fait un fric fou, en plus. Bien plus que moi avec l'enseignement."
 
 # game/Scenes/Welch/WelchConversations/welchp4.rpy:22
 translate french welchp4_38f7effe:
@@ -40,7 +40,7 @@ translate french welchp4_e5293053:
 translate french welchp4_964ddaf9:
 
     # sst "I'd hate to lose that."
-    sst "Je détesterais perdre ça."
+    sst "Je n'aimerais vraiment pas perdre ça."
 
 # game/Scenes/Welch/WelchConversations/welchp4.rpy:27
 translate french welchp4_d92b8e9b:
@@ -64,7 +64,7 @@ translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchp4.rpy:4
     old "This is a personal conversation that you can have with Ms. Welch on any date."
-    new "C’est une conversation personnelle que tu peux avoir avec Mme Welch à n’importe quelle date."
+    new "C’est une conversation personnelle que tu peux avoir avec Mme Welch à n’importe quel rendez-vous."
 
     # game/Scenes/Welch/WelchConversations/welchp4.rpy:5
     old "To unlock this conversation, you have to finish the scene where you are caught by Flora at Ms. Welch's house."
