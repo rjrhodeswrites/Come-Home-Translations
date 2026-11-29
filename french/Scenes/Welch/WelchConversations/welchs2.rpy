@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs2.rpy:15
 translate french welchs2_e8122f4e:
@@ -16,7 +16,7 @@ translate french welchs2_cd68e1e6:
 translate french welchs2_0d5a1ed2:
 
     # sst "So... I noticed you immediately because of that."
-    sst "Du coup… je t’ai tout de suite remarqué à cause de ça."
+    sst "Alors… je t’ai tout de suite remarqué, forcément."
 
 # game/Scenes/Welch/WelchConversations/welchs2.rpy:20
 translate french welchs2_8fbfd0b9:
@@ -52,7 +52,7 @@ translate french welchs2_b1ff97a9:
 translate french welchs2_02da83ea:
 
     # sst "Four years of teaching and you're the only student I've ever had feelings for."
-    sst "En quatre ans d’enseignement, tu es le seul élève pour qui j’ai jamais eu des sentiments."
+    sst "En quatre ans d’enseignement, tu es le seul étudiant pour qui j’aie jamais eu des sentiments."
 
 # game/Scenes/Welch/WelchConversations/welchs2.rpy:30
 translate french welchs2_31eda8ed:
@@ -64,5 +64,5 @@ translate french welchs2_31eda8ed:
 translate french welchs2_4f0c7400:
 
     # pc "I'll try not to."
-    pc "J'essaierai de ne pas le faire."
+    pc "J'essaierai."
 
