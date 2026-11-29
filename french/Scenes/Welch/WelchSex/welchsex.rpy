@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchSex/welchsex.rpy:5
 translate french welchsex_e81c157e:
 
     # "I go to the car and give Nora a bit of a head start before I leave and drive out to her house."
-    "Je vais à la voiture et je donne un petit coup de pouce à Nora avant de partir et de me rendre chez elle."
+    "Je retourne à la voiture et je laisse à Nora un peu d'avance avant de partir à mon tour chez elle."
 
 # game/Scenes/Welch/WelchSex/welchsex.rpy:9
 translate french welchsex_0ddcabe4:
