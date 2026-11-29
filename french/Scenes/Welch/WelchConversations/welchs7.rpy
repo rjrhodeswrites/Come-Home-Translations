@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs7.rpy:15
 translate french welchs7_e80c1374:
@@ -22,7 +22,7 @@ translate french welchs7_43137c10:
 translate french welchs7_783797d4:
 
     # sst "He was the typical older man who wanted a woman in her early twenties."
-    sst "C'était le typique homme plus âgé qui voulait une femme d'une vingtaine d'années."
+    sst "C'était l'homme mûr typique qui voulait une jeune femme d'une vingtaine d'années."
 
 # game/Scenes/Welch/WelchConversations/welchs7.rpy:20
 translate french welchs7_a63ce122:
@@ -88,7 +88,7 @@ translate french welchs7_068c4914:
 translate french welchs7_e242e502:
 
     # pc "You're right about that."
-    pc "Tu as raison là-dessus."
+    pc "Là-dessus, tu as raison."
 
 # game/Scenes/Welch/WelchConversations/welchs7.rpy:37
 translate french welchs7_aed4708a:
@@ -118,7 +118,7 @@ translate french welchs7_224e3c63:
 translate french welchs7_bbfec07c:
 
     # sst "Just you wait."
-    sst "Attends un peu."
+    sst "Attends de voir."
 
 # game/Scenes/Welch/WelchConversations/welchs7.rpy:46
 translate french welchs7_a6e2a90a:
