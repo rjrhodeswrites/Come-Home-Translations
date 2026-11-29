@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs3.rpy:15
 translate french welchs3_b204bfc7:
@@ -10,7 +10,7 @@ translate french welchs3_b204bfc7:
 translate french welchs3_8cb4d2f0:
 
     # sst "I really try not to. It could affect my job and I really love my job."
-    sst "J'essaie vraiment de ne pas me faire arrêter. Ça pourrait affecter mon travail et j'adore vraiment mon travail."
+    sst "J'essaie vraiment d'éviter. Ça pourrait nuire à mon travail, et j'adore mon travail."
 
 # game/Scenes/Welch/WelchConversations/welchs3.rpy:18
 translate french welchs3_c9aeded0:
@@ -70,13 +70,13 @@ translate french welchs3_960285c5:
 translate french welchs3_bd4aafd6:
 
     # sst "I mean, I was still pretty cool, but not as cool as I am now - and a lot quieter about it."
-    sst "Je veux dire, j'étais quand même plutôt cool, mais pas autant qu'aujourd'hui – et beaucoup plus discret à ce sujet."
+    sst "Je veux dire, j'étais quand même plutôt cool, mais pas autant qu'aujourd'hui – et beaucoup plus discrète à ce sujet."
 
 # game/Scenes/Welch/WelchConversations/welchs3.rpy:32
 translate french welchs3_190abd1e:
 
     # pc "I like that you're loud."
-    pc "J'aime bien que tu sois bruyant."
+    pc "J'aime bien que tu sois bruyante."
 
 # game/Scenes/Welch/WelchConversations/welchs3.rpy:34
 translate french welchs3_6d86b8d7:
@@ -88,7 +88,7 @@ translate french welchs3_6d86b8d7:
 translate french welchs3_185b8e59:
 
     # sst "I can get pretty damn loud at times."
-    sst "Je peux être sacrément bruyant parfois."
+    sst "Je peux être sacrément bruyante parfois."
 
 # game/Scenes/Welch/WelchConversations/welchs3.rpy:36
 translate french welchs3_464b9ee6:
@@ -100,11 +100,11 @@ translate french welchs3_464b9ee6:
 translate french welchs3_66ac2e25:
 
     # sst "Maybe you'll just have to make me get loud sometime then."
-    sst "Tu devras peut-être me pousser à en faire un jour, alors."
+    sst "Il faudra peut-être que tu me fasses crier un jour, alors."
 
 # game/Scenes/Welch/WelchConversations/welchs3.rpy:38
 translate french welchs3_7034f885:
 
     # pc "Maybe I will."
-    pc "Peut-être que je le ferai."
+    pc "Peut-être bien."
 
