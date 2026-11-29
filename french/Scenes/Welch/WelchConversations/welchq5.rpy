@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:16
 translate french welchq5_d41d8cd9:
@@ -40,7 +40,7 @@ translate french welchq5_d41d8cd9_2:
 translate french welchq5_ec5175d9:
 
     # sst "I thought this thing between you and me was just going to be casual."
-    sst "Je pensais que ce truc entre toi et moi allait juste être sans prise de tête."
+    sst "Je pensais que ce truc entre toi et moi resterait juste léger."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:28
 translate french welchq5_d41d8cd9_3:
@@ -52,7 +52,7 @@ translate french welchq5_d41d8cd9_3:
 translate french welchq5_cff1618b:
 
     # sst "Great sex and a fun time together."
-    sst "Du super sexe et des bons moments ensemble."
+    sst "Du sexe génial et du bon temps ensemble."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:32
 translate french welchq5_d41d8cd9_4:
@@ -130,7 +130,7 @@ translate french welchq5_d41d8cd9_9:
 translate french welchq5_2ec50911:
 
     # sst "You should. You shouldn't just toss all those relationships aside to be with me."
-    sst "Tu devrais. Tu ne devrais pas simplement balayer toutes ces relations pour être avec moi."
+    sst "Et c'est normal. Tu ne devrais pas tout plaquer pour être avec moi."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:54
 translate french welchq5_d41d8cd9_10:
@@ -154,7 +154,7 @@ translate french welchq5_d41d8cd9_11:
 translate french welchq5_0c1c3f4d:
 
     # sst "I'm still your fucking teacher for fuck's sake."
-    sst "Je suis toujours ton putain de prof, bon sang."
+    sst "Je suis toujours ta putain de prof, bon sang."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:62
 translate french welchq5_d41d8cd9_12:
@@ -166,7 +166,7 @@ translate french welchq5_d41d8cd9_12:
 translate french welchq5_e3e7f64d:
 
     # sst "But I'm starting to get jealous too."
-    sst "Mais je commence à être jaloux moi aussi."
+    sst "Mais je commence à être jalouse, moi aussi."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:66
 translate french welchq5_d41d8cd9_13:
@@ -190,7 +190,7 @@ translate french welchq5_d41d8cd9_14:
 translate french welchq5_ad07f7d3:
 
     # sst "So after you graduate and I'm not your teacher anymore, do you want to move in with me and get serious?"
-    sst "Alors, une fois que tu auras obtenu ton diplôme et que je ne serai plus ton prof, tu veux emménager avec moi et passer à la vitesse supérieure ?"
+    sst "Alors, une fois que tu auras ton diplôme et que je ne serai plus ta prof, tu veux emménager avec moi et qu'on se mette vraiment ensemble ?"
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:74
 translate french welchq5_d41d8cd9_15:
@@ -226,7 +226,7 @@ translate french welchq5_d41d8cd9_17:
 translate french welchq5_301d6a6c:
 
     # sst "If you just want to keep this casual, that's okay too."
-    sst "Si tu veux juste que ça reste décontracté, ça me va aussi."
+    sst "Si tu veux juste que ça reste léger, ça me va aussi."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:85
 translate french welchq5_d41d8cd9_18:
@@ -262,13 +262,13 @@ translate french welchq5_d41d8cd9_20:
 translate french welchq5_a2b1ec4a:
 
     # sst "After graduation. Think about it, okay?"
-    sst "Après l’obtention du diplôme. Réfléchis-y, d’accord ?"
+    sst "Après ton diplôme. Réfléchis-y, d’accord ?"
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:95
 translate french welchq5_776b07ef:
 
     # pc "I will, Nora. Promise."
-    pc "Je le ferai, Nora. Promis."
+    pc "Je vais y réfléchir, Nora. Promis."
 
 # game/Scenes/Welch/WelchConversations/welchq5.rpy:98
 translate french welchq5_d41d8cd9_21:
