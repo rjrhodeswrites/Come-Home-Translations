@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp5.rpy:14
 translate french whitneyp5_fa9f186a:
@@ -16,7 +16,7 @@ translate french whitneyp5_ddacf136:
 translate french whitneyp5_915b3e45:
 
     # wt "I can do that myself, or design a device that could perform that task better than any person ever could."
-    wt "Je peux le faire moi-même, ou concevoir un appareil qui pourrait accomplir cette tâche mieux que n'importe quelle personne ne le pourrait jamais."
+    wt "Je peux le faire moi-même, ou concevoir un appareil qui accomplirait cette tâche mieux que quiconque."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp5.rpy:18
 translate french whitneyp5_d0d17975:
@@ -40,19 +40,19 @@ translate french whitneyp5_031c731c:
 translate french whitneyp5_5e6cc221:
 
     # wt "Well, I probably could, but I do not have the time to devote to a project like that."
-    wt "Eh bien, je le pourrais probablement, mais je n’ai pas le temps de me consacrer à un projet comme celui-là."
+    wt "Eh bien, j’en serais probablement capable, mais je n’ai pas le temps de me consacrer à un tel projet."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp5.rpy:24
 translate french whitneyp5_9ab685cf:
 
     # pc "If you could create a device that simulates love, you could make a lot of people happy."
-    pc "Si tu pouvais créer un appareil qui simule l’amour, tu rendrais beaucoup de gens heureux."
+    pc "Si tu pouvais créer un appareil qui simule l’amour, tu pourrais rendre beaucoup de gens heureux."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp5.rpy:26
 translate french whitneyp5_d7e4e942:
 
     # wt "I'm not concerned with creating things that make people happy. I will leave that to the entertainers."
-    wt "Je ne me soucie pas de créer des choses qui rendent les gens heureux. Je laisse ça aux artistes."
+    wt "Je ne me soucie pas de créer des choses qui rendent les gens heureux. Je laisse cela aux artistes."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp5.rpy:28
 translate french whitneyp5_0a7ea3b9:
@@ -100,7 +100,7 @@ translate french whitneyp5_bf14b6c8:
 translate french whitneyp5_b5702645:
 
     # pc "It's tempting... but no, we have to find my dad."
-    pc "C'est tentant... mais non, nous devons retrouver mon père."
+    pc "C'est tentant... mais non, on doit retrouver mon Papa."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyp5.rpy:39
 translate french whitneyp5_c71fc1fc:
