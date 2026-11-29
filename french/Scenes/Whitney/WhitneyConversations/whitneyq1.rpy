@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:11
 translate french whitneyq1_f3e321a1:
@@ -16,25 +16,25 @@ translate french whitneyq1_b6dc01f0:
 translate french whitneyq1_847f8a3e:
 
     # pc "After my mom died, Dad was all I had and I was all he had."
-    pc "Après la mort de ma mère, Papa était tout ce que j’avais, et j’étais tout ce qu’il avait."
+    pc "Après la mort de ma Maman, Papa était tout ce que j’avais, et j’étais tout ce qu’il avait."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:16
 translate french whitneyq1_a026c59b:
 
     # pc "So we did everything together. We would go on little trips, vacations, see all the things we could."
-    pc "Alors on faisait tout ensemble. On partait en ballades, en vacances, on découvrait tout ce qu’on pouvait."
+    pc "Alors on faisait tout ensemble. On faisait des petites balades, on partait en vacances, on allait voir tout ce qu’on pouvait."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:17
 translate french whitneyq1_ab7a70cd:
 
     # pc "We'd work on the car together, play Nintendo together, shoot pool, build stuff... everything."
-    pc "On bricolait la voiture, on jouait à la Nintendo ensemble, on jouait au billard, on construisait des trucs… tout."
+    pc "On bricolait la voiture ensemble, on jouait à la Nintendo, au billard, on construisait des trucs… tout."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:18
 translate french whitneyq1_d4d550f0:
 
     # pc "Then, I guess I got older and didn't want to hang out with him as much. I wanted to hang out with my friends..."
-    pc "Puis, je suppose que j’ai grandi et que je n’avais plus autant envie de passer du temps avec lui. Je voulais passer du temps avec mes amis…"
+    pc "Puis, j’imagine qu’en grandissant, j’avais moins envie de traîner avec lui. Je préférais voir mes amis…"
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:19
 translate french whitneyq1_ce55de45:
@@ -52,7 +52,7 @@ translate french whitneyq1_30cb65fd:
 translate french whitneyq1_a6a09b67:
 
     # pc "Yeah. I think he was a little hurt by it though."
-    pc "Oui. Je pense qu’il en a été un peu blessé, par contre."
+    pc "Oui. Mais je crois que ça l’a un peu blessé."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:24
 translate french whitneyq1_e31f1d9f:
@@ -64,7 +64,7 @@ translate french whitneyq1_e31f1d9f:
 translate french whitneyq1_0d700b81:
 
     # pc "After that, we didn't really spend much time together anymore."
-    pc "Après ça, on n’a plus vraiment passé beaucoup de temps ensemble."
+    pc "Après ça, on n’a plus vraiment passé de temps ensemble."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:26
 translate french whitneyq1_911bbedc:
@@ -82,19 +82,19 @@ translate french whitneyq1_2ab75d25:
 translate french whitneyq1_4ebfb2c5:
 
     # pc "But at the time, I felt abandoned. First by Mom. Then by him."
-    pc "Mais à l’époque, je me suis sentie abandonné. D’abord par Maman. Puis par lui."
+    pc "Mais à l’époque, je me suis senti abandonné. D’abord par Maman. Puis par lui."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:30
 translate french whitneyq1_be2f5876:
 
     # pc "And I left before we figured things out. And now he's gone."
-    pc "Et je suis partie avant qu’on ait pu régler les choses. Et maintenant, il n'est plus là."
+    pc "Et je suis parti avant qu’on ait pu régler les choses. Et maintenant, il n'est plus là."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:31
 translate french whitneyq1_cbbd9e6e:
 
     # pc "Who knows if I'll ever be able to talk to him again?"
-    pc "Qui sait si je pourrai un jour lui parler à nouveau ?"
+    pc "Qui sait si je pourrai un jour lui reparler ?"
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:33
 translate french whitneyq1_f715e566:
@@ -112,17 +112,17 @@ translate french whitneyq1_c9a6c3ed:
 translate french whitneyq1_a5f155c2:
 
     # wt "Of course. I wouldn't waste my time trying to do something if I didn't think it would work."
-    wt "Bien sûr. Je ne perdrais pas mon temps à essayer de faire quelque chose si je ne pensais pas que ça marcherait."
+    wt "Bien sûr. Je ne perdrais pas mon temps à essayer de faire quelque chose si je ne pensais pas que cela fonctionnerait."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:38
 translate french whitneyq1_973d74dc:
 
     # wt "It will work. You'll see your dad again. "
-    wt "Ça marchera. Tu reverras ton père."
+    wt "Cela fonctionnera. Tu reverras ton père."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:39
 translate french whitneyq1_41a4adbc:
 
     # pc "I hope so. Thanks Whitney."
-    pc "Je l'espère. Merci Whitney."
+    pc "Je l'espère. Merci, Whitney."
 
