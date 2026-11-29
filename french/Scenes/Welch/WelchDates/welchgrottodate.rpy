@@ -154,7 +154,7 @@ translate french welchgrotto_ee7cc753:
 translate french welchgrotto_245905a7:
 
     # sst "I think you better take me home and pound me into the mattress."
-    sst "Je pense que tu ferais mieux de me ramener chez moi et de me marteler sur le matelas."
+    sst "Je pense que tu ferais mieux de me ramener chez moi et de me défoncer sur le matelas."
 
 # game/Scenes/Welch/WelchDates/welchgrottodate.rpy:72
 translate french welchgrotto_08551511:
