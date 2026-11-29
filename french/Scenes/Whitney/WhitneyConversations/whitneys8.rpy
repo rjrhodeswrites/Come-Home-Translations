@@ -46,7 +46,7 @@ translate french whitneys8_dd22a36e:
 translate french whitneys8_04de268b:
 
     # wt "My Nanni asks me what I'm working on, like I'm supposed to explain quantum fusion to her in ten minutes over FaceTime."
-    wt "Ma nanni me demande sur quoi je travaille, comme si j’étais censée lui expliquer la fusion quantique en dix minutes sur FaceTime."
+    wt "Ma Nanni me demande sur quoi je travaille, comme si j’étais censée lui expliquer la fusion quantique en dix minutes sur FaceTime."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneys8.rpy:27
 translate french whitneys8_a2e8f856:
