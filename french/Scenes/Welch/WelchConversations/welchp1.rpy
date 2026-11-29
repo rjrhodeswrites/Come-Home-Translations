@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchp1.rpy:13
 translate french welchp1_d1e21a1c:
@@ -46,7 +46,7 @@ translate french welchp1_76ef101a:
 translate french welchp1_d712325a:
 
     # pc "So you want me to be rough?"
-    pc "Alors tu veux que je sois brutale ?"
+    pc "Alors tu veux que je sois brutal ?"
 
 # game/Scenes/Welch/WelchConversations/welchp1.rpy:24
 translate french welchp1_3c10a2da:
@@ -58,7 +58,7 @@ translate french welchp1_3c10a2da:
 translate french welchp1_4a1e5082:
 
     # pc "I can do that."
-    pc "Je peux faire ça."
+    pc "Ça, je sais faire."
 
 # game/Scenes/Welch/WelchConversations/welchp1.rpy:27
 translate french welchp1_45627306:
@@ -70,5 +70,5 @@ translate french welchp1_45627306:
 translate french welchp1_875a630f:
 
     # pc "You and me both, baby."
-    pc "Moi aussi, bébé."
+    pc "Et moi donc, bébé."
 
