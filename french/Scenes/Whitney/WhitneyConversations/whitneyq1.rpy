@@ -4,7 +4,7 @@
 translate french whitneyq1_f3e321a1:
 
     # wt "Did you get along with your dad?"
-    wt "Vous entendiez-vous bien avec votre père ?"
+    wt "T'entendais-tu bien avec ton père ?"
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:13
 translate french whitneyq1_b6dc01f0:
@@ -16,7 +16,7 @@ translate french whitneyq1_b6dc01f0:
 translate french whitneyq1_847f8a3e:
 
     # pc "After my mom died, Dad was all I had and I was all he had."
-    pc "Après la mort de ma mère, papa était tout ce que j’avais, et j’étais tout ce qu’il avait."
+    pc "Après la mort de ma mère, Papa était tout ce que j’avais, et j’étais tout ce qu’il avait."
 
 # game/Scenes/Whitney/WhitneyConversations/whitneyq1.rpy:16
 translate french whitneyq1_a026c59b:
