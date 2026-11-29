@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:14
 translate french welchq3_43fa12c9:
@@ -16,7 +16,7 @@ translate french welchq3_d9e33a8e:
 translate french welchq3_c8ffed8c:
 
     # sst "Oh okay. I must have misread that then. You two seemed flirty to me."
-    sst "Oh, d'accord. J'ai dû mal interpréter la situation alors. Vous m'avez semblé flirter."
+    sst "Oh, d'accord. J'ai dû mal interpréter, alors. Vous aviez l'air de flirter."
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:20
 translate french welchq3_737d4692:
@@ -28,7 +28,7 @@ translate french welchq3_737d4692:
 translate french welchq3_c486f8f2:
 
     # sst "Okay then. I was just wondering."
-    sst "D'accord alors. Je me posais juste la question."
+    sst "D'accord. Je me posais juste la question."
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:26
 translate french welchq3_0608bbad:
@@ -40,7 +40,7 @@ translate french welchq3_0608bbad:
 translate french welchq3_45d5a83d:
 
     # sst "You two are always so flirty in class, it's hard not to notice."
-    sst "Vous êtes toujours si complices en cours, c'est difficile de ne pas le remarquer."
+    sst "Vous flirtez toujours tellement en cours, c'est difficile de ne pas le remarquer."
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:29
 translate french welchq3_f4fa2b6b:
@@ -64,7 +64,7 @@ translate french welchq3_568df244:
 translate french welchq3_66973fbf:
 
     # sst "I don't care who you date, or fuck, or whatever."
-    sst "Je m'en fiche de qui tu sors, ou avec qui tu couches, ou quoi que ce soit d'autre."
+    sst "Ça m'est égal, avec qui tu sors, avec qui tu couches ou je ne sais quoi."
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:34
 translate french welchq3_f8369310:
@@ -112,7 +112,7 @@ translate french welchq3_83b73af0:
 translate french welchq3_588854b1:
 
     # sst "Maybe after you graduate, we could all three hang out or something. That could be fun."
-    sst "Peut-être qu'après ton diplôme, on pourrait tous les trois sortir ensemble ou quelque chose comme ça. Ça pourrait être sympa."
+    sst "Peut-être qu'une fois que tu auras ton diplôme, on pourrait sortir tous les trois. Ça pourrait être sympa."
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:44
 translate french welchq3_e23f519c:
@@ -124,7 +124,7 @@ translate french welchq3_e23f519c:
 translate french welchq3_1f8fe32b:
 
     # sst "But, she probably shouldn't know about us being friends outside of school until after you graduate."
-    sst "Mais elle ne devrait probablement pas savoir qu'on est amis en dehors de l'école avant que tu aies obtenu ton diplôme."
+    sst "Mais elle ne devrait sans doute pas savoir qu'on se voit en dehors des cours avant que tu aies obtenu ton diplôme."
 
 # game/Scenes/Welch/WelchConversations/welchq3.rpy:47
 translate french welchq3_fe30f1d9:
@@ -148,5 +148,5 @@ translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchq3.rpy:2
     old "To unlock this one, you need to have had anal sex with Adrian."
-    new "Pour débloquer celui-ci, tu dois avoir eu des relations sexuelles anales avec Adrian."
+    new "Pour débloquer celle-ci, tu dois avoir eu un rapport anal avec Adrian."
 
