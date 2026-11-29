@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 translate french strings:
 
     # game/Scenes/Whitney/WhitneyConversations/whitneysurface.rpy:6
     old "Why did you help my dad?"
-    new "Pourquoi as-tu aidé mon père ?"
+    new "Pourquoi as-tu aidé mon Papa ?"
 
     # game/Scenes/Whitney/WhitneyConversations/whitneysurface.rpy:8
     old "Do you live in Skyhill?"
