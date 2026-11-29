@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:17
 translate french welchs9_8a627f13:
@@ -28,7 +28,7 @@ translate french welchs9_06f365fa:
 translate french welchs9_989b947e:
 
     # sst "That waters are going to rise and swallow the shorelines."
-    sst "Que le niveau des eaux va monter et engloutir les côtes."
+    sst "Que le niveau des mers monte et engloutisse les côtes."
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:24
 translate french welchs9_43854413:
@@ -40,19 +40,19 @@ translate french welchs9_43854413:
 translate french welchs9_84ae5b06:
 
     # sst "That the rich are going to continue getting richer, until they enslave every one of us under their capitalist thumbs."
-    sst "Que les riches vont continuer à s’enrichir, jusqu’à ce qu’ils nous asservissent tous sous leur joug capitaliste."
+    sst "Que les riches continuent à s’enrichir, jusqu’à nous asservir tous sous leur joug capitaliste."
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:26
 translate french welchs9_85a48cee:
 
     # sst "That religious interest groups are going to continue taking over and driving out anybody who is different than what they consider right."
-    sst "Que les groupes d’intérêt religieux vont continuer à prendre le pouvoir et à chasser tous ceux qui ne correspondent pas à ce qu’ils considèrent comme juste."
+    sst "Que les groupes religieux continuent à prendre le pouvoir et à chasser tous ceux qui ne correspondent pas à ce qu’ils jugent convenable."
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:28
 translate french welchs9_22d3a2ec:
 
     # sst "I worry that somebody is going to come into my classroom and shoot me or my students."
-    sst "Je crains que quelqu’un ne vienne dans ma classe et ne tire sur moi ou sur mes élèves."
+    sst "Je crains que quelqu’un ne vienne dans ma classe et ne tire sur moi ou sur mes étudiants."
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:30
 translate french welchs9_1666ed17:
@@ -88,13 +88,13 @@ translate french welchs9_58a74a6f:
 translate french welchs9_b4163dcf:
 
     # sst "So I do my best to let go of the things that I cannot change."
-    sst "Alors je fais de mon mieux pour lâcher prise sur les choses que je ne peux pas changer."
+    sst "Alors je fais de mon mieux pour accepter les choses que je ne peux pas changer."
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:40
 translate french welchs9_a20ffdb7:
 
     # pc "It's really very admirable."
-    pc "C'est vraiment très admirable."
+    pc "C'est vraiment admirable."
 
 # game/Scenes/Welch/WelchConversations/welchs9.rpy:41
 translate french welchs9_4f5378c6:
@@ -106,5 +106,5 @@ translate french welchs9_4f5378c6:
 translate french welchs9_92994cd5:
 
     # pc "Nah, I like the level of crazy that you are."
-    pc "Non, j'aime bien ton niveau de folie."
+    pc "Non, j'aime bien ton petit grain de folie."
 
