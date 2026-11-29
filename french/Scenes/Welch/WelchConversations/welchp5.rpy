@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchp5.rpy:14
 translate french welchp5_17eb3a33:
@@ -10,7 +10,7 @@ translate french welchp5_17eb3a33:
 translate french welchp5_b9bc6f1d:
 
     # sst "My sluttiness is a relatively new development."
-    sst "Ma débauche est un phénomène relativement récent."
+    sst "Mon côté dévergondé est relativement récent."
 
 # game/Scenes/Welch/WelchConversations/welchp5.rpy:17
 translate french welchp5_19e510e4:
@@ -28,7 +28,7 @@ translate french welchp5_57bd83e9:
 translate french welchp5_ac465320:
 
     # sst "The weirdest place I've ever had sex is easily in my classroom. With you."
-    sst "L'endroit le plus bizarre où j'ai jamais fait l'amour, c'est sans conteste ma salle de classe. Avec toi."
+    sst "L'endroit le plus bizarre où j'aie jamais fait l'amour, c'est sans conteste ma salle de classe. Avec toi."
 
 # game/Scenes/Welch/WelchConversations/welchp5.rpy:22
 translate french welchp5_138bbc95:
@@ -40,7 +40,7 @@ translate french welchp5_138bbc95:
 translate french welchp5_2ffc1578:
 
     # sst "I've had sex with other guys... some women too... but I haven't been very adventurous when it comes to location."
-    sst "J'ai couché avec d'autres hommes... et quelques femmes aussi... mais je n'ai pas été très aventureuse en matière de lieux."
+    sst "J'ai couché avec d'autres hommes... et quelques femmes aussi... mais je n'ai pas été très aventureuse côté lieux."
 
 # game/Scenes/Welch/WelchConversations/welchp5.rpy:25
 translate french welchp5_561d970e:
