@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:20
 translate french welchlakedatestart_f2336a69:
@@ -16,7 +16,7 @@ translate french welchlakedatestart_9fed013c:
 translate french welchlakedatestart_f351dc65:
 
     # sst "Wow, this place {i}is{/i} secluded."
-    sst "Waouh, cet endroit {i}est{/i} isolé."
+    sst "Ouah, cet endroit {i}est vraiment{/i} isolé."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:26
 translate french welchlakedatestart_71b294ef:
@@ -34,7 +34,7 @@ translate french welchlakedatestart_93384999:
 translate french welchlakedatestart_51e3d4a3:
 
     # "When we get to the pier, she strips out of her clothes completely, standing naked and beautiful in front of me."
-    "Quand on arrive à la jetée, elle se déshabille complètement, se tenant nue et magnifique devant moi."
+    "Quand on arrive à la jetée, elle se déshabille complètement et se tient devant moi, nue et magnifique."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:33
 translate french welchlakedatestart_1da71b0f:
@@ -46,7 +46,7 @@ translate french welchlakedatestart_1da71b0f:
 translate french welchlakedatestart_3295df28:
 
     # pc "You're so fucking hot."
-    pc "T'es trop sexy."
+    pc "Tu es tellement sexy, putain."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:35
 translate french welchlakedatestart_99eea80f:
@@ -82,7 +82,7 @@ translate french welchlakedatestart_74fe2f79:
 translate french welchlakedatestart_db3d2458:
 
     # sst "Well, I'm glad they did."
-    sst "Eh bien, je suis content qu'il l'ait fait."
+    sst "Eh bien, je suis contente qu'on te l'ait montré."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:45
 translate french welchlakedatestart_82f7a3fd:
@@ -94,13 +94,13 @@ translate french welchlakedatestart_82f7a3fd:
 translate french welchlakedatestart_0400b617:
 
     # "Then we make out on the pier while we dry off."
-    "Puis on s'embrasse sur la jetée pendant qu'on se sèche."
+    "Puis on s'embrasse sur la jetée, le temps de sécher."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:56
 translate french welchlakedatestart_d199a3ff:
 
     # "We watch the sun set over the lake, painting the whole world with splashes of color."
-    "On regarde le soleil se coucher sur le lac, peignant le monde entier de touches de couleur."
+    "On regarde le soleil se coucher sur le lac, qui peint le monde entier de touches de couleur."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:58
 translate french welchlakedatestart_abb12aeb:
@@ -136,7 +136,7 @@ translate french welchlakedatestart_7bd251ba:
 translate french welchlakedatestart_26776725:
 
     # pc "I think I can do that."
-    pc "Je pense que je peux faire ça."
+    pc "Ça, je peux le faire."
 
 # game/Scenes/Welch/WelchDates/welchlakedate.rpy:67
 translate french welchlakedatestart_ff4a5b48:
@@ -172,7 +172,7 @@ translate french welchlakedatestart_c030eac9:
 translate french welchlakedatestart_3b622a38:
 
     # "We drive back to her house and quickly make our way up to her bedroom."
-    "On retourne chez elle et on monte rapidement dans sa chambre."
+    "On rentre chez elle en voiture et on monte rapidement dans sa chambre."
 
 translate french strings:
 
