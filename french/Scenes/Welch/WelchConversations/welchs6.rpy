@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:15
 translate french welchs6_ad6473be:
 
     # sst "Oh, almost definitely not."
-    sst "Oh, presque certainement pas."
+    sst "Oh, sûrement pas."
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:16
 translate french welchs6_e4c7e1b6:
@@ -16,7 +16,7 @@ translate french welchs6_e4c7e1b6:
 translate french welchs6_a3439ddc:
 
     # sst "I'll probably change it at the end of the school year."
-    sst "Je vais probablement changer de couleur à la fin de l'année scolaire."
+    sst "Je vais probablement changer de couleur à la fin de l'année."
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:19
 translate french welchs6_586da7a9:
@@ -34,13 +34,13 @@ translate french welchs6_3d8eb5fa:
 translate french welchs6_66f520e7:
 
     # pc "Why do you change it so much?"
-    pc "Pourquoi tu changes autant de look ?"
+    pc "Pourquoi tu en changes aussi souvent ?"
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:23
 translate french welchs6_743c641e:
 
     # sst "Oh I don't know. Just whenever the mood strikes I'll change my look, dye my hair, get a tattoo, whatever."
-    sst "Oh, je ne sais pas. C'est juste que dès que l'envie me prend, je change de look, je me teins les cheveux, je me fais tatouer, peu importe."
+    sst "Oh, je ne sais pas. C'est juste que dès que l'envie me prend, je change de look, je me teins les cheveux, je me fais tatouer, ce genre de choses."
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:25
 translate french welchs6_abf1af09:
@@ -70,7 +70,7 @@ translate french welchs6_a0cea62d:
 translate french welchs6_a5899009:
 
     # pc "What {i}is{/i} your natural color?"
-    pc "C'est quoi ta couleur naturelle ?"
+    pc "C'est {i}quoi{/i}, ta couleur naturelle ?"
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:32
 translate french welchs6_d2185588:
@@ -82,11 +82,11 @@ translate french welchs6_d2185588:
 translate french welchs6_a3dd83bf:
 
     # pc "Such a tease."
-    pc "Tu es une vraie taquine."
+    pc "Petite cachottière."
 
 # game/Scenes/Welch/WelchConversations/welchs6.rpy:34
 translate french welchs6_c3814359:
 
     # sst "You know it."
-    sst "Tu le sais bien."
+    sst "Tu me connais."
 
