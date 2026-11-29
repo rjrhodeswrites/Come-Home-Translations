@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchq4.rpy:12
 translate french welchq4_2a2dff69:
@@ -22,7 +22,7 @@ translate french welchq4_9a20da1e:
 translate french welchq4_4b16e3b4:
 
     # sst "I'm not just non-religious though. I am anti-religious."
-    sst "Mais je ne suis pas seulement non-croyant. Je suis antireligieux."
+    sst "Mais je ne suis pas seulement non croyante. Je suis antireligieuse."
 
 # game/Scenes/Welch/WelchConversations/welchq4.rpy:18
 translate french welchq4_23b69273:
@@ -52,7 +52,7 @@ translate french welchq4_9e4f9fee:
 translate french welchq4_e304dd62:
 
     # sst "I don't want to tell anybody what to do. I just wish that religious people were the same."
-    sst "Je ne veux dire à personne ce qu’il doit faire. J’aimerais juste que les personnes religieuses soient pareilles."
+    sst "Je ne veux dire à personne ce qu’il doit faire. J’aimerais juste que les religieux fassent pareil."
 
 # game/Scenes/Welch/WelchConversations/welchq4.rpy:25
 translate french welchq4_4cee9e72:
@@ -70,7 +70,7 @@ translate french welchq4_9843e33d:
 translate french welchq4_e1639514:
 
     # sst "Glad to hear we're on the same page."
-    sst "Je suis content d'entendre qu'on est sur la même longueur d'onde."
+    sst "Ravie de voir qu'on est sur la même longueur d'onde."
 
 # game/Scenes/Welch/WelchConversations/welchq4.rpy:31
 translate french welchq4_f4d67be7:
@@ -88,5 +88,5 @@ translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchq4.rpy:21
     old "To each their own"
-    new "Chacun ses goûts."
+    new "Chacun son truc"
 
