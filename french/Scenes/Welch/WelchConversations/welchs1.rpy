@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchs1.rpy:16
 translate french welchs1_a32046bb:
 
     # sst "Not really. I mean, I don't keep in touch with them."
-    sst "Pas vraiment. Je veux dire, je ne reste pas en contact avec eux."
+    sst "Pas vraiment. Enfin, je ne garde pas contact avec eux."
 
 # game/Scenes/Welch/WelchConversations/welchs1.rpy:17
 translate french welchs1_e9cca3d8:
@@ -58,13 +58,13 @@ translate french welchmarried_a405651c:
 translate french welchmarried_7acc68d6:
 
     # pc "Hey, that's cool."
-    pc "Hé, c'est cool."
+    pc "Eh bien, c'est cool."
 
 # game/Scenes/Welch/WelchConversations/welchs1.rpy:34
 translate french welchmarried_5d0c7d8f:
 
     # sst "His parents and I always got along."
-    sst "Je m'entendais toujours bien avec ses parents."
+    sst "Je me suis toujours bien entendue avec ses parents."
 
 # game/Scenes/Welch/WelchConversations/welchs1.rpy:35
 translate french welchmarried_c3bfaae0:
