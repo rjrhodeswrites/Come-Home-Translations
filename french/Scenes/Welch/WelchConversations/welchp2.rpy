@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:13
 translate french welchp2_41fd2921:
@@ -10,25 +10,25 @@ translate french welchp2_41fd2921:
 translate french welchp2_b98d95b5:
 
     # sst "Well, there was Jeremy, but I only fucked him {i}after{/i} he dropped out."
-    sst "Enfin, il y a eu Jeremy, mais je ne l'ai baisé {i}qu'après{/i} qu'il ait abandonné ses études."
+    sst "Enfin, il y a eu Jeremy, mais je ne l'ai baisé {i}qu'après{/i} qu'il a abandonné ses études."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:16
 translate french welchp2_a285fe28:
 
     # sst "And that was only because we bumped into each other at the club and I'd had a bit too much rum."
-    sst "Et c'était juste parce qu'on s'était croisés en boîte et que j'avais un peu trop bu de rhum."
+    sst "Et c'était juste parce qu'on s'était croisés en boîte et que j'avais bu un peu trop de rhum."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:17
 translate french welchp2_bc4efacb:
 
     # sst "I didn't even recognize him until he told me after that he'd always had a crush on me."
-    sst "Je ne l'avais même pas reconnu jusqu'à ce qu'il me dise après coup qu'il avait toujours eu le béguin pour moi."
+    sst "Je ne l'ai même reconnu que lorsqu'il m'a dit, après coup, qu'il avait toujours eu le béguin pour moi."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:19
 translate french welchp2_31a5a00b:
 
     # sst "You're the only one I've taken a risk with, fucking while you're still in my class."
-    sst "Tu es le seul avec qui j'ai pris un risque, en baisant alors que tu es encore dans ma classe."
+    sst "Tu es le seul avec qui j'ai pris un risque, en couchant avec toi alors que tu es encore dans ma classe."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:20
 translate french welchp2_f1a797a3:
@@ -40,7 +40,7 @@ translate french welchp2_f1a797a3:
 translate french welchp2_92a5851e:
 
     # sst "Which is so stupid. I can't believe I did that."
-    sst "C'est tellement stupide. Je n'arrive pas à croire que j'ai fait ça."
+    sst "C'est tellement stupide. Je n'arrive pas à croire que j'aie fait ça."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:24
 translate french welchp2_b4cc7836:
@@ -70,7 +70,7 @@ translate french welchp2_24d4453a:
 translate french welchp2_62e36162:
 
     # sst "That's absolutely why I made you stay late that time to help register voters."
-    sst "C'est exactement pour ça que je t'ai fait rester tard cette fois-là pour aider à inscrire les électeurs."
+    sst "C'est exactement pour ça que je t'ai fait rester après le cours, la fois où on a inscrit des électeurs."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:35
 translate french welchp2_664052a9:
@@ -82,7 +82,7 @@ translate french welchp2_664052a9:
 translate french welchp2_b7e6ebc6:
 
     # sst "Anyway, I know I should wait until you graduate. It's a {i}really{/i} bad idea to get involved with a student."
-    sst "Bref, je sais que je devrais attendre que tu aies ton diplôme. C'est une {i}vraiment{/i} mauvaise idée de sortir avec une élève."
+    sst "Bref, je sais que je devrais attendre que tu aies ton diplôme. C'est {i}vraiment{/i} une mauvaise idée de sortir avec un étudiant."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:38
 translate french welchp2_637b9991:
@@ -118,7 +118,7 @@ translate french welchp2_35ada172:
 translate french welchp2_b9ca7006:
 
     # pc "You're not stupid. I like being with you too."
-    pc "Tu n’es pas bête. J’aime être avec toi aussi."
+    pc "Tu n’es pas bête. J’aime être avec toi, moi aussi."
 
 # game/Scenes/Welch/WelchConversations/welchp2.rpy:47
 translate french welchp2_4d517773:
