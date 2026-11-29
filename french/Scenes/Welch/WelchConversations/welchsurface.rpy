@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 translate french strings:
 
@@ -8,7 +8,7 @@ translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchsurface.rpy:10
     old "Have you ever been arrested for protesting?"
-    new "As-tu déjà été arrêtée pour avoir manifesté ?"
+    new "Tu as déjà été arrêtée pour avoir manifesté ?"
 
     # game/Scenes/Welch/WelchConversations/welchsurface.rpy:14
     old "Who is your closest friend?"
@@ -16,15 +16,15 @@ translate french strings:
 
     # game/Scenes/Welch/WelchConversations/welchsurface.rpy:16
     old "Is your hair always going to be purple?"
-    new "Tes cheveux seront-ils toujours violets ?"
+    new "Tu garderas toujours les cheveux violets ?"
 
     # game/Scenes/Welch/WelchConversations/welchsurface.rpy:18
     old "Does age matter to you in a relationship?"
-    new "L'âge a-t-il de l'importance pour toi dans une relation ?"
+    new "Est-ce que l'âge compte pour toi dans une relation ?"
 
     # game/Scenes/Welch/WelchConversations/welchsurface.rpy:20
     old "Do you want children?"
-    new "Veux-tu des enfants ?"
+    new "Tu veux des enfants ?"
 
     # game/Scenes/Welch/WelchConversations/welchsurface.rpy:22
     old "Are you worried about the state of the world?"
