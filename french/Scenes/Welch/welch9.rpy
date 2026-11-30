@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch9.rpy:12
 translate french welch9_77b3956a:
@@ -10,7 +10,7 @@ translate french welch9_77b3956a:
 translate french welch9_1d38c971:
 
     # "Ms. Welch walks through the class, looking to see how everybody is doing and watching out for any cheaters."
-    "Mme Welch parcourt la classe, vérifiant comment tout le monde s’en sort et guettant les tricheurs."
+    "Mme Welch circule dans la classe pour voir où chacun en est et repérer les tricheurs."
 
 # game/Scenes/Welch/welch9.rpy:16
 translate french welch9_92d9ffe5:
@@ -22,7 +22,7 @@ translate french welch9_92d9ffe5:
 translate french welch9_67c479b9:
 
     # "She does it so slyly, not even looking down as she places it, never missing a step as she continues walking the room."
-    "Elle le fait si discrètement, sans même baisser les yeux pour le poser, sans manquer un pas alors qu’elle continue à parcourir la salle."
+    "Elle le fait très discrètement, sans même baisser les yeux pour le poser, et poursuit sa tournée de la salle sans marquer la moindre pause."
 
 # game/Scenes/Welch/welch9.rpy:18
 translate french welch9_0e4d4622:
@@ -46,7 +46,7 @@ translate french welch9_00e23a96:
 translate french welch9_6bf4ecfb:
 
     # "I'll have to give her a call sometime soon, I guess."
-    "Je vais devoir l’appeler d’ici peu, j’imagine."
+    "Il faudra que je l’appelle bientôt, j’imagine."
 
 # game/Scenes/Welch/welch9.rpy:30
 translate french welch9_af06cabf:
@@ -64,7 +64,7 @@ translate french welch9_9669528e:
 translate french welch9text1_36143372:
 
     # "My phone buzzes in my pocket. Looks like it's a text from Ms. Welch."
-    "Mon téléphone vibre dans ma poche. On dirait que c'est un SMS de Mlle Welch."
+    "Mon téléphone vibre dans ma poche. On dirait que c'est un SMS de Mme Welch."
 
 # game/Scenes/Welch/welch9.rpy:55
 translate french welch9text1_7cd60e3e:
@@ -76,7 +76,7 @@ translate french welch9text1_7cd60e3e:
 translate french welch9text1_fddb0026:
 
     # "Damn, she's so sexy. I can't wait 'til this school year is over and I can hook up with her."
-    "Bon sang, elle est tellement sexy. J'ai hâte que cette année scolaire se termine pour que je puisse sortir avec elle."
+    "Bon sang, elle est tellement sexy. J'ai hâte que l'année universitaire se termine pour pouvoir coucher avec elle."
 
 # game/Scenes/Welch/welch9.rpy:72
 translate french welch9text1_9669528e:
@@ -112,7 +112,7 @@ translate french welch9text3_376882a7:
 translate french welch9text3_8ec0045d:
 
     # "Man, she's so fucking sexy. Really knows how to work me up."
-    "Bon sang, elle est trop sexy. Elle sait vraiment comment m'exciter."
+    "Putain, elle est vraiment trop sexy. Elle sait comment m'exciter."
 
 # game/Scenes/Welch/welch9.rpy:121
 translate french welch9text3_1037bbc3:
@@ -124,7 +124,7 @@ translate french strings:
 
     # game/Scenes/Welch/welch9.rpy:4
     old "You have finished your Social Studies homework. After the scene where you go voting with her, Ms. Welch will give you her phone number in her next class."
-    new "Tu as terminé tes devoirs d'éducation civique. Après la scène où tu vas voter avec elle, Mme Welch te donnera son numéro de téléphone lors de son prochain cours."
+    new "Tu as terminé tes devoirs de sciences sociales. Après la scène où tu vas voter avec elle, Mme Welch te donnera son numéro de téléphone lors de son prochain cours."
 
     # game/Scenes/Welch/welch9.rpy:5
     old "Call her and talk to her and she will start sending you sexy texts at night."
@@ -132,9 +132,9 @@ translate french strings:
 
     # game/Scenes/Welch/welch9.rpy:57
     old "It's really hot"
-    new "C'est vraiment excitant."
+    new "C'est vraiment excitant"
 
     # game/Scenes/Welch/welch9.rpy:61
     old "It's kinda slutty"
-    new "C'est un peu coquin."
+    new "C'est un peu coquin"
 
