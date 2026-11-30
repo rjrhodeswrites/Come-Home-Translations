@@ -1,40 +1,40 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch1.rpy:13
 translate french welch1_712e9a0d:
 
     # "In Social Studies class, Adrian and I sit next to each other, both barely able to stay awake as Ms. Welch explains all the questions and answers on the previous week's test."
-    "En cours d'éducation civique, Adrian et moi sommes assis l'un à côté de l'autre, tous deux à peine capables de rester éveillés tandis que Mme Welch explique toutes les questions et réponses du contrôle de la semaine précédente."
+    "En cours de sciences sociales, Adrian et moi sommes assis l'un à côté de l'autre, tous deux à peine capables de rester éveillés pendant que Mme Welch corrige une à une les questions de l'examen de la semaine dernière."
 
 # game/Scenes/Welch/welch1.rpy:14
 translate french welch1_3c27b26d:
 
     # "Eventually, she stops lecturing and begins walking around the room, passing our graded tests back to us."
-    "Finalement, elle arrête son cours et commence à faire le tour de la classe, nous rendant nos copies corrigées."
+    "Finalement, elle arrête son cours et fait le tour de la classe pour nous rendre nos copies corrigées."
 
 # game/Scenes/Welch/welch1.rpy:18
 translate french welch1_be840a27:
 
     # "When she gets to our desk, Ms. Welch bends down directly in front of us, leaning in close to talk."
-    "Quand elle arrive à notre table, Mme Welch se penche juste devant nous, se rapprochant pour nous parler."
+    "Quand elle arrive à notre table, Mme Welch se penche juste devant nous, tout près, pour nous parler."
 
 # game/Scenes/Welch/welch1.rpy:21
 translate french welch1_45dd1169:
 
     # sst "Adrian, you did very well, good job. Keep up the good work."
-    sst "Adrian, tu t'en es très bien sorti, bravo. Continue comme ça."
+    sst "Adrian, tu t'en es très bien sortie, bravo. Continue comme ça."
 
 # game/Scenes/Welch/welch1.rpy:22
 translate french welch1_0edb1ba9:
 
     # "Then she turns to me. I can barely look at her eyes, because I can see directly down her shirt."
-    "Puis elle se tourne vers moi. J'arrive à peine à la regarder dans les yeux, car je vois directement dans son décolleté."
+    "Puis elle se tourne vers moi. J'arrive à peine à la regarder dans les yeux, car j'ai une vue plongeante sur son décolleté."
 
 # game/Scenes/Welch/welch1.rpy:23
 translate french welch1_991fe8a1:
 
     # "She obviously isn't wearing a bra and her tits are just right there, as if she means for me to see them."
-    "Elle ne porte manifestement pas de soutien-gorge et ses seins sont juste là, comme si elle voulait que je les voie."
+    "Elle ne porte manifestement pas de soutien-gorge et ses seins sont devant moi, comme si elle voulait que je les voie."
 
 # game/Scenes/Welch/welch1.rpy:24
 translate french welch1_c4e0e08b:
@@ -64,13 +64,13 @@ translate french welch1_98b2e4da:
 translate french welch1_738ae4c4:
 
     # "With that, she stands up and walks away from our desk, but not before turning back and giving me a wink."
-    "Sur ce, elle se lève et s'éloigne de notre bureau, mais pas avant de se retourner et de me faire un clin d'œil."
+    "Sur ce, elle se relève et s'éloigne de notre table, non sans s'être retournée pour me faire un clin d'œil."
 
 # game/Scenes/Welch/welch1.rpy:32
 translate french welch1_9fd1424a:
 
     # gg "Wow, Ms. Welch wants your dick real bad."
-    gg "Wow, Mme Welch a vraiment envie de ta bite."
+    gg "Ouah, Mme Welch a vraiment envie de ta bite."
 
 # game/Scenes/Welch/welch1.rpy:33
 translate french welch1_9d64452a:
@@ -88,7 +88,7 @@ translate french welch1_25686266:
 translate french welch1_02f3cc70:
 
     # gg "I mean, they were nice, but that was all for you."
-    gg "Je veux dire, ils étaient jolis, mais c’était juste pour toi."
+    gg "Bon, ils étaient jolis, mais c’était pour toi."
 
 # game/Scenes/Welch/welch1.rpy:36
 translate french welch1_fdec33bf:
@@ -100,7 +100,7 @@ translate french welch1_fdec33bf:
 translate french welch1_60c47d09:
 
     # gg "I would if I were you. She's super-hot."
-    gg "Je le ferais si j’étais toi. Elle est super sexy."
+    gg "À ta place, je le ferais. Elle est super sexy."
 
 # game/Scenes/Welch/welch1.rpy:39
 translate french welch1_420c5f09:
@@ -112,7 +112,7 @@ translate french welch1_420c5f09:
 translate french welch1_a122171b:
 
     # gg "Girls, guys, in-between."
-    gg "Les filles, les garçons, tout ce qu’il y a entre les deux."
+    gg "Les filles, les mecs, et tout ce qu’il y a entre les deux."
 
 # game/Scenes/Welch/welch1.rpy:43
 translate french welch1_b62f924d:
@@ -130,7 +130,7 @@ translate french welch1_4725105a:
 translate french welch1_5b518ef1:
 
     # "Then the class ends and we go about the rest of our school day."
-    "Puis le cours se termine et nous poursuivons notre journée d'école."
+    "Puis le cours se termine et on enchaîne avec le reste de notre journée de cours."
 
 # game/Scenes/Welch/welch1.rpy:48
 translate french welch1_b048110d:
@@ -142,7 +142,7 @@ translate french strings:
 
     # game/Scenes/Welch/welch1.rpy:2
     old "Finish all your social studies homework."
-    new "Fais tous tes devoirs d'éducation civique."
+    new "Fais tous tes devoirs de sciences sociales."
 
     # game/Scenes/Welch/welch1.rpy:3
     old "Then after you have had the scene where you register voters, this scene will happen automatically during Ms. Welch's class."
