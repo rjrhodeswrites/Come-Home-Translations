@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch12.rpy:11
 translate french welch12_3fbcb8bb:
@@ -16,31 +16,31 @@ translate french welch12_5b3bcaa8:
 translate french welch12_3027f462:
 
     # sst "Hey [pcname], can you stay behind and help me with something real quick?"
-    sst "Hé [pcname], tu peux rester un peu pour m'aider rapidement ?"
+    sst "Dis, [pcname], tu peux rester un instant pour m'aider avec un petit truc ?"
 
 # game/Scenes/Welch/welch12.rpy:17
 translate french welch12_9b01b33a:
 
     # pc "Uh, yeah. Sure."
-    pc "Euh, ouais. Bien sûr."
+    pc "Euh, oui. Bien sûr."
 
 # game/Scenes/Welch/welch12.rpy:20
 translate french welch12_d8a8fdec:
 
     # gg "Bye, [pcname]. Have fun."
-    gg "Salut, [pcname]. Amuse-toi bien."
+    gg "Au revoir, [pcname]. Amuse-toi bien."
 
 # game/Scenes/Welch/welch12.rpy:21
 translate french welch12_2946e71d:
 
     # pc "Bye, Adrian."
-    pc "Salut, Adrian."
+    pc "Au revoir, Adrian."
 
 # game/Scenes/Welch/welch12.rpy:22
 translate french welch12_129bb9ac:
 
     # sst "Have a good day, Adrian. See you next class."
-    sst "Passe une bonne journée, Adrian. À tout à l'heure en cours."
+    sst "Passe une bonne journée, Adrian. On se voit au prochain cours."
 
 # game/Scenes/Welch/welch12.rpy:25
 translate french welch12_aaedda96:
@@ -118,7 +118,7 @@ translate french welch12_d47a80d5:
 translate french welch12_102c1b4b:
 
     # pc "How often do you not wear panties underneath that dress?"
-    pc "À quelle fréquence tu ne portes pas de culotte sous cette robe ?"
+    pc "Ça t'arrive souvent de ne pas porter de culotte sous cette robe ?"
 
 # game/Scenes/Welch/welch12.rpy:47
 translate french welch12_1f5d85d1:
@@ -214,7 +214,7 @@ translate french welch12_96090674:
 translate french welch12_4be405a5:
 
     # pc "No problem."
-    pc "Pas de problème."
+    pc "Pas de quoi."
 
 # game/Scenes/Welch/welch12.rpy:77
 translate french welch12_0ef40adf:
@@ -226,13 +226,13 @@ translate french welch12_0ef40adf:
 translate french welch12_bb817983:
 
     # pc "Yeah. Felt great though, Nora."
-    pc "Ouais. C'était génial, Nora."
+    pc "Ouais. Mais c'était génial, Nora."
 
 # game/Scenes/Welch/welch12.rpy:79
 translate french welch12_142c8f39:
 
     # "Just as I'm about to lean in and kiss her, my heart stops and she jumps in horror as the door to the classroom opens."
-    "Au moment où je m'apprête à me pencher pour l'embrasser, mon cœur s'arrête et elle sursaute d'horreur alors que la porte de la salle de classe s'ouvre."
+    "Au moment où je m'apprête à me pencher pour l'embrasser, mon cœur s'arrête et elle sursaute, horrifiée : la porte de la classe s'ouvre."
 
 # game/Scenes/Welch/welch12.rpy:82
 translate french welch12_5c86c9ff:
@@ -244,7 +244,7 @@ translate french welch12_5c86c9ff:
 translate french welch12_1b239da1:
 
     # "Student" "Good morning, Ms. Welch."
-    "Student" "Bonjour, Mme Welch."
+    "Étudiante" "Bonjour, madame Welch."
 
 # game/Scenes/Welch/welch12.rpy:84
 translate french welch12_59614514:
@@ -268,7 +268,7 @@ translate french welch12_885b1965:
 translate french welch12_b3b8b7d5:
 
     # sst "Oh fuck, if she had walked in a minute earlier."
-    sst "Oh merde, si elle était entrée une minute plus tôt."
+    sst "Oh merde, si elle était entrée une minute plus tôt..."
 
 # game/Scenes/Welch/welch12.rpy:90
 translate french welch12_8fcfcaef:
@@ -286,19 +286,19 @@ translate french welch12_4bc19b85:
 translate french welch12_73f7f332:
 
     # pc "That's probably a good idea. We should meet up after school instead."
-    pc "C’est probablement une bonne idée. On devrait plutôt se retrouver après les cours."
+    pc "C’est sans doute plus prudent. On devrait plutôt se retrouver après les cours."
 
 # game/Scenes/Welch/welch12.rpy:93
 translate french welch12_35eafd37:
 
     # sst "Ugh. I'm so mad at myself. My heart is pounding right now, and not in a good way."
-    sst "Pfff. Je m'en veux tellement. Mon cœur bat à tout rompre, et pas dans le bon sens."
+    sst "Pfff. Je m'en veux tellement. Mon cœur bat à tout rompre, et pas pour les bonnes raisons."
 
 # game/Scenes/Welch/welch12.rpy:94
 translate french welch12_7ca31a3a:
 
     # pc "I'm sorry."
-    pc "Je suis désolée."
+    pc "Je suis désolé."
 
 # game/Scenes/Welch/welch12.rpy:95
 translate french welch12_d6512596:
@@ -316,7 +316,7 @@ translate french welch12_08dfe6cf:
 translate french welch12_dfcd7573:
 
     # sst "Don't you dare."
-    sst "Tu oserais pas."
+    sst "N'y pense même pas."
 
 # game/Scenes/Welch/welch12.rpy:98
 translate french welch12_3e7717c0:
@@ -340,7 +340,7 @@ translate french welch12_4af134a7:
 translate french welch12_bc4c46d0:
 
     # pc "Okay. Hope you have a good day."
-    pc "D'accord. Passe une bonne journée."
+    pc "D'accord. Bonne journée."
 
 # game/Scenes/Welch/welch12.rpy:104
 translate french welch12_6003fb25:
@@ -358,7 +358,7 @@ translate french welch12_63023601:
 translate french welch12_51dd60d8:
 
     # sst "Bye, [pcname]."
-    sst "Salut, [pcname]."
+    sst "Au revoir, [pcname]."
 
 # game/Scenes/Welch/welch12.rpy:109
 translate french welch12_039f1b38:
@@ -376,9 +376,9 @@ translate french strings:
 
     # game/Scenes/Welch/welch12.rpy:2
     old "A few days after Ms. Welch asks you to give her some dick after class,"
-    new "Quelques jours après que Mme Welch t'ait demandé de lui donner ta bite après les cours,"
+    new "Quelques jours après la scène où Mme Welch te demande de lui donner ta bite après les cours,"
 
     # game/Scenes/Welch/welch12.rpy:3
     old "this one will happen automatically in her class."
-    new "ça va se passer tout seul dans sa classe."
+    new "cette scène aura lieu automatiquement pendant son cours."
 
