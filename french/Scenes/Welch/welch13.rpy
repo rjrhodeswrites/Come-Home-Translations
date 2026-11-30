@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch13.rpy:9
 translate french welch13a_0a497afe:
@@ -10,13 +10,13 @@ translate french welch13a_0a497afe:
 translate french welch13a_b791c1b0:
 
     # pc "Hey, Ms. Welch. What's up?"
-    pc "Salut, Mme Welch. Quoi de neuf ?"
+    pc "Salut, madame Welch. Qu'est-ce qui se passe ?"
 
 # game/Scenes/Welch/welch13.rpy:14
 translate french welch13a_26f25afc:
 
     # sst "You're still going to call me Ms. Welch? Even after you've had your cock down my throat?"
-    sst "Tu vas continuer à m'appeler Mme Welch ? Même après avoir eu ta bite dans ma gorge ?"
+    sst "Tu vas continuer à m'appeler Madame Welch ? Même après avoir eu ta bite dans ma gorge ?"
 
 # game/Scenes/Welch/welch13.rpy:15
 translate french welch13a_e41b151a:
@@ -40,7 +40,7 @@ translate french welch13a_8e6be72e:
 translate french welch13a_d210e5de:
 
     # sst "I really want to spend some time alone with you, and we shouldn't do things at school anymore."
-    sst "J'ai vraiment envie de passer un moment seul avec toi, et on devrait plus faire ça à l'école."
+    sst "J'ai vraiment envie de passer un moment seule avec toi, et on ne devrait plus faire ça à la fac."
 
 # game/Scenes/Welch/welch13.rpy:21
 translate french welch13a_6d5e2c28:
@@ -58,13 +58,13 @@ translate french welch13a_27af2457:
 translate french welch13a_4d516510:
 
     # sst "If somebody sees us, we're just hanging out, watching a movie."
-    sst "Si quelqu'un nous voit, on sera juste en train de traîner, de regarder un film."
+    sst "Si quelqu'un nous voit, on traîne ensemble, on regarde un film, c'est tout."
 
 # game/Scenes/Welch/welch13.rpy:25
 translate french welch13a_a3dd48c5:
 
     # sst "I mean, I'm not going to fuck you in the movie theater."
-    sst "Je veux dire, je ne vais pas te baiser au cinéma."
+    sst "Enfin, je ne vais pas te baiser au cinéma."
 
 # game/Scenes/Welch/welch13.rpy:27
 translate french welch13a_e529d76f:
@@ -112,13 +112,13 @@ translate french welch13a_5d64633a:
 translate french welch13_828fc0c0:
 
     # "I go to the car and give Nora a bit of a head start before I leave and drive to her house."
-    "Je vais à la voiture et je laisse un peu d’avance à Nora avant de partir et de me rendre chez elle."
+    "Je retourne à la voiture et je laisse à Nora un peu d'avance avant de partir à mon tour chez elle."
 
 # game/Scenes/Welch/welch13.rpy:50
 translate french welch13_7454ff38:
 
     # "When I walk up to the door, somehow she has already stripped out of her clothes and is wearing some sexy lingerie."
-    "Quand j’arrive à la porte, elle s’est déjà déshabillée et porte de la lingerie sexy."
+    "Quand j’arrive à la porte, elle a déjà réussi, je ne sais comment, à se déshabiller, et elle porte de la lingerie sexy."
 
 # game/Scenes/Welch/welch13.rpy:51
 translate french welch13_19a77739:
@@ -130,7 +130,7 @@ translate french welch13_19a77739:
 translate french welch13_9969adeb:
 
     # sst "Let's hurry and get upstairs. I need that dick so bad."
-    sst "Dépêchons-nous de monter. J’ai tellement envie de ta bite."
+    sst "Dépêchons-nous de monter. J'ai tellement envie de ta bite."
 
 # game/Scenes/Welch/welch13.rpy:53
 translate french welch13_30655a95:
@@ -496,7 +496,7 @@ translate french welch13_425cb84f:
 translate french welch13_bf3d1ad9:
 
     # "Flora" "That's one of your students, isn't it?"
-    "Flora" "C'est un de tes élèves, n'est-ce pas ?"
+    "Flora" "C'est un de tes étudiants, non ?"
 
 # game/Scenes/Welch/welch13.rpy:157
 translate french welch13_35080274:
@@ -568,13 +568,13 @@ translate french welch13_b14d406a:
 translate french welch13_634d0d67:
 
     # "Flora" "I can understand why you'd have a hard time waiting though. Damn..."
-    "Flora" "Je comprends pourquoi tu as du mal à attendre, par contre. Bon sang..."
+    "Flora" "Cela dit, je comprends que tu aies du mal à attendre. Bon sang..."
 
 # game/Scenes/Welch/welch13.rpy:173
 translate french welch13_898e7fa8:
 
     # sst "Right?"
-    sst "N'est-ce pas ?"
+    sst "Pas vrai ?"
 
 # game/Scenes/Welch/welch13.rpy:174
 translate french welch13_6ebc91e8:
@@ -586,7 +586,7 @@ translate french welch13_6ebc91e8:
 translate french welch13_0a46721e:
 
     # sst "I'm sorry, babe. I'll talk to you tomorrow."
-    sst "Je suis désolée, chéri. On se parle demain."
+    sst "Je suis désolée, ma belle. On s'appelle demain."
 
 # game/Scenes/Welch/welch13.rpy:178
 translate french welch13_ad6858a2:
@@ -610,19 +610,19 @@ translate french welch13_ddb8d847:
 translate french welch13_15f6acb7:
 
     # "Flora" "Bye!"
-    "Flora" "Salut !"
+    "Flora" "Au revoir !"
 
 # game/Scenes/Welch/welch13.rpy:184
 translate french welch13_f8333c21:
 
     # sst "Bye, honey. Be careful."
-    sst "Salut, chérie. Fais attention."
+    sst "Au revoir, ma chérie. Fais attention à toi."
 
 # game/Scenes/Welch/welch13.rpy:185
 translate french welch13_b5c04e02:
 
     # "Flora" "I will. Love you!"
-    "Flora" "D'accord. Je t'aime !"
+    "Flora" "Promis. Je t'aime !"
 
 # game/Scenes/Welch/welch13.rpy:186
 translate french welch13_5a2d984f:
@@ -634,7 +634,7 @@ translate french welch13_5a2d984f:
 translate french welch13_23e7b00c:
 
     # sst "Sorry. That was awkward."
-    sst "Désolé. C'était gênant."
+    sst "Désolée. C'était gênant."
 
 # game/Scenes/Welch/welch13.rpy:190
 translate french welch13_3dbc31f3:
@@ -700,7 +700,7 @@ translate french welch13_8bd4b3d3:
 translate french welch13_4ba9fb2a:
 
     # pc "What about what Flora said about waiting until after graduation?"
-    pc "Et ce que Flora a dit à propos d'attendre après le bac ?"
+    pc "Et ce que Flora a dit, qu'il fallait attendre que j'aie mon diplôme ?"
 
 # game/Scenes/Welch/welch13.rpy:207
 translate french welch13_c53a10d4:
@@ -724,13 +724,13 @@ translate french welch13_4f62a5a1:
 translate french welch13_bc248687:
 
     # sst "You should probably go home though."
-    sst "Tu devrais probablement rentrer chez toi, par contre."
+    sst "Mais tu devrais sans doute rentrer chez toi."
 
 # game/Scenes/Welch/welch13.rpy:215
 translate french welch13_8053fd22:
 
     # sst "I don't {i}think{/i} anybody else is going to come over, but sometimes people just drop by, you know?"
-    sst "Je ne {i}pense{/i} pas que quelqu’un d’autre va passer, mais parfois les gens débarquent à l’improviste, tu vois ?"
+    sst "Je ne {i}pense{/i} pas que quelqu’un d’autre passe, mais parfois les gens débarquent à l’improviste, tu vois ?"
 
 # game/Scenes/Welch/welch13.rpy:216
 translate french welch13_9f00d552:
@@ -742,7 +742,7 @@ translate french welch13_9f00d552:
 translate french welch13_3fbb9a3c:
 
     # sst "You made me feel really good though."
-    sst "Tu m’as fait vraiment du bien, par contre."
+    sst "En tout cas, tu m’as vraiment fait du bien."
 
 # game/Scenes/Welch/welch13.rpy:218
 translate french welch13_5bbdf78d:
@@ -772,7 +772,7 @@ translate french welch13_c3b0b3b7:
 translate french welch13_e49209a6:
 
     # sst "Maybe even slap my face or choke me a little."
-    sst "Peut-être même me gifler le visage ou m'étrangler un peu."
+    sst "Peut-être même me gifler ou m'étrangler un peu."
 
 # game/Scenes/Welch/welch13.rpy:225
 translate french welch13_c9209504:
@@ -902,5 +902,5 @@ translate french strings:
 
     # game/Scenes/Welch/welch13.rpy:3
     old "At the end of a date, if you've talked to her about her sexual fantasies, she will invite you to go home with her afterward."
-    new "À la fin d'un rendez-vous, si tu lui as parlé de ses fantasmes sexuels, elle t'invitera à rentrer chez elle avec elle après."
+    new "À la fin d'un rendez-vous, si tu lui as parlé de ses fantasmes sexuels, elle t'invitera à la suivre chez elle."
 
