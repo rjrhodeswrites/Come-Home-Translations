@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch2.rpy:15
 translate french welch2a_051e50ab:
@@ -22,13 +22,13 @@ translate french welch2a_c9393d04:
 translate french welch2a_183545ce:
 
     # gg "What's up Ms. Welch?"
-    gg "Qu’y a-t-il, Mme Welch ?"
+    gg "Qu’y a-t-il, madame Welch ?"
 
 # game/Scenes/Welch/welch2.rpy:21
 translate french welch2a_867ebba2:
 
     # sst "I don't usually do this, because I don't want my students to feel like they are forced to participate."
-    sst "Je ne fais pas ça d’habitude, car je ne veux pas que mes élèves aient l’impression d’être obligés de participer."
+    sst "Je ne fais pas ça d’habitude, car je ne veux pas que mes étudiants aient l’impression d’être obligés de participer."
 
 # game/Scenes/Welch/welch2.rpy:22
 translate french welch2a_0079d33b:
@@ -52,7 +52,7 @@ translate french welch2a_eac6f526:
 translate french welch2a_9271756b:
 
     # sst "Me and a bunch of other protesters are going to be out in front of the mayor's mansion, protesting the new law he proposed that will make it illegal to record a peace officer."
-    sst "Avec d’autres manifestants, nous allons nous rassembler devant la résidence du maire pour protester contre la nouvelle loi qu’il a proposée et qui rendra illégal le fait d’enregistrer un agent de la paix."
+    sst "Avec d’autres manifestants, nous allons nous rassembler devant la résidence du maire pour protester contre la nouvelle loi qu’il a proposée et qui rendra illégal le fait de filmer un policier."
 
 # game/Scenes/Welch/welch2.rpy:27
 translate french welch2a_e421ccd5:
@@ -64,13 +64,13 @@ translate french welch2a_e421ccd5:
 translate french welch2a_9efaf711:
 
     # sst "Excuse my language. I just get really pissed off about it."
-    sst "Excuse mon langage. Ça me met vraiment en rogne."
+    sst "Pardon pour le langage. Ça me met vraiment en rogne."
 
 # game/Scenes/Welch/welch2.rpy:30
 translate french welch2a_aa5cacaa:
 
     # sst "Will you come protest with us?"
-    sst "Tu viendras manifester avec nous ?"
+    sst "Vous viendrez manifester avec nous ?"
 
 # game/Scenes/Welch/welch2.rpy:32
 translate french welch2a_bdf5ba9b:
@@ -88,7 +88,7 @@ translate french welch2a_d41d8cd9:
 translate french welch2a_745b1763:
 
     # gg "I'm sorry. I'm with you in spirit though."
-    gg "Désolé. Mais je serai avec vous en pensée."
+    gg "Désolée. Mais je serai avec vous par la pensée."
 
 # game/Scenes/Welch/welch2.rpy:37
 translate french welch2a_8ef030b7:
@@ -100,7 +100,7 @@ translate french welch2a_8ef030b7:
 translate french welch2a_9972390b:
 
     # "This could be my chance to take things further with Ms. Welch. She's obviously interested in me, but the question is, am I interested in her?"
-    "Ça pourrait être l’occasion pour moi d’aller plus loin avec Mlle Welch. Elle s’intéresse clairement à moi, mais la question est : est-ce que je m’intéresse à elle ?"
+    "Ça pourrait être l’occasion pour moi d’aller plus loin avec Mme Welch. Elle s’intéresse clairement à moi, mais la question est : est-ce que je m’intéresse à elle ?"
 
 # game/Scenes/Welch/welch2.rpy:43
 translate french welch2a_a67dc44f:
@@ -118,7 +118,7 @@ translate french welch2a_c87577df:
 translate french welch2a_39c7f7c7:
 
     # pc "I do."
-    pc "Oui."
+    pc "Oui, je vois."
 
 # game/Scenes/Welch/welch2.rpy:46
 translate french welch2a_5c272aa0:
@@ -160,7 +160,7 @@ translate french welch2a_ba8b98d4:
 translate french welch2a_86df4cb8:
 
     # gg "Bye, Ms. Welch."
-    gg "Au revoir, Mme Welch."
+    gg "Au revoir, madame Welch."
 
 # game/Scenes/Welch/welch2.rpy:61
 translate french welch2a_3b826bfe:
@@ -172,7 +172,7 @@ translate french welch2a_3b826bfe:
 translate french welch2a_1593d07c:
 
     # "I know that I had probably ended my chances to hook up with Ms. Welch, but that is okay. I am not very interested in her."
-    "Je sais que j'ai probablement gâché mes chances de sortir avec Mlle Welch, mais ça ne me dérange pas. Elle ne m'intéresse pas vraiment."
+    "Je sais que j'ai probablement gâché mes chances de coucher avec Mme Welch, mais ça ne me dérange pas. Elle ne m'intéresse pas vraiment."
 
 # game/Scenes/Welch/welch2.rpy:64
 translate french welch2a_5f8c889e:
@@ -184,13 +184,13 @@ translate french welch2a_5f8c889e:
 translate french welch2a_fc250843:
 
     # "Ms. Welch is just looking for excuses to see me outside of class. I am pretty sure that she wants to hook up with me."
-    "Mlle Welch cherche juste des excuses pour me voir en dehors des cours. Je suis presque sûr qu'elle veut sortir avec moi."
+    "Mme Welch cherche juste des excuses pour me voir en dehors des cours. Je suis presque sûr qu'elle veut coucher avec moi."
 
 # game/Scenes/Welch/welch2.rpy:67
 translate french welch2a_b368b860:
 
     # "I spend the rest of the day looking forward to hanging out with her that evening."
-    "Je passe le reste de la journée à attendre avec impatience de passer la soirée avec elle."
+    "Je passe le reste de la journée à attendre avec impatience ma soirée avec elle."
 
 # game/Scenes/Welch/welch2.rpy:68
 translate french welch2a_7b7f505d:
@@ -220,7 +220,7 @@ translate french welch2b_5e54afc9:
 translate french welch2b_4873e1fc:
 
     # "I park at a gas station a block away, then walk over to join in."
-    "Je me gare à une station-service à un pâté de maisons de là, puis je marche jusqu'à la manifestation pour m'y joindre."
+    "Je me gare à une station-service à un pâté de maisons de là, puis je rejoins la manifestation à pied."
 
 # game/Scenes/Welch/welch2.rpy:88
 translate french welch2b_d41d8cd9:
@@ -232,7 +232,7 @@ translate french welch2b_d41d8cd9:
 translate french welch2b_3c48b9df:
 
     # sst "Hey, [pcname]. You made it!"
-    sst "Salut, [pcname]. Tu es venue !"
+    sst "Salut, [pcname]. Tu es venu !"
 
 # game/Scenes/Welch/welch2.rpy:90
 translate french welch2b_10c941a0:
@@ -262,7 +262,7 @@ translate french welch2b_5c7a78fe:
 translate french welch2b_c73882fd:
 
     # "For the next two hours, I stand there next to Ms. Welch, holding the sign she had given me and chanting along with the rest of the protesters."
-    "Pendant les deux heures qui suivent, je reste là, à côté de Mme Welch, tenant la pancarte qu’elle m’a donnée et scandant les slogans avec le reste des manifestants."
+    "Pendant les deux heures qui suivent, je reste là, à côté de Mme Welch, à tenir la pancarte qu’elle m’a donnée et à scander les slogans avec le reste des manifestants."
 
 # game/Scenes/Welch/welch2.rpy:99
 translate french welch2b_5e8eb083:
@@ -274,7 +274,7 @@ translate french welch2b_5e8eb083:
 translate french welch2b_f1adeb7c:
 
     # "The police come out, but just watch from the side."
-    "Les policiers sortent, mais se contentent d’observer de loin."
+    "Les policiers arrivent, mais se contentent d’observer à l’écart."
 
 # game/Scenes/Welch/welch2.rpy:101
 translate french welch2b_d9479543:
@@ -292,7 +292,7 @@ translate french welch2b_fb80773f:
 translate french welch2b_bc07d609:
 
     # sst "I'm going out with a few other people to get some drinks at The Pit. You want to come?"
-    sst "Je sors avec quelques autres personnes pour aller boire un verre au Pit. Tu veux venir ?"
+    sst "Je vais boire un verre au Pit avec quelques personnes. Tu veux venir ?"
 
 # game/Scenes/Welch/welch2.rpy:108
 translate french welch2b_505b8c4a:
@@ -304,7 +304,7 @@ translate french welch2b_505b8c4a:
 translate french welch2b_a8c2b3a3:
 
     # sst "Cool, do you mind giving me a ride?"
-    sst "Cool, ça te dérange de me déposer ?"
+    sst "Cool, ça te dérange de m'emmener ?"
 
 # game/Scenes/Welch/welch2.rpy:111
 translate french welch2b_d8ececd3:
@@ -322,7 +322,7 @@ translate french welch2b_2b3d76b4:
 translate french welch2b_6d83838f:
 
     # sst "Hey Flora! I've got a ride, I'll meet you there, okay?"
-    sst "Hé Flora ! J’ai trouvé un moyen de transport, on se retrouve là-bas, d’accord ?"
+    sst "Flora ! J’ai trouvé quelqu'un pour m'emmener, on se retrouve là-bas, d’accord ?"
 
 # game/Scenes/Welch/welch2.rpy:115
 translate french welch2b_a64ce30f:
@@ -340,7 +340,7 @@ translate french welch2b_a69d1e86:
 translate french welch2b_a007602f:
 
     # sst "Do you know where The Pit is?"
-    sst "Tu sais où se trouve The Pit ?"
+    sst "Tu sais où se trouve le Pit ?"
 
 # game/Scenes/Welch/welch2.rpy:124
 translate french welch2b_ee8add67:
@@ -418,13 +418,13 @@ translate french welch2b_e4307059:
 translate french welch2b_97c52ed2:
 
     # "We sit next to each other, chatting and drinking for a while."
-    "On s'assoit l'un à côté de l'autre, on discute et on boit pendant un moment."
+    "On reste assis l'un à côté de l'autre, à discuter et à boire pendant un moment."
 
 # game/Scenes/Welch/welch2.rpy:144
 translate french welch2b_5b31bf57:
 
     # "She is drinking a lot more than me though. Putting away one fruity drink after another while I sip on my beer."
-    "Elle boit beaucoup plus que moi, par contre. Elle enchaîne les cocktails fruités tandis que je sirote ma bière."
+    "Mais elle boit beaucoup plus que moi. Elle enchaîne les cocktails fruités tandis que je sirote ma bière."
 
 # game/Scenes/Welch/welch2.rpy:145
 translate french welch2b_b249c58e:
@@ -436,7 +436,7 @@ translate french welch2b_b249c58e:
 translate french welch2b_c4538e24:
 
     # sst "You know, out of all my students that I teach, for some reason you're my favorite."
-    sst "Tu sais, parmi tous les élèves que j'ai, pour une raison que j'ignore, tu es ma préférée."
+    sst "Tu sais, parmi tous mes étudiants, pour une raison que j'ignore, tu es mon préféré."
 
 # game/Scenes/Welch/welch2.rpy:149
 translate french welch2b_d757cb38:
@@ -478,7 +478,7 @@ translate french welch2b_18d3aeca:
 translate french welch2b_fcf7631e:
 
     # sst "Oh, I was kind of hoping that you had a crush on me."
-    sst "Oh, j'espérais un peu que tu aies le béguin pour moi."
+    sst "Oh, j'espérais un peu que tu avais le béguin pour moi."
 
 # game/Scenes/Welch/welch2.rpy:160
 translate french welch2b_7b90d29a:
@@ -502,7 +502,7 @@ translate french welch2b_1c6133f6:
 translate french welch2b_33e925b1:
 
     # "She leans in and presses her lips against mine, putting her hand on my chest."
-    "Elle se penche et presse ses lèvres contre les miennes, posant sa main sur ma poitrine."
+    "Elle se penche, presse ses lèvres contre les miennes et pose la main sur mon torse."
 
 # game/Scenes/Welch/welch2.rpy:166
 translate french welch2b_60cd15b6:
@@ -556,7 +556,7 @@ translate french welch2b_d41d8cd9_3:
 translate french welch2b_84ee2447:
 
     # sst "Why don't we get out of this place, go back to my house, and you just fuck the shit out of me?"
-    sst "Pourquoi on ne sortirait pas d’ici, pour aller chez moi, et tu me baiserais à fond ?"
+    sst "Pourquoi on ne sortirait pas d'ici pour aller chez moi, où tu me baiserais à fond ?"
 
 # game/Scenes/Welch/welch2.rpy:182
 translate french welch2b_cbaa2e3e:
@@ -598,13 +598,13 @@ translate french welch2b_51a7d17a:
 translate french welch2b_1707079f:
 
     # "Friend" "Whoa Lenora. Isn't that one of your students?"
-    "Friend" "Whoa Lenora. C’est pas un de tes élèves, ça ?"
+    "Amie" "Ouah, Lenora. C’est pas un de tes étudiants, ça ?"
 
 # game/Scenes/Welch/welch2.rpy:194
 translate french welch2b_bbb2210b:
 
     # "Friend" "We probably need to go honey. You're a little drunk."
-    "Friend" "On devrait probablement y aller, chérie. T’es un peu bourrée."
+    "Amie" "On devrait probablement y aller, chérie. T’es un peu bourrée."
 
 # game/Scenes/Welch/welch2.rpy:195
 translate french welch2b_98442e00:
@@ -616,13 +616,13 @@ translate french welch2b_98442e00:
 translate french welch2b_dfe2e74a:
 
     # "Friend" "She doesn't mean it, whatever your name is. She just gets like this when she's drunk."
-    "Friend" "Elle ne pense pas ce qu’elle dit, quel que soit ton nom. Elle est juste comme ça quand elle est bourrée."
+    "Amie" "Elle ne pense pas ce qu’elle dit, quel que soit ton nom. Elle est juste comme ça quand elle est bourrée."
 
 # game/Scenes/Welch/welch2.rpy:197
 translate french welch2b_97b24fa0:
 
     # "Friend" "Let's go honey. I'm going to take you home. Charlie can you help me with her?"
-    "Friend" "Allons-y, chérie. Je vais te ramener à la maison. Charlie, tu peux m’aider avec elle ?"
+    "Amie" "Allons-y, chérie. Je te ramène chez toi. Charlie, tu peux m’aider avec elle ?"
 
 # game/Scenes/Welch/welch2.rpy:199
 translate french welch2b_ffbb58e9:
@@ -634,7 +634,7 @@ translate french welch2b_ffbb58e9:
 translate french welch2b_a718c981:
 
     # "Friend" "Hush, Lenora."
-    "Friend" "Chut, Lenora."
+    "Amie" "Chut, Lenora."
 
 # game/Scenes/Welch/welch2.rpy:204
 translate french welch2b_2019dcf1:
@@ -658,7 +658,7 @@ translate french welch2b_33dbaa40:
 translate french welch2b_554b5eac:
 
     # "With her gone now, I decide to make my way out as well. I'm not drunk at all, having only had a couple of beers."
-    "Maintenant qu’elle est partie, je décide de m’en aller moi aussi. Je ne suis pas du tout ivre, n’ayant bu que quelques bières."
+    "Maintenant qu’elle est partie, je décide de m’en aller moi aussi. Je ne suis pas du tout ivre, puisque je n’ai bu que deux ou trois bières."
 
 # game/Scenes/Welch/welch2.rpy:208
 translate french welch2b_1e8b3b3f:
@@ -670,13 +670,13 @@ translate french welch2b_1e8b3b3f:
 translate french welch2b_9669528e:
 
     # "Later..."
-    "Plus tard…"
+    "Plus tard..."
 
 # game/Scenes/Welch/welch2.rpy:223
 translate french welch2c_051e50ab:
 
     # "Ms. Welch does her normal thing - lecturing about the government and ranting about social injustices."
-    "Mme Welch fait comme d’habitude : elle fait la leçon sur le gouvernement et fulmine contre les injustices sociales."
+    "Mme Welch fait son numéro habituel : elle nous fait la leçon sur le gouvernement et fulmine contre les injustices sociales."
 
 # game/Scenes/Welch/welch2.rpy:224
 translate french welch2c_3894815b:
@@ -700,13 +700,13 @@ translate french welch2c_73dd1a7f:
 translate french welch2c_b2e37ab8:
 
     # "The room gets quiet as everybody focuses on their assignments while Ms. Welch walks around and answers questions."
-    "La salle devient silencieuse alors que tout le monde se concentre sur son devoir tandis que Mme Welch circule et répond aux questions."
+    "Le silence se fait dans la salle : tout le monde se concentre sur son devoir pendant que Mme Welch circule et répond aux questions."
 
 # game/Scenes/Welch/welch2.rpy:232
 translate french welch2c_8f5e5931:
 
     # "When she walks over next to me, she leans down and whispers into my ear, low enough that the other students wouldn't hear."
-    "Quand elle s'approche de moi, elle se penche et me chuchote à l'oreille, assez bas pour que les autres élèves n'entendent pas."
+    "Quand elle s'approche de moi, elle se penche et me chuchote à l'oreille, assez bas pour que les autres étudiants n'entendent pas."
 
 # game/Scenes/Welch/welch2.rpy:233
 translate french welch2c_c1bb5253:
@@ -742,7 +742,7 @@ translate french welch2c_72054404:
 translate french welch2c_88873b78:
 
     # pc "It's okay, Ms. Welch."
-    pc "Ce n’est pas grave, Mme Welch."
+    pc "Ce n’est pas grave, madame Welch."
 
 # game/Scenes/Welch/welch2.rpy:242
 translate french welch2c_d41d8cd9_2:
@@ -754,7 +754,7 @@ translate french welch2c_d41d8cd9_2:
 translate french welch2c_42895954:
 
     # sst "I don't remember everything that I said to you, but I do want you to know this..."
-    sst "Je ne me souviens pas de tout ce que je vous ai dit, mais je veux que vous sachiez ceci…"
+    sst "Je ne me souviens pas de tout ce que je t'ai dit, mais je veux que tu saches ceci…"
 
 # game/Scenes/Welch/welch2.rpy:245
 translate french welch2c_d41d8cd9_3:
@@ -766,19 +766,19 @@ translate french welch2c_d41d8cd9_3:
 translate french welch2c_2ccec957:
 
     # sst "I meant every word of it."
-    sst "Je pensais chaque mot."
+    sst "J'en pensais chaque mot."
 
 # game/Scenes/Welch/welch2.rpy:249
 translate french welch2c_58c04b6b:
 
     # "With that, she continues walking the class, her hips swaying seductively."
-    "Sur ces mots, elle continue à parcourir la classe, ses hanches se balançant de manière séduisante."
+    "Sur ces mots, elle reprend sa tournée de la classe, en ondulant des hanches de façon séduisante."
 
 # game/Scenes/Welch/welch2.rpy:250
 translate french welch2c_3ddecadb:
 
     # "And my dick is hard as a rock in the middle of Social Studies. Great."
-    "Et ma bite est dure comme de la pierre en plein cours d’histoire-géographie. Super."
+    "Et ma bite est dure comme de la pierre en plein cours de Sciences Sociales. Super."
 
 # game/Scenes/Welch/welch2.rpy:251
 translate french welch2c_d2173428:
@@ -802,11 +802,11 @@ translate french strings:
 
     # game/Scenes/Welch/welch2.rpy:6
     old "After Ms. Welch has flirted with you a bit in class, she will invite you to join her at a protest."
-    new "Après que Mme Welch ait un peu flirté avec toi en classe, elle t'invitera à la rejoindre à une manif."
+    new "Une fois que Mme Welch aura un peu flirté avec toi en classe, elle t'invitera à la rejoindre à une manif."
 
     # game/Scenes/Welch/welch2.rpy:152
     old "Because I like you"
-    new "Parce que tu me plais"
+    new "Parce que vous me plaisez"
 
     # game/Scenes/Welch/welch2.rpy:155
     old "Because I believe in the cause"
@@ -818,5 +818,5 @@ translate french strings:
 
     # game/Scenes/Welch/welch2.rpy:184
     old "You're really drunk, Ms. Welch"
-    new "T'es vraiment bourrée, Mme Welch"
+    new "Vous êtes vraiment ivre, madame Welch"
 
