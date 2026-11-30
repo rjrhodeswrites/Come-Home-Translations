@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch8.rpy:11
 translate french welch8_e370a99a:
@@ -10,13 +10,13 @@ translate french welch8_e370a99a:
 translate french welch8_ac72d3bc:
 
     # "When it is time to leave, she approaches and stops me, asking me to stay back for a moment."
-    "Au moment de partir, elle s’approche et m’arrête, me demandant de rester un instant."
+    "Au moment de partir, elle s’approche, m’arrête et me demande de rester un instant."
 
 # game/Scenes/Welch/welch8.rpy:14
 translate french welch8_ed639bcf:
 
     # sst "Hey, [pcname]. I was wondering if you would want to come with me to do our early voting this evening?"
-    sst "Salut, [pcname]. Je me demandais si tu voudrais venir avec moi pour voter ce soir ?"
+    sst "Salut, [pcname]. Je me demandais si tu voudrais venir avec moi voter par anticipation ce soir ?"
 
 # game/Scenes/Welch/welch8.rpy:15
 translate french welch8_49f56cb1:
@@ -28,7 +28,7 @@ translate french welch8_49f56cb1:
 translate french welch8_828d6de8:
 
     # sst "That's fine, so do I. The booths are open until seven."
-    sst "Ce n’est pas grave, moi aussi. Les bureaux de vote sont ouverts jusqu’à sept heures."
+    sst "Ce n’est pas grave, moi aussi. Les bureaux de vote sont ouverts jusqu’à 19 heures."
 
 # game/Scenes/Welch/welch8.rpy:23
 translate french welch8_7730cc66:
@@ -40,13 +40,13 @@ translate french welch8_7730cc66:
 translate french welch8_60af7c4c:
 
     # sst "No problem. See you around then."
-    sst "Pas de problème. À tout à l'heure alors."
+    sst "Pas de problème. À une prochaine fois, alors."
 
 # game/Scenes/Welch/welch8.rpy:27
 translate french welch8_6ef548be:
 
     # "I leave Ms. Welch's class, knowing that I missed out on something. It's really not a good idea to continue any sort of relationship with her though."
-    "Je quitte la classe de Mme Welch, sachant que j'ai raté quelque chose. Ce n'est vraiment pas une bonne idée de continuer à entretenir une quelconque relation avec elle."
+    "Je quitte la classe de Mme Welch avec le sentiment d'avoir raté quelque chose. Mais ce n'est vraiment pas une bonne idée d'entretenir une quelconque relation avec elle."
 
 # game/Scenes/Welch/welch8.rpy:28
 translate french welch8_f1418a3f:
@@ -64,7 +64,7 @@ translate french welch8_f836da85:
 translate french welch8_d1ebe2c4:
 
     # sst "Just come pick me up here when you get off work."
-    sst "Viens juste me chercher ici quand tu auras fini de travailler."
+    sst "Viens simplement me chercher ici en sortant du travail."
 
 # game/Scenes/Welch/welch8.rpy:35
 translate french welch8_01937090:
@@ -82,19 +82,19 @@ translate french welch8_6042819c:
 translate french welch8_fc175b3b:
 
     # "I leave her class and go on to the next, looking forward to hanging out with her again that evening."
-    "Je quitte sa classe et passe à la suivante, impatient de passer du temps avec elle ce soir-là."
+    "Je quitte sa classe et passe au cours suivant, impatient de la retrouver ce soir."
 
 # game/Scenes/Welch/welch8.rpy:52
 translate french welch8date_41e59cbe:
 
     # "I'm supposed to pick up Ms. Welch to go vote, so I start heading towards the school."
-    "Je suis censé passer prendre Mme Welch pour aller voter, alors je me dirige vers l'école."
+    "Je suis censé passer prendre Mme Welch pour aller voter, alors je me dirige vers la fac."
 
 # game/Scenes/Welch/welch8.rpy:53
 translate french welch8date_e9477873:
 
     # "I pull up front of the school and see that she's standing outside waiting for me, looking beautiful."
-    "Je m'arrête devant l'école et je la vois debout dehors qui m'attend, elle est magnifique."
+    "Je m'arrête devant la fac et je la vois qui m'attend dehors, magnifique."
 
 # game/Scenes/Welch/welch8.rpy:54
 translate french welch8date_d46f44ce:
@@ -112,19 +112,19 @@ translate french welch8date_19ccb77a:
 translate french welch8date_02521388:
 
     # sst "Woo! Let's vote!"
-    sst "Woo ! Allons voter !"
+    sst "Youhou ! Allons voter !"
 
 # game/Scenes/Welch/welch8.rpy:61
 translate french welch8date_0f3cf124:
 
     # pc "Ha! You're ready for this, huh?"
-    pc "Ha ! T'es prête pour ça, hein ?"
+    pc "Ha ! Vous êtes prête, hein ?"
 
 # game/Scenes/Welch/welch8.rpy:62
 translate french welch8date_d1363569:
 
     # sst "Hell yes I am! I look forward to this every year."
-    sst "Et comment que je le suis ! J'attends ça avec impatience chaque année."
+    sst "Et comment ! J'attends ça avec impatience chaque année."
 
 # game/Scenes/Welch/welch8.rpy:63
 translate french welch8date_2e3ddbf8:
@@ -154,7 +154,7 @@ translate french welch8date_f8aea9e5:
 translate french welch8date_65a95876:
 
     # sst "Like nobody cares about voting anymore, so all these old white dudes get to decide what happens in our country."
-    sst "C'est comme si plus personne ne s'intéressait au vote, alors tous ces vieux blancs décident de ce qui se passe dans notre pays."
+    sst "C'est comme si plus personne ne s'intéressait au vote, alors ce sont tous ces vieux Blancs qui décident de ce qui se passe dans notre pays."
 
 # game/Scenes/Welch/welch8.rpy:70
 translate french welch8date_ec17810b:
@@ -184,19 +184,19 @@ translate french welch8date_0cbc266f:
 translate french welch8date_09fa6cb0:
 
     # sst "See how easy that was? I just will never understand why more people don't just go do it."
-    sst "Tu vois comme c’était facile ? Je ne comprendrai jamais pourquoi plus de gens ne le font pas."
+    sst "Tu vois comme c’était facile ? Je ne comprendrai jamais pourquoi les gens ne sont pas plus nombreux à le faire."
 
 # game/Scenes/Welch/welch8.rpy:89
 translate french welch8date_2b774f4b:
 
     # "Back in the car, she puts her hand on my shoulder."
-    "De retour dans la voiture, elle pose sa main sur mon épaule."
+    "De retour dans la voiture, elle pose la main sur mon épaule."
 
 # game/Scenes/Welch/welch8.rpy:90
 translate french welch8date_3487914a:
 
     # sst "Hey, [pcname]? Before we go back to the school, would you want to maybe grab a bite to eat somewhere? I'm starving!"
-    sst "Hé, [pcname] ? Avant de retourner à l'école, ça te dirait d'aller manger un morceau quelque part ? Je meurs de faim !"
+    sst "Dis, [pcname] ? Avant de retourner à la fac, ça te dirait d'aller manger un morceau quelque part ? Je meurs de faim !"
 
 # game/Scenes/Welch/welch8.rpy:93
 translate french welch8date_d251e37e:
@@ -214,7 +214,7 @@ translate french welch8date_edc1e092:
 translate french welch8date_fdc38997:
 
     # pc "I guess that's okay."
-    pc "Je suppose que ça va."
+    pc "Bon, d'accord."
 
 # game/Scenes/Welch/welch8.rpy:97
 translate french welch8date_0ad4fc7f:
@@ -250,13 +250,13 @@ translate french welch8date_baa82516:
 translate french welch8date_2352f145:
 
     # sst "So how have you been doing in school? You're doing great in my class, but what about the others?"
-    sst "Alors, comment ça se passe à l'école ? Tu t'en sors très bien dans mon cours, mais qu'en est-il des autres ?"
+    sst "Alors, comment ça se passe en cours ? Tu t'en sors très bien dans le mien, mais qu'en est-il des autres ?"
 
 # game/Scenes/Welch/welch8.rpy:105
 translate french welch8date_306db6b2:
 
     # pc "I'm doing well. It's all pretty easy this semester. I did all my hard classes down in Brazil."
-    pc "Je m'en sors bien. Tout est assez facile ce semestre. J'ai suivi tous mes cours difficiles au Brésil."
+    pc "Je m'en sors bien. Tout est assez facile ce semestre. J'ai fait tous les cours difficiles au Brésil."
 
 # game/Scenes/Welch/welch8.rpy:106
 translate french welch8date_1128d67d:
@@ -316,13 +316,13 @@ translate french welch8date_98d921ae:
 translate french welch8date_4802059e:
 
     # fr "How do you know, [pcname]?"
-    fr "Comment tu le connais, [pcname] ?"
+    fr "Comment tu connais [pcname] ?"
 
 # game/Scenes/Welch/welch8.rpy:125
 translate french welch8date_eef5640a:
 
     # sst "Oh, well he's in my class. We just went to go vote and figured we'd get a bite to eat."
-    sst "Oh, eh bien, il est dans ma classe. On vient d’aller voter et on s’est dit qu’on allait manger un morceau."
+    sst "Oh, eh bien, il est dans ma classe. On vient d'aller voter et on s'est dit qu'on irait manger un morceau."
 
 # game/Scenes/Welch/welch8.rpy:126
 translate french welch8date_896d0e76:
@@ -346,7 +346,7 @@ translate french welch8date_3138a93f:
 translate french welch8date_ed252a8a:
 
     # fr "Just from here. She comes in and gets a burger all the time!"
-    fr "C'est ici qu'on s'est rencontrés. Elle vient tout le temps manger un hamburger !"
+    fr "On se connaît d'ici, c'est tout. Elle vient tout le temps manger un burger !"
 
 # game/Scenes/Welch/welch8.rpy:130
 translate french welch8date_08efffd7:
@@ -370,7 +370,7 @@ translate french welch8date_c96db39f:
 translate french welch8date_31d8233e:
 
     # fr "Oh nothing. We had a bit of history, but it's over now."
-    fr "Oh, rien. On a eu une petite histoire, mais c'est fini maintenant."
+    fr "Oh, rien de spécial. On a eu une petite histoire, mais c'est fini maintenant."
 
 # game/Scenes/Welch/welch8.rpy:138
 translate french welch8date_78da6e12:
@@ -418,7 +418,7 @@ translate french welch8date_d8e78862:
 translate french welch8date_918ecf60:
 
     # fr "Not exclusive or anything, but we enjoy each other's company."
-    fr "On n'est pas exclusifs ni rien, mais on apprécie la compagnie l'un de l'autre."
+    fr "On n'est pas exclusifs ou quoi, mais on aime passer du temps ensemble."
 
 # game/Scenes/Welch/welch8.rpy:148
 translate french welch8date_fef9522c:
@@ -466,13 +466,13 @@ translate french welch8date_aa0dc8a1:
 translate french welch8date_cd2d7012:
 
     # sst "Man, I can't believe you blew it with her."
-    sst "Mec, j'arrive pas à croire que t'aies tout gâché avec elle."
+    sst "La vache, je n'arrive pas à croire que tu aies tout gâché avec elle."
 
 # game/Scenes/Welch/welch8.rpy:162
 translate french welch8date_52d2fdd9:
 
     # sst "Big oof there."
-    sst "C'est vraiment dommage."
+    sst "Aïe, ça fait mal."
 
 # game/Scenes/Welch/welch8.rpy:164
 translate french welch8date_6ab19db4:
@@ -556,13 +556,13 @@ translate french welch8date_3138a93f_1:
 translate french welch8date_d69080bf:
 
     # sst "We met at a Black Lives Matters protest once and hung out."
-    sst "On s'est rencontrés une fois à une manif Black Lives Matter et on a traîné ensemble."
+    sst "On s'est rencontrées une fois à une manif Black Lives Matter et on a traîné ensemble."
 
 # game/Scenes/Welch/welch8.rpy:183
 translate french welch8date_75eaadd9:
 
     # gl "Yeah, man. Sometimes you just gotta march. I got thrown in jail for that one."
-    gl "Ouais, mec. Parfois, il faut juste descendre dans la rue. Je me suis fait jeter en prison pour ça."
+    gl "Ouais, mec. Parfois, il faut juste descendre dans la rue. Je me suis fait embarquer pour celle-là."
 
 # game/Scenes/Welch/welch8.rpy:184
 translate french welch8date_3d6983c0:
@@ -652,25 +652,25 @@ translate french welch8date_97bcec87:
 translate french welch8date_51ff6f14:
 
     # sst "Oh, thank the gods, I was afraid I might have made a big mistake here."
-    sst "Oh, Dieu merci, j'avais peur d'avoir fait une grosse erreur."
+    sst "Oh, ouf, j'avais peur d'avoir fait une grosse erreur."
 
 # game/Scenes/Welch/welch8.rpy:208
 translate french welch8date_1f998150:
 
     # sst "Oh okay. No problem then."
-    sst "Oh d'accord. Pas de problème alors."
+    sst "Oh, d'accord. Pas de problème, alors."
 
 # game/Scenes/Welch/welch8.rpy:210
 translate french welch8date_c63e8c62:
 
     # "Ms. Welch and I have a somewhat uncomfortable dinner, then I take her back to the school and drop her off near her car."
-    "Mme Welch et moi passons un dîner un peu gênant, puis je la ramène à l'école et la dépose près de sa voiture."
+    "Le dîner avec Mme Welch est un peu gênant, puis je la ramène à la fac et la dépose près de sa voiture."
 
 # game/Scenes/Welch/welch8.rpy:211
 translate french welch8date_070b1822:
 
     # "It's not a good idea to get involved with her any more than I already am."
-    "Ce n'est pas une bonne idée de m'impliquer davantage avec elle que je ne le suis déjà."
+    "Ce n'est pas une bonne idée de m'impliquer avec elle plus que je ne le suis déjà."
 
 # game/Scenes/Welch/welch8.rpy:216
 translate french welch8date_a7710f60:
@@ -682,7 +682,7 @@ translate french welch8date_a7710f60:
 translate french welch8date_2103e901:
 
     # sst "I should tell you, I'm really bad at controlling my urges. And sometimes my urges get me into trouble."
-    sst "Je dois te dire que j'ai beaucoup de mal à contrôler mes pulsions. Et parfois, mes pulsions me causent des ennuis."
+    sst "Je dois te dire que j'ai beaucoup de mal à contrôler mes pulsions. Et parfois, elles me causent des ennuis."
 
 # game/Scenes/Welch/welch8.rpy:218
 translate french welch8date_27c38463:
@@ -712,13 +712,13 @@ translate french welch8date_34b44705:
 translate french welch8date_4a831597:
 
     # sst "If we can keep things calm and on the down-low for now though, after you graduate, maybe we could see where things go, okay?"
-    sst "Mais si on peut rester discrets pour l’instant, une fois que tu auras obtenu ton diplôme, on pourra peut-être voir où ça nous mène, d’accord ?"
+    sst "Mais si on reste discrets pour l’instant, une fois que tu auras ton diplôme, on pourra peut-être voir où ça nous mène, d’accord ?"
 
 # game/Scenes/Welch/welch8.rpy:224
 translate french welch8date_6c48c73f:
 
     # pc "That sounds good Ms. Welch."
-    pc "Ça me va, Mme Welch."
+    pc "Ça me va, madame Welch."
 
 # game/Scenes/Welch/welch8.rpy:225
 translate french welch8date_5ff805f3:
@@ -736,13 +736,13 @@ translate french welch8date_001845b4:
 translate french welch8date_ea33992e:
 
     # "We chit-chat a little while we eat, just about school and politics. Nothing super interesting."
-    "On bavarde un peu pendant qu’on mange, juste à propos de l’école et de politique. Rien de très intéressant."
+    "On bavarde un peu pendant qu’on mange, juste des cours et de politique. Rien de très intéressant."
 
 # game/Scenes/Welch/welch8.rpy:230
 translate french welch8date_586b1732:
 
     # "Then, when we're done, I drive her back to her car at the school."
-    "Puis, quand on a fini, je la raccompagne à sa voiture à l'école."
+    "Puis, quand on a fini, je la raccompagne à sa voiture, à la fac."
 
 # game/Scenes/Welch/welch8.rpy:235
 translate french welch8date_e684ed1f:
@@ -766,7 +766,7 @@ translate french welch8date_3daf6d31:
 translate french welch8date_f13707ef:
 
     # sst "I wish I could invite you over to my house. I'd love to spend some more time with you. Hear you say my name some more."
-    sst "J'aimerais pouvoir t'inviter chez moi. J'adorerais passer plus de temps avec toi. T'entendre prononcer mon nom encore plus souvent."
+    sst "J'aimerais pouvoir t'inviter chez moi. J'adorerais passer plus de temps avec toi. T'entendre dire mon nom encore et encore."
 
 # game/Scenes/Welch/welch8.rpy:239
 translate french welch8date_0ef672f8:
@@ -814,7 +814,7 @@ translate french strings:
 
     # game/Scenes/Welch/welch8.rpy:4
     old "After the scene where you join her in a protest, this will happen in her next class."
-    new "Après la scène où tu la rejoins lors d’une manifestation, ça se passera dans son prochain cours."
+    new "Après la scène où tu la rejoins à une manifestation, cette scène aura lieu pendant son cours suivant."
 
     # game/Scenes/Welch/welch8.rpy:18
     old "Okay sounds good"
