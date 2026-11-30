@@ -1,16 +1,16 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welchsleepover.rpy:3
 translate french welchsleepover_60772138:
 
     # sst "Good, let's get ready for bed then. I'm exhausted."
-    sst "Bien, préparons-nous à aller au lit alors. Je suis épuisée."
+    sst "Bien, allons nous coucher, alors. Je suis épuisée."
 
 # game/Scenes/Welch/welchsleepover.rpy:5
 translate french welchsleepover_324c58ca:
 
     # "We brush our teeth and get ready for bed, then lie together, holding each other close."
-    "On se brosse les dents et on se prépare pour aller au lit, puis on s'allonge ensemble, enlacés."
+    "On se brosse les dents et on se prépare pour la nuit, puis on s'allonge, serrés l'un contre l'autre."
 
 # game/Scenes/Welch/welchsleepover.rpy:7
 translate french welchsleepover_fa86adb6:
@@ -28,7 +28,7 @@ translate french welchsleepover_85e75757:
 translate french welchsleepover_51f2ba34:
 
     # sst "I feel safe with you, like I haven't with any man in a long time."
-    sst "Je me sens en sécurité avec toi, comme je ne l'ai pas été avec un homme depuis longtemps."
+    sst "Je me sens en sécurité avec toi, comme cela ne m'était pas arrivé avec un homme depuis longtemps."
 
 # game/Scenes/Welch/welchsleepover.rpy:10
 translate french welchsleepover_309efed4:
@@ -82,7 +82,7 @@ translate french welchsleepover_06ffce5e:
 translate french welchsleepover_daeb21c6:
 
     # "I hold her close and fall asleep quickly, sleeping soundly through the night."
-    "Je la serre contre moi et je m'endors rapidement, dormant profondément toute la nuit."
+    "Je la serre contre moi, je m'endors rapidement et je dors profondément toute la nuit."
 
 # game/Scenes/Welch/welchsleepover.rpy:26
 translate french welchsleepover_4b3ebb69:
@@ -94,7 +94,7 @@ translate french welchsleepover_4b3ebb69:
 translate french welchsleepover_1bb89dc0:
 
     # "She's not in bed with me anymore, but I smell the scent of fresh coffee coming from downstairs."
-    "Elle n'est plus au lit avec moi, mais je sens l'odeur du café frais qui monte de l'étage inférieur."
+    "Elle n'est plus dans le lit, mais je sens l'odeur du café qui monte du rez-de-chaussée."
 
 # game/Scenes/Welch/welchsleepover.rpy:31
 translate french welchcoffee_b61ee1d9:
