@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch10.rpy:18
 translate french welch10_aad00f97:
 
     # "My phone buzzes in my pocket and I pull it out to see Ms. Welch is calling."
-    "Mon téléphone vibre dans ma poche et je le sors pour voir que c'est Mme Welch qui m'appelle."
+    "Mon téléphone vibre dans ma poche et je le sors : c'est Mme Welch qui m'appelle."
 
 # game/Scenes/Welch/welch10.rpy:23
 translate french welch10_d41d8cd9:
@@ -34,7 +34,7 @@ translate french welch10_1ae2deb7:
 translate french welch10_078236a0:
 
     # sst "Are you sure? I might make it worth your while."
-    sst "Tu es sûre ? Je pourrais faire en sorte que ça en vaille la peine."
+    sst "Tu es sûr ? Je pourrais faire en sorte que ça en vaille la peine."
 
 # game/Scenes/Welch/welch10.rpy:37
 translate french welch10_c8a6158e:
@@ -70,7 +70,7 @@ translate french welch10_a0ce77c9:
 translate french welch10_ea818795:
 
     # sst "See you when you get here!"
-    sst "À tout à l’heure quand tu arriveras !"
+    sst "À tout à l’heure !"
 
 # game/Scenes/Welch/welch10.rpy:49
 translate french welch10_09ce3077:
@@ -82,13 +82,13 @@ translate french welch10_09ce3077:
 translate french welch10_39eec188:
 
     # "About an hour later, I follow the directions she sent me to get to her house, and find the place already crowded with people."
-    "Environ une heure plus tard, je suis les indications qu’elle m’a envoyées pour me rendre chez elle, et je trouve l’endroit déjà bondé de monde."
+    "Environ une heure plus tard, je suis les indications qu’elle m’a envoyées pour me rendre chez elle, et je trouve la maison déjà bondée."
 
 # game/Scenes/Welch/welch10.rpy:54
 translate french welch10_0a90c9e5:
 
     # "Wow, she lives in a much nicer place than I expected."
-    "Waouh, elle vit dans un endroit bien plus sympa que ce à quoi je m’attendais."
+    "Ouah, elle habite un endroit bien plus chic que je ne l’imaginais."
 
 # game/Scenes/Welch/welch10.rpy:55
 translate french welch10_b893ab19:
@@ -100,7 +100,7 @@ translate french welch10_b893ab19:
 translate french welch10_95c7f137:
 
     # "Finally, I spot Ms. Welch, waving at me and I make my way over to her."
-    "Finalement, j’aperçois Mlle Welch, qui me fait signe, et je me fraye un chemin jusqu’à elle."
+    "Finalement, j’aperçois Mme Welch, qui me fait signe, et je me fraye un chemin jusqu’à elle."
 
 # game/Scenes/Welch/welch10.rpy:59
 translate french welch10_955f035b:
@@ -112,7 +112,7 @@ translate french welch10_955f035b:
 translate french welch10_a4762bff:
 
     # "She puts her arm around me and pulls me into a sort of side-hug."
-    "Elle passe son bras autour de moi et m'attire vers elle dans une sorte d’étreinte latérale."
+    "Elle passe son bras autour de moi et m'attire contre elle, épaule contre épaule."
 
 # game/Scenes/Welch/welch10.rpy:64
 translate french welch10_d41d8cd9_2:
@@ -154,13 +154,13 @@ translate french welch10_039b8b03:
 translate french welch10_194c0598:
 
     # "Then there's a commotion as somebody calls out from the other room."
-    "Puis il y a de l'agitation quand quelqu'un crie depuis l'autre pièce."
+    "Puis c'est l'agitation : quelqu'un appelle depuis l'autre pièce."
 
 # game/Scenes/Welch/welch10.rpy:73
 translate french welch10_8759b845:
 
     # "Woman" "They're about to announce the results!"
-    "Woman" "Ils sont sur le point d'annoncer les résultats !"
+    "Femme" "Ils sont sur le point d'annoncer les résultats !"
 
 # game/Scenes/Welch/welch10.rpy:74
 translate french welch10_53adbe42:
@@ -178,19 +178,19 @@ translate french welch10_c26d15d6:
 translate french welch10_19d13d88:
 
     # "Then they announce the winner of the election and it must have been who everybody wanted, because they all start cheering."
-    "Puis ils annoncent le vainqueur de l’élection et ça devait être celui que tout le monde voulait, car ils se mettent tous à acclamer."
+    "Puis ils annoncent le vainqueur de l’élection, et ça devait être celui que tout le monde voulait, car tout le monde se met à pousser des cris de joie."
 
 # game/Scenes/Welch/welch10.rpy:79
 translate french welch10_f2a8669a:
 
     # "Ms. Welch jumps up and down and everybody claps and yells."
-    "Mme Welch saute de joie et tout le monde applaudit et crie."
+    "Mme Welch saute de joie et tout le monde applaudit en criant."
 
 # game/Scenes/Welch/welch10.rpy:80
 translate french welch10_5a67e61b:
 
     # "The room is practically deafening."
-    "La pièce est pratiquement assourdissante."
+    "Le bruit est assourdissant dans la pièce."
 
 # game/Scenes/Welch/welch10.rpy:83
 translate french welch10_f77cdf18:
@@ -220,7 +220,7 @@ translate french welch10_ec648553:
 translate french welch10_a3762233:
 
     # sst "Woo! Time to party!"
-    sst "Woo ! C’est l’heure de faire la fête !"
+    sst "Youhou ! Place à la fête !"
 
 # game/Scenes/Welch/welch10.rpy:90
 translate french welch10_cc26f36e:
@@ -232,7 +232,7 @@ translate french welch10_cc26f36e:
 translate french welch10_d173054d:
 
     # "Everybody cheers again and starts moving around away from the television once more, gathering to different areas of the house."
-    "Tout le monde applaudit à nouveau et commence à s’éloigner de la télévision, se rassemblant dans différentes pièces de la maison."
+    "Tout le monde applaudit à nouveau, puis s’éloigne de la télévision et se disperse dans les différentes pièces de la maison."
 
 # game/Scenes/Welch/welch10.rpy:94
 translate french welch10_1925f9ed:
@@ -244,7 +244,7 @@ translate french welch10_1925f9ed:
 translate french welch10_5323f89c:
 
     # sst "I have to go mingle a bit, but I'll catch up with you in a little while, okay?"
-    sst "Je dois aller faire un tour, mais je te rejoins dans un petit moment, d’accord ?"
+    sst "Je dois aller saluer un peu tout le monde, mais je te rejoins dans un petit moment, d’accord ?"
 
 # game/Scenes/Welch/welch10.rpy:96
 translate french welch10_9945ea85:
@@ -262,7 +262,7 @@ translate french welch10_f917dfef:
 translate french welch10_dea68e20:
 
     # "Then she smiles and turns towards another group of people and easily slides into their conversation."
-    "Puis elle sourit et se tourne vers un autre groupe de personnes, s’immisçant facilement dans leur conversation."
+    "Puis elle sourit, se tourne vers un autre groupe et se glisse sans peine dans leur conversation."
 
 # game/Scenes/Welch/welch10.rpy:101
 translate french welch10_e9307243:
@@ -280,43 +280,43 @@ translate french welch10a_b1c0cc12:
 translate french welch10a_3a8a6bb0:
 
     # "Blonde Woman" "Hey there. Come for a look, or are you getting in with us?"
-    "Blonde Woman" "Salut. Tu viens juste jeter un œil, ou tu te joins à nous ?"
+    "Blonde" "Salut. Tu viens juste mater, ou tu nous rejoins ?"
 
 # game/Scenes/Welch/welch10.rpy:109
 translate french welch10a_1535fb33:
 
     # pc "I'm not sure there's enough room in there for me."
-    pc "Je ne suis pas sûre qu’il y ait assez de place pour moi là-dedans."
+    pc "Je ne suis pas sûr qu’il y ait assez de place pour moi là-dedans."
 
 # game/Scenes/Welch/welch10.rpy:110
 translate french welch10a_b99ae1a8:
 
     # bthtmilf "It's okay baby, you can sit on my lap."
-    bthtmilf "C’est bon, chérie, tu peux t’asseoir sur mes genoux."
+    bthtmilf "C’est bon, mon chou, tu peux t’asseoir sur mes genoux."
 
 # game/Scenes/Welch/welch10.rpy:111
 translate french welch10a_3926d294:
 
     # "Blonde Woman" "Woah, hold on there. I saw him first."
-    "Blonde Woman" "Woah, attends un peu. C’est moi qui l’ai vu en premier."
+    "Blonde" "Ouh là, doucement. C’est moi qui l’ai vu en premier."
 
 # game/Scenes/Welch/welch10.rpy:112
 translate french welch10a_683b14a0:
 
     # "Black Woman" "Young, fit guy like that, I'm sure he could keep going for a while. We could just share him."
-    "Black Woman" "Un jeune mec en forme comme ça, je suis sûre qu’il pourrait tenir un bon moment. On pourrait le partager."
+    "Femme noire" "Un jeune mec en forme comme ça, je suis sûre qu’il pourrait tenir un bon moment. On pourrait le partager."
 
 # game/Scenes/Welch/welch10.rpy:113
 translate french welch10a_07b6ad93:
 
     # "Tattooed Woman" "Calm down ladies. He's Lenora's."
-    "Tattooed Woman" "Calmez-vous, les filles. Il est à Lenora."
+    "Femme tatouée" "Calmez-vous, les filles. Il est à Lenora."
 
 # game/Scenes/Welch/welch10.rpy:114
 translate french welch10a_3383f83e:
 
     # "Blonde Woman" "Aw, really?"
-    "Blonde Woman" "Ah, vraiment ?"
+    "Blonde" "Oh, vraiment ?"
 
 # game/Scenes/Welch/welch10.rpy:117
 translate french welch10a_d5dda9f2:
@@ -340,13 +340,13 @@ translate french welch10a_02b332f5:
 translate french welch10a_ec36dc64:
 
     # "They cat call me and whistle as I walk away, making my way back to the party."
-    "Elles me sifflent et me lancent des regards lubriques alors que je m'éloigne pour retourner à la fête."
+    "Elles me sifflent et m'interpellent tandis que je m'éloigne pour retourner à la fête."
 
 # game/Scenes/Welch/welch10.rpy:123
 translate french welch10a_d0e9c141:
 
     # "I guess Lenora has claimed me. "
-    "Je suppose que Lenora m'a revendiqué. "
+    "Visiblement, je suis la chasse gardée de Lenora. "
 
 # game/Scenes/Welch/welch10.rpy:134
 translate french welch10b_7b7f738e:
@@ -358,7 +358,7 @@ translate french welch10b_7b7f738e:
 translate french welch10b_59c65aa5:
 
     # "Theo" "I mean, if the government would stop spending all our tax money on building weapons and walls and constantly increasing the size of our military..."
-    "Theo" "Je veux dire, si le gouvernement arrêtait de dépenser tout l'argent de nos impôts pour construire des armes et des murs et pour augmenter constamment la taille de notre armée..."
+    "Theo" "Franchement, si le gouvernement arrêtait de dépenser tout l'argent de nos impôts pour construire des armes et des murs et pour augmenter sans cesse la taille de notre armée..."
 
 # game/Scenes/Welch/welch10.rpy:136
 translate french welch10b_250491cb:
@@ -370,7 +370,7 @@ translate french welch10b_250491cb:
 translate french welch10b_864c60a8:
 
     # "Curly-Haired Man" "Right, it's all nonsense. Why are they so against helping people?"
-    "Curly-Haired Man" "C'est vrai, tout ça n'a aucun sens. Pourquoi sont-ils si opposés à aider les gens ?"
+    "Homme aux cheveux bouclés" "C'est vrai, c'est absurde. Pourquoi ils refusent tant d'aider les gens ?"
 
 # game/Scenes/Welch/welch10.rpy:138
 translate french welch10b_ee15a826:
@@ -400,7 +400,7 @@ translate french welch10b_44d3be2d:
 translate french welch10b_0b0873e1:
 
     # "Curly-Haired Guy" "You're Lenora's new friend right?"
-    "Curly-Haired Guy" "C'est toi le nouveau pote de Lenora, c'est ça ?"
+    "Homme aux cheveux bouclés" "C'est toi le nouveau pote de Lenora, c'est ça ?"
 
 # game/Scenes/Welch/welch10.rpy:147
 translate french welch10b_e764f21b:
@@ -412,7 +412,7 @@ translate french welch10b_e764f21b:
 translate french welch10b_20bb5f3b:
 
     # "Curly-Haired Guy" "Lucky. She's incredible."
-    "Curly-Haired Guy" "T'as de la chance. Elle est incroyable."
+    "Homme aux cheveux bouclés" "T'as de la chance. Elle est incroyable."
 
 # game/Scenes/Welch/welch10.rpy:149
 translate french welch10b_5365f048:
@@ -442,7 +442,7 @@ translate french welch10b_1ee345c3:
 translate french welch10b_ebcc994d:
 
     # "Theo" "Aw, get that shit out of here. Why do you think we need that stuff?"
-    "Theo" "Oh, débarrasse-toi de ce truc. Pourquoi crois-tu qu'on a besoin de ça ?"
+    "Theo" "Oh, arrête tes conneries. Pourquoi tu crois qu'on a besoin de ça ?"
 
 # game/Scenes/Welch/welch10.rpy:157
 translate french welch10b_1c5bfad2:
@@ -454,7 +454,7 @@ translate french welch10b_1c5bfad2:
 translate french welch10b_1dc36188:
 
     # "Theo" "That's stupid nonsense that the media spreads to try to scare you into keeping the conservatives in power."
-    "Theo" "C'est des conneries que les médias répandent pour essayer de te faire peur et de maintenir les conservateurs au pouvoir."
+    "Theo" "Ce sont des conneries que les médias répandent pour te faire peur et maintenir les conservateurs au pouvoir."
 
 # game/Scenes/Welch/welch10.rpy:159
 translate french welch10b_c5fa6ddb:
@@ -478,7 +478,7 @@ translate french welch10b_a8830952:
 translate french welch10b_b11b839e:
 
     # "Theo" "That's some privilege talking."
-    "Theo" "C'est le discours de quelqu'un qui a des privilèges."
+    "Theo" "Ça, c'est un discours de privilégié."
 
 # game/Scenes/Welch/welch10.rpy:166
 translate french welch10b_e2dba8a9:
@@ -496,7 +496,7 @@ translate french welch10b_df8637d8:
 translate french welch10b_7f2e55a9:
 
     # pc "Yeah, okay. I'm good, man."
-    pc "Ouais, d'accord. Ça me va, mec."
+    pc "Ouais, d'accord. Très peu pour moi, mec."
 
 # game/Scenes/Welch/welch10.rpy:169
 translate french welch10b_a8830952_1:
@@ -520,7 +520,7 @@ translate french welch10c_4e254dc1:
 translate french welch10c_f7bc5c59:
 
     # "Pink-Haired Girl" "Hey there. You want some?"
-    "Pink-Haired Girl" "Salut. Tu en veux ?"
+    "Fille aux cheveux roses" "Salut. Tu en veux ?"
 
 # game/Scenes/Welch/welch10.rpy:188
 translate french welch10c_d3cce879:
@@ -532,7 +532,7 @@ translate french welch10c_d3cce879:
 translate french welch10c_9ba46b85:
 
     # "Pink-Haired Girl" "Yeah, man! We're celebrating tonight! Smoke it up!"
-    "Pink-Haired Girl" "Ouais, mec ! On fait la fête ce soir ! Fume-le !"
+    "Fille aux cheveux roses" "Ouais, mec ! On fait la fête ce soir ! Vas-y, tire dessus !"
 
 # game/Scenes/Welch/welch10.rpy:190
 translate french welch10c_ef3bfd3d:
@@ -556,13 +556,13 @@ translate french welch10c_90436543:
 translate french welch10c_6f9e7ce5:
 
     # "Pink-Haired Girl" "Damn you look tasty."
-    "Pink-Haired Girl" "Putain, t’as l’air appétissant."
+    "Fille aux cheveux roses" "Putain, t’as l’air appétissant."
 
 # game/Scenes/Welch/welch10.rpy:196
 translate french welch10c_79794319:
 
     # "Pink-Haired Girl" "I always get horny after I smoke. Want to go upstairs? I bet we could find a room."
-    "Pink-Haired Girl" "Je suis toujours excitée après avoir fumé. Tu veux monter ? Je parie qu’on pourrait trouver une chambre."
+    "Fille aux cheveux roses" "Je suis toujours excitée après avoir fumé. Tu veux monter ? Je parie qu’on pourrait trouver une chambre."
 
 # game/Scenes/Welch/welch10.rpy:197
 translate french welch10c_944b5ed3:
@@ -574,19 +574,19 @@ translate french welch10c_944b5ed3:
 translate french welch10c_6293c6be:
 
     # "Bald Woman" "Woah hold on a sec. That's Lenora's guy."
-    "Bald Woman" "Woah, attends une seconde. C'est le mec de Lenora."
+    "Femme chauve" "Ouh là, attends une seconde. C'est le mec de Lenora."
 
 # game/Scenes/Welch/welch10.rpy:201
 translate french welch10c_38472272:
 
     # "Pink-Haired Girl" "Aw man, that sucks."
-    "Pink-Haired Girl" "Oh mec, ça craint."
+    "Fille aux cheveux roses" "Oh, la poisse."
 
 # game/Scenes/Welch/welch10.rpy:202
 translate french welch10c_80160e73:
 
     # "Pink-Haired Girl" "Good for her though. Damn."
-    "Pink-Haired Girl" "Mais tant mieux pour elle. Putain."
+    "Fille aux cheveux roses" "Mais tant mieux pour elle. Putain."
 
 # game/Scenes/Welch/welch10.rpy:203
 translate french welch10c_95df5309:
@@ -598,19 +598,19 @@ translate french welch10c_95df5309:
 translate french welch10c_7b22fcdb:
 
     # "Pink-Haired Girl" "That's cool, man. You have a great night anyway."
-    "Pink-Haired Girl" "C'est cool, mec. Passe une bonne soirée quand même."
+    "Fille aux cheveux roses" "C'est cool, mec. Passe une bonne soirée quand même."
 
 # game/Scenes/Welch/welch10.rpy:206
 translate french welch10c_26fdb271:
 
     # "I grab a couple of little snacks, then make my way back to the main room."
-    "Je prends quelques petits snacks, puis je retourne dans la salle principale."
+    "Je prends quelques amuse-gueules, puis je retourne dans la salle principale."
 
 # game/Scenes/Welch/welch10.rpy:218
 translate french welch10end_a910c159:
 
     # "After a while, the crowd starts to dwindle down. It's been a while since I've seen Ms. Welch, so I decide to go upstairs to see if she's there."
-    "Au bout d’un moment, la foule commence à se disperser. Ça fait un moment que je n’ai pas vu Mlle Welch, alors je décide de monter à l’étage pour voir si elle est là."
+    "Au bout d’un moment, la foule commence à se disperser. Ça fait un moment que je n’ai pas vu Mme Welch, alors je décide de monter à l’étage pour voir si elle est là."
 
 # game/Scenes/Welch/welch10.rpy:219
 translate french welch10end_ab1ed936:
@@ -622,13 +622,13 @@ translate french welch10end_ab1ed936:
 translate french welch10end_3b2295de:
 
     # "I walk down the empty hall, glancing at some of the paintings on the wall. All modern art stuff that I don't really understand."
-    "Je marche dans le couloir désert, jetant un coup d’œil à quelques-uns des tableaux accrochés au mur. Que de l’art moderne que je ne comprends pas vraiment."
+    "Je marche dans le couloir désert, en jetant un coup d’œil à quelques-uns des tableaux accrochés au mur. Que de l’art moderne que je ne comprends pas vraiment."
 
 # game/Scenes/Welch/welch10.rpy:226
 translate french welch10end_6c885769:
 
     # "One of the doors is slightly open so I peek inside."
-    "Une des portes est légèrement entrouverte, alors je jette un coup d’œil à l’intérieur."
+    "Une des portes est entrouverte, alors je passe la tête à l’intérieur."
 
 # game/Scenes/Welch/welch10.rpy:227
 translate french welch10end_752cbf2e:
@@ -664,7 +664,7 @@ translate french welch10end_5d9ff9dd:
 translate french welch10end_8b89c421:
 
     # "I turn back towards the stairs just as Ms. Welch reaches the top."
-    "Je me retourne vers l'escalier juste au moment où Mlle Welch arrive en haut."
+    "Je me retourne vers l'escalier juste au moment où Mme Welch arrive en haut."
 
 # game/Scenes/Welch/welch10.rpy:237
 translate french welch10end_ca6bb99c:
@@ -676,13 +676,13 @@ translate french welch10end_ca6bb99c:
 translate french welch10end_d01ac76e:
 
     # sst "What're you doing up here?"
-    sst "Qu'est-ce que tu fais ici ?"
+    sst "Qu'est-ce que tu fais là-haut ?"
 
 # game/Scenes/Welch/welch10.rpy:239
 translate french welch10end_f74fc48c:
 
     # pc "Looking for you."
-    pc "Je te cherchais."
+    pc "Je vous cherchais."
 
 # game/Scenes/Welch/welch10.rpy:242
 translate french welch10end_fc0d2ebe:
@@ -718,7 +718,7 @@ translate french welch10end_a6b9c2a6:
 translate french welch10end_a7705c78:
 
     # pc "I bet. Great party though."
-    pc "Je m'en doute. Mais la fête est super."
+    pc "Je m'en doute. Mais c'est une super soirée."
 
 # game/Scenes/Welch/welch10.rpy:250
 translate french welch10end_ab3dd630:
@@ -742,7 +742,7 @@ translate french welch10end_bcf64dc0:
 translate french welch10end_be33e84d:
 
     # pc "Yeah, it's been okay. I would like to spend more of it with you though."
-    pc "Ouais, ça va. Mais j'aimerais passer plus de temps avec toi."
+    pc "Ouais, ça va. Mais j'aimerais passer plus de temps avec vous."
 
 # game/Scenes/Welch/welch10.rpy:256
 translate french welch10end_9caa2e1d:
@@ -754,7 +754,7 @@ translate french welch10end_9caa2e1d:
 translate french welch10end_75177aac:
 
     # sst "We're together now though, I'm really happy that you came."
-    sst "On est ensemble maintenant, je suis vraiment content que tu sois venue."
+    sst "On est ensemble maintenant, en tout cas. Je suis vraiment contente que tu sois venu."
 
 # game/Scenes/Welch/welch10.rpy:258
 translate french welch10end_7535e01b:
@@ -1000,7 +1000,7 @@ translate french welch10end_2e9dfc27:
 translate french welch10end_c1a9d01c:
 
     # pc "I got a little more left in me."
-    pc "J'en ai encore un peu en moi."
+    pc "Je peux encore tenir un peu."
 
 # game/Scenes/Welch/welch10.rpy:333
 translate french welch10end_227b7218:
@@ -1012,7 +1012,7 @@ translate french welch10end_227b7218:
 translate french welch10end_02f08eab:
 
     # pc "Would they care?"
-    pc "Est-ce que ça les intéresserait ?"
+    pc "Ça les dérangerait ?"
 
 # game/Scenes/Welch/welch10.rpy:335
 translate french welch10end_966aa53a:
@@ -1078,7 +1078,7 @@ translate french welch10end_ce5776c2:
 translate french welch10end_9a303d91:
 
     # "She goes up and down a few times, practically making out with my dick, worshipping it with her mouth."
-    "Elle monte et descend plusieurs fois, s’embrassant pratiquement avec ma bite, l’adorant avec sa bouche."
+    "Elle monte et descend plusieurs fois, m’embrassant littéralement la bite, l’adorant avec sa bouche."
 
 # game/Scenes/Welch/welch10.rpy:356
 translate french welch10end_b7f41083:
@@ -1150,7 +1150,7 @@ translate french welch10end_cc4d4296:
 translate french welch10end_5a18ee86:
 
     # "She pulls back, letting my cock fall out of her mouth before leaning her head back and swallowing the entire load."
-    "Elle se recule, laissant ma bite sortir de sa bouche avant de pencher la tête en arrière et d’avaler toute la giclée."
+    "Elle se recule, laissant ma bite sortir de sa bouche avant de pencher la tête en arrière et de tout avaler."
 
 # game/Scenes/Welch/welch10.rpy:378
 translate french welch10end_8fff698c:
@@ -1222,7 +1222,7 @@ translate french welch10end_cab710cc:
 translate french welch10end_c9891cc2:
 
     # pc "I like you too, Ms. Welch."
-    pc "Je t’aime bien aussi, Mlle Welch."
+    pc "Je vous aime bien aussi, madame Welch."
 
 # game/Scenes/Welch/welch10.rpy:394
 translate french welch10end_f8e205f6:
@@ -1246,7 +1246,7 @@ translate french welch10end_7ba375d0:
 translate french welch10end_715a3f68:
 
     # "We walk down the stairs together."
-    "On descend les escaliers ensemble."
+    "On descend l'escalier ensemble."
 
 # game/Scenes/Welch/welch10.rpy:402
 translate french welch10end_2970669a:
@@ -1270,7 +1270,7 @@ translate french welch10end_ed409333:
 translate french welch10end_01c64381:
 
     # "I don't say very much. I don't even listen really. I just think about how Nora felt, and how much I want to feel it again."
-    "Je ne dis pas grand-chose. Je n’écoute même pas vraiment. Je pense juste à ce que Nora a ressenti, et à quel point j’ai envie de le ressentir à nouveau."
+    "Je ne dis pas grand-chose. Je n’écoute même pas vraiment. Je repense juste à la sensation de Nora contre moi, et à quel point j’ai envie de la retrouver."
 
 # game/Scenes/Welch/welch10.rpy:408
 translate french welch10end_67f700c1:
@@ -1282,7 +1282,7 @@ translate french welch10end_67f700c1:
 translate french welch10end_6b508d83:
 
     # "Eventually, the place mostly empties out as the guests all leave."
-    "Finalement, l’endroit se vide presque complètement alors que les invités partent tous."
+    "Finalement, les invités s’en vont et la maison se vide presque complètement."
 
 # game/Scenes/Welch/welch10.rpy:412
 translate french welch10end_9cc274dc:
@@ -1294,13 +1294,13 @@ translate french welch10end_9cc274dc:
 translate french welch10end_c0a1af7e:
 
     # sst "I'm so tired. I think I'm going to clear the rest of these people out and get ready to go to bed."
-    sst "Je suis tellement fatigué. Je crois que je vais faire partir les derniers invités et me préparer à aller me coucher."
+    sst "Je suis tellement fatiguée. Je crois que je vais faire partir les derniers invités et me préparer à aller me coucher."
 
 # game/Scenes/Welch/welch10.rpy:414
 translate french welch10end_96f28efb:
 
     # sst "I wish I could ask you to stay, but it's probably not a good idea right now. Hopefully soon though."
-    sst "J'aimerais pouvoir te demander de rester, mais ce n'est probablement pas une bonne idée pour l'instant. J'espère que ce sera bientôt possible, par contre."
+    sst "J'aimerais pouvoir te demander de rester, mais ce n'est sans doute pas une bonne idée pour l'instant. Bientôt, j'espère."
 
 # game/Scenes/Welch/welch10.rpy:415
 translate french welch10end_fba3be21:
@@ -1318,7 +1318,7 @@ translate french welch10end_f72c96dd:
 translate french welch10end_5a3cf1d6:
 
     # sst "Thanks for the best part of my night. See you soon."
-    sst "Merci pour ce qui a été le meilleur moment de ma soirée. À bientôt."
+    sst "Merci pour le meilleur moment de ma soirée. À bientôt."
 
 # game/Scenes/Welch/welch10.rpy:420
 translate french welch10end_d9dd2bab:
@@ -1330,7 +1330,7 @@ translate french welch10end_d9dd2bab:
 translate french welch10end_76555ca6:
 
     # "The whole drive home, I can't get her out of my head. It's like I can still smell her, still feel her on me."
-    "Pendant tout le trajet du retour, je n’arrive pas à la sortir de ma tête. C’est comme si je pouvais encore sentir son odeur, encore la sentir contre moi."
+    "Pendant tout le trajet du retour, je n’arrive pas à la sortir de ma tête. C’est comme si je sentais encore son parfum, encore son corps contre le mien."
 
 # game/Scenes/Welch/welch10.rpy:422
 translate french welch10end_811aa5f5:
@@ -1360,7 +1360,7 @@ translate french welch10stop_617b1b47:
 translate french welch10stop_6b16bde5:
 
     # "She gets off me, and I awkwardly make my way out of the house and away from the party."
-    "Elle se retire de moi, et je sors maladroitement de la maison pour m'éloigner de la fête."
+    "Elle descend de mes genoux, et je quitte maladroitement la maison et la fête."
 
 # game/Scenes/Welch/welch10.rpy:438
 translate french welch10stop_a446df0d:
@@ -1378,11 +1378,11 @@ translate french strings:
 
     # game/Scenes/Welch/welch10.rpy:2
     old "You have finished your Social Studies Homework. Have a conversation with Ms. Welch on the phone about her family."
-    new "Tu as terminé ton devoir de sciences sociales. Discute au téléphone avec Mme Welch à propos de sa famille."
+    new "Tu as terminé tes devoirs de sciences sociales. Discute au téléphone avec Mme Welch à propos de sa famille."
 
     # game/Scenes/Welch/welch10.rpy:3
     old "Then, after she finishes sending you flirty texts, she will call you in the evening sometime."
-    new "Ensuite, après t'avoir envoyé des textos coquins, elle t'appellera dans la soirée."
+    new "Ensuite, une fois qu'elle aura fini de t'envoyer des SMS coquins, elle t'appellera un soir."
 
     # game/Scenes/Welch/welch10.rpy:27
     old "Yeah, that sounds fun"
@@ -1390,7 +1390,7 @@ translate french strings:
 
     # game/Scenes/Welch/welch10.rpy:33
     old "Okay, you talked me into it"
-    new "D'accord, tu m'as convaincu"
+    new "D'accord, vous m'avez convaincu"
 
     # game/Scenes/Welch/welch10.rpy:153
     old "We need the big military and the wall"
