@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch16.rpy:23
 translate french welch16_d1494a44:
@@ -28,7 +28,7 @@ translate french welch16_c24169d9:
 translate french welch16_c88e7cc3:
 
     # sst "I was just wondering if you're doing anything tonight?"
-    sst "Je me demandais juste si tu faisais quelque chose ce soir ?"
+    sst "Je me demandais juste si tu avais quelque chose de prévu ce soir ?"
 
 # game/Scenes/Welch/welch16.rpy:33
 translate french welch16_52b8ca52:
@@ -64,7 +64,7 @@ translate french welch16_908ce6c7:
 translate french welch16_c77a7538:
 
     # "She opens the door as soon as I walk up to it."
-    "Elle ouvre la porte dès que je m'en approche."
+    "Elle ouvre la porte dès que j'arrive devant."
 
 # game/Scenes/Welch/welch16.rpy:45
 translate french welch16_8ab2e2ef:
@@ -88,7 +88,7 @@ translate french welch16_44244e32:
 translate french welch16_976a6625:
 
     # fl "Who was... oh."
-    fl "Qui était... oh."
+    fl "Qui c'était... oh."
 
 # game/Scenes/Welch/welch16.rpy:51
 translate french welch16_838773b2:
@@ -100,7 +100,7 @@ translate french welch16_838773b2:
 translate french welch16_205d3929:
 
     # fl "You planned this, didn't you?"
-    fl "Tu avais prévu ça, n'est-ce pas ?"
+    fl "Tu l'as fait exprès, hein ?"
 
 # game/Scenes/Welch/welch16.rpy:53
 translate french welch16_ba0eb67a:
@@ -148,13 +148,13 @@ translate french welch16_2bf9099c:
 translate french welch16_5a184b81:
 
     # sst "Good. Then let's have dinner then and you can get to know each other."
-    sst "Bien. Alors allons dîner et vous pourrez faire connaissance."
+    sst "Bien. Alors passons à table, et vous pourrez faire connaissance."
 
 # game/Scenes/Welch/welch16.rpy:67
 translate french welch16_431b0033:
 
     # pc "That sounds good to me. Is there anything I can help with?"
-    pc "Ça me va. Je peux t'aider pour quelque chose ?"
+    pc "Ça me va. Je peux aider à quelque chose ?"
 
 # game/Scenes/Welch/welch16.rpy:68
 translate french welch16_50df8289:
@@ -172,7 +172,7 @@ translate french welch16_08551511:
 translate french welch16_022424a9:
 
     # "They go out on the patio. They're grilling something that smells really good, but I'm not sure what it is exactly."
-    "Ils sortent sur la terrasse. Ils font griller quelque chose qui sent vraiment bon, mais je ne sais pas trop ce que c'est exactement."
+    "Elles sortent sur la terrasse. Elles font griller quelque chose qui sent vraiment bon, mais je ne sais pas trop quoi."
 
 # game/Scenes/Welch/welch16.rpy:73
 translate french welch16_68c34eac:
@@ -208,13 +208,13 @@ translate french welch16_7ef278e1:
 translate french welch16_c669d684:
 
     # fl "You sure? They're Beyond Burgers, you know. Vegan."
-    fl "Tu es sûre ? Ce sont des Beyond Burgers, tu sais. Végétaliens."
+    fl "Tu es sûr ? Ce sont des Beyond Burgers, tu sais. Végétaliens."
 
 # game/Scenes/Welch/welch16.rpy:81
 translate french welch16_9e75d7d0:
 
     # pc "Works for me. They smell good anyway. I'm sure I'll like them."
-    pc "Ça me va. En tout cas, ça sent bon. Je suis sûre que je vais les aimer."
+    pc "Ça me va. En tout cas, ça sent bon. Je suis sûr que je vais les aimer."
 
 # game/Scenes/Welch/welch16.rpy:82
 translate french welch16_dc10924a:
@@ -256,7 +256,7 @@ translate french welch16_c2113814:
 translate french welch16_5c9f20e8:
 
     # fl "So, 10 years younger."
-    fl "Donc, 10 ans de moins."
+    fl "Donc, dix ans de moins."
 
 # game/Scenes/Welch/welch16.rpy:94
 translate french welch16_3cbe5ace:
@@ -268,7 +268,7 @@ translate french welch16_3cbe5ace:
 translate french welch16_0154c9b3:
 
     # fl "This guy can, though?"
-    fl "Mais celui-là, il peut ?"
+    fl "Mais lui, il y arrive ?"
 
 # game/Scenes/Welch/welch16.rpy:97
 translate french welch16_4b4188f5:
@@ -280,13 +280,13 @@ translate french welch16_4b4188f5:
 translate french welch16_382d8c85:
 
     # fl "I mean, he seems okay."
-    fl "Je veux dire, il a l'air sympa."
+    fl "Bon, il a l'air correct."
 
 # game/Scenes/Welch/welch16.rpy:100
 translate french welch16_dc1ba1d5:
 
     # sst "He's more than okay. He's great. He's been making me very happy."
-    sst "Il est plus que sympa. Il est génial. Il me rend très heureuse."
+    sst "Il est plus que correct. Il est génial. Il me rend très heureuse."
 
 # game/Scenes/Welch/welch16.rpy:101
 translate french welch16_919b4874:
@@ -298,7 +298,7 @@ translate french welch16_919b4874:
 translate french welch16_561fde0d:
 
     # fl "I'll stop giving you a hard time."
-    fl "Je vais arrêter de te taquiner."
+    fl "Je vais arrêter de t'embêter."
 
 # game/Scenes/Welch/welch16.rpy:105
 translate french welch16_81934653:
@@ -322,7 +322,7 @@ translate french welch16_4d3b0d7e:
 translate french welch16_66f95a71:
 
     # fl "Girl, are you already drunk?"
-    fl "Ma fille, t'es déjà bourrée ?"
+    fl "Ma belle, t'es déjà bourrée ?"
 
 # game/Scenes/Welch/welch16.rpy:111
 translate french welch16_d464e239:
@@ -358,7 +358,7 @@ translate french welch16_a2e55b10:
 translate french welch16_39c70912:
 
     # fl "And what do you think is going to happen tonight, Nora?"
-    fl "Et qu’est-ce que tu penses qu’il va se passer ce soir, Nora ?"
+    fl "Et qu’est-ce qui va se passer ce soir, d’après toi, Nora ?"
 
 # game/Scenes/Welch/welch16.rpy:123
 translate french welch16_d29b931d:
@@ -370,7 +370,7 @@ translate french welch16_d29b931d:
 translate french welch16_c4a05803:
 
     # sst "But I'm hoping that you two won't make me sit in the hot tub by myself."
-    sst "Mais j’espère que vous deux ne me laisserez pas m’asseoir toute seule dans le jacuzzi."
+    sst "Mais j’espère que vous ne me laisserez pas toute seule dans le jacuzzi."
 
 # game/Scenes/Welch/welch16.rpy:127
 translate french welch16_afe33719:
@@ -388,13 +388,13 @@ translate french welch16_7355e9f7:
 translate french welch16menu_bd0696e4:
 
     # fl "Time to take the clothes off then."
-    fl "Il est temps d’enlever nos vêtements alors."
+    fl "Alors, il est temps de se déshabiller."
 
 # game/Scenes/Welch/welch16.rpy:135
 translate french welch16menu_84cf288e:
 
     # fl "Well, she's naked. I didn't bring a swim suit, so I'd be naked too."
-    fl "Bon, elle est nue. Je n'ai pas pris de maillot de bain, donc je serais nu moi aussi."
+    fl "Bon, elle est nue. Je n'ai pas pris de maillot de bain, donc je serais nue moi aussi."
 
 # game/Scenes/Welch/welch16.rpy:136
 translate french welch16menu_96449aeb:
@@ -454,7 +454,7 @@ translate french welch16menu_90a44e8a:
 translate french welch16menu_6842d957:
 
     # sst "I love this. I want us to be able to relax and be comfortable around each other."
-    sst "J'adore ça. Je veux qu'on puisse se détendre et être à l'aise l'un avec l'autre."
+    sst "J'adore ça. Je veux qu'on puisse se détendre et être à l'aise ensemble."
 
 # game/Scenes/Welch/welch16.rpy:158
 translate french welch16menu_2ce76b84:
@@ -484,7 +484,7 @@ translate french welch16menu_c06e11a0:
 translate french welch16menu_da493ea3:
 
     # sst "Margaritas! I have some margarita mixes."
-    sst "Des margaritas ! J'ai des mélanges pour margarita."
+    sst "Des margaritas ! J'ai des préparations pour margarita."
 
 # game/Scenes/Welch/welch16.rpy:167
 translate french welch16menu_7f672527:
@@ -502,7 +502,7 @@ translate french welch16menu_0e6d2df4:
 translate french welch16menu_df429e5b:
 
     # sst "But {i}I{/i} want margaritas!"
-    sst "Mais {i}j'{/i}ai envie de margaritas !"
+    sst "Mais {i}moi{/i}, j'ai envie de margaritas !"
 
 # game/Scenes/Welch/welch16.rpy:172
 translate french welch16menu_f63a6c66:
@@ -544,7 +544,7 @@ translate french welch16menu_8789cb15:
 translate french welch16menu_ea5b0c28:
 
     # pc "Yeah, I do."
-    pc "Oui, c’est vrai."
+    pc "Oui."
 
 # game/Scenes/Welch/welch16.rpy:181
 translate french welch16menu_82112ea3:
@@ -556,7 +556,7 @@ translate french welch16menu_82112ea3:
 translate french welch16menu_5bc44b07:
 
     # pc "I will."
-    pc "Je le ferai."
+    pc "Promis."
 
 # game/Scenes/Welch/welch16.rpy:185
 translate french welch16menu_f3cd8e75:
@@ -586,7 +586,7 @@ translate french welch16menu_24a37527:
 translate french welch16menu_82cb8680:
 
     # fl "I'm not usually into guys, but when I'm with Nora, sometimes I'll make an exception because I know how much she loves cock."
-    fl "D'habitude, je ne suis pas attiré par les mecs, mais quand je suis avec Nora, je fais parfois une exception parce que je sais à quel point elle adore la bite."
+    fl "D'habitude, je ne suis pas attirée par les mecs, mais quand je suis avec Nora, je fais parfois une exception parce que je sais à quel point elle adore la bite."
 
 # game/Scenes/Welch/welch16.rpy:192
 translate french welch16menu_87785c29:
@@ -622,7 +622,7 @@ translate french welch16menu_c83f58be:
 translate french welch16menu_e6d41a45:
 
     # fl "Just a touch."
-    fl "Juste un petit câlin."
+    fl "Juste un peu."
 
 # game/Scenes/Welch/welch16.rpy:200
 translate french welch16menu_aa3c4164:
@@ -634,19 +634,19 @@ translate french welch16menu_aa3c4164:
 translate french welch16menu_ba8e8b9a:
 
     # sst "Mi hombre es tu hombre."
-    sst "Mon homme est ton homme."
+    sst "Mi hombre es tu hombre."
 
 # game/Scenes/Welch/welch16.rpy:202
 translate french welch16menu_12b49587:
 
     # fl "Gracias, mi amora."
-    fl "Merci, ma chérie."
+    fl "Gracias, mi amora."
 
 # game/Scenes/Welch/welch16.rpy:205
 translate french welch16menu_ee51345b:
 
     # sst "To doing what makes you happy."
-    sst "À ce qui te rend heureuse."
+    sst "À tout ce qui te rend heureuse."
 
 # game/Scenes/Welch/welch16.rpy:206
 translate french welch16menu_92e685a6:
@@ -658,7 +658,7 @@ translate french welch16menu_92e685a6:
 translate french welch16menu_40747386:
 
     # sst "You're sweet."
-    sst "Tu es mignon."
+    sst "Tu es mignonne."
 
 # game/Scenes/Welch/welch16.rpy:210
 translate french welch16menu_5a2709e6:
@@ -670,13 +670,13 @@ translate french welch16menu_5a2709e6:
 translate french welch16menu_3c7398f0:
 
     # "As we talk, they both get closer, until we're basically piled on top of each other, their bare skin pressed against mine."
-    "Pendant qu’on parle, ils se rapprochent tous les deux, jusqu’à ce qu’on soit pratiquement empilés les uns sur les autres, leur peau nue pressée contre la mienne."
+    "Pendant qu’on parle, elles se rapprochent toutes les deux, jusqu’à ce qu’on soit pratiquement les uns sur les autres, leur peau nue pressée contre la mienne."
 
 # game/Scenes/Welch/welch16.rpy:214
 translate french welch16menu_65dffe40:
 
     # "Both of them are so hot and they're rubbing all over me, nonchalantly touching me and each other."
-    "Ils sont tous les deux tellement sexy et ils se frottent contre moi, me touchant nonchalamment et se touchant l’un l’autre."
+    "Elles sont toutes les deux tellement sexy, et elles se frottent contre moi, me touchant nonchalamment et se touchant l’une l’autre."
 
 # game/Scenes/Welch/welch16.rpy:215
 translate french welch16menu_6bb5caa2:
@@ -796,7 +796,7 @@ translate french welch16menu_59de39dd:
 translate french welch16menu_b3c2cc75:
 
     # "As soon as we get to the bedroom, we don't wait to start going at it."
-    "Dès qu’on arrive dans la chambre, on ne s’attarde pas pour commencer à nous y mettre."
+    "Dès qu’on arrive dans la chambre, on ne perd pas de temps pour s'y mettre."
 
 # game/Scenes/Welch/welch16.rpy:248
 translate french welch16menu_bdb3bc48:
@@ -808,7 +808,7 @@ translate french welch16menu_bdb3bc48:
 translate french welch16menu_9e9e259a:
 
     # "Nora moans a response, her lips humming against my cock."
-    "Nora gémit en réponse, ses lèvres fredonnant contre ma bite."
+    "Nora gémit en réponse, ses lèvres vibrant contre ma bite."
 
 # game/Scenes/Welch/welch16.rpy:250
 translate french welch16menu_7bcf992b:
@@ -1054,7 +1054,7 @@ translate french welch16menu_56a74df9:
 translate french welch16menu_aa74108b:
 
     # fl "Go slow, okay? It's been a while."
-    fl "Y va doucement, d’accord ? Ça fait un moment."
+    fl "Vas-y va doucement, d’accord ? Ça fait un moment."
 
 # game/Scenes/Welch/welch16.rpy:311
 translate french welch16menu_c61e0bbe:
@@ -1144,7 +1144,7 @@ translate french welch16menu_3c099e83:
 translate french welch16menu_0415743d:
 
     # sst "You're such a bad lesbian. You love cock and you know it."
-    sst "T'es une sacrée lesbienne. T'aimes la bite et tu le sais."
+    sst "Tu fais une bien mauvaise lesbienne. T'aimes la bite et tu le sais."
 
 # game/Scenes/Welch/welch16.rpy:329
 translate french welch16menu_8258964a:
@@ -1522,7 +1522,7 @@ translate french welch16menu_d36a36ea:
 translate french welch16menu_641ae933:
 
     # fl "Yeah, it was."
-    fl "Ouais, c'était sympa."
+    fl "Ouais, c'était génial."
 
 # game/Scenes/Welch/welch16.rpy:415
 translate french welch16menu_ecdaa420:
@@ -1540,13 +1540,13 @@ translate french welch16menu_e0c8b9b1:
 translate french welch16menu_c46a0b54:
 
     # pc "Any time."
-    pc "Quand tu veux."
+    pc "Quand vous voulez."
 
 # game/Scenes/Welch/welch16.rpy:420
 translate french welch16menu_1bb8945e:
 
     # "We lie in bed together, and eventually fall asleep, nobody wanting to leave."
-    "On s'allonge ensemble dans le lit, et on finit par s'endormir, personne ne voulant partir."
+    "On reste allongés ensemble dans le lit et on finit par s'endormir, sans que personne ait envie de partir."
 
 # game/Scenes/Welch/welch16.rpy:421
 translate french welch16menu_1cf0f072:
@@ -1564,7 +1564,7 @@ translate french welch16menu_71a70728:
 translate french welch16menu_3fa6c313:
 
     # "I drift off to those thoughts, our naked bodies pressed together."
-    "Je m’endors en pensant à ça, nos corps nus pressés l’un contre l’autre."
+    "Je m’endors en pensant à ça, nos corps nus pressés les uns contre les autres."
 
 # game/Scenes/Welch/welch16.rpy:426
 translate french welch16menu_8ff6cd78:
@@ -1576,13 +1576,13 @@ translate french welch16menu_8ff6cd78:
 translate french welch16menu_9c5ea3c9:
 
     # "When I wake up in the morning, I'm holding Flora, and her arms are wrapped around me."
-    "Quand je me réveille le matin, je tiens Flora dans mes bras, et ses bras sont enroulés autour de moi."
+    "Quand je me réveille le matin, je tiens Flora contre moi, et elle m’enlace."
 
 # game/Scenes/Welch/welch16.rpy:430
 translate french welch16menu_c303b0bc:
 
     # "She wakes up right after I do and we both realize that we're cuddling together and Nora is gone."
-    "Elle se réveille juste après moi et on réalise tous les deux qu’on est blottis l’un contre l’autre et que Nora n’est plus là."
+    "Elle se réveille juste après moi, et on se rend compte tous les deux qu’on est blottis l’un contre l’autre et que Nora n’est plus là."
 
 # game/Scenes/Welch/welch16.rpy:431
 translate french welch16menu_f844ed9b:
@@ -1594,7 +1594,7 @@ translate french welch16menu_f844ed9b:
 translate french welch16menu_bd235f6e:
 
     # fl "Oh, I'm sorry."
-    fl "Oh, désolé."
+    fl "Oh, désolée."
 
 # game/Scenes/Welch/welch16.rpy:435
 translate french welch16menu_89c9eb70:
@@ -1624,13 +1624,13 @@ translate french welch16menu_6a2f3dd2:
 translate french welch16menu_b90040ef:
 
     # "Both" "Nahh..."
-    "Both" "Non…"
+    "Tous les deux" "Nan…"
 
 # game/Scenes/Welch/welch16.rpy:446
 translate french welch16menu_e3e5f5dc:
 
     # "We go downstairs together, where Nora has already made breakfast for the three of us."
-    "On descend ensemble, où Nora a déjà préparé le petit-déjeuner pour nous trois."
+    "On descend ensemble : Nora a déjà préparé le petit-déjeuner pour nous trois."
 
 # game/Scenes/Welch/welch16.rpy:447
 translate french welch16menu_9f572422:
@@ -1654,7 +1654,7 @@ translate french welch16menu_fd8d3d10:
 translate french welch16menu_7668409a:
 
     # fl "I'm glad you have a good guy now, though."
-    fl "Je suis contente que tu aies trouvé un mec bien maintenant, par contre."
+    fl "Mais je suis contente que tu aies trouvé un mec bien."
 
 # game/Scenes/Welch/welch16.rpy:453
 translate french welch16menu_829a9fdc:
@@ -1704,7 +1704,7 @@ translate french strings:
 
     # game/Scenes/Welch/welch16.rpy:130
     old "I'm in if you are"
-    new "Je suis partante si tu l’es aussi."
+    new "Je suis partant si tu l’es"
 
     # game/Scenes/Welch/welch16.rpy:133
     old "Doing what?"
