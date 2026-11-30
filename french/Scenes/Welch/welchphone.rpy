@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welchphone.rpy:11
 translate french welchphone_a167d731:
@@ -52,7 +52,7 @@ translate french welchphone_5e4b2f9e:
 translate french welchphone_6e9ba7f2:
 
     # sst "I figure talking on the phone at night isn't going to hurt anything? Nobody is going to know about that."
-    sst "Je me dis que parler au téléphone la nuit ne va pas faire de mal ? Personne ne le saura."
+    sst "Je me dis que parler au téléphone le soir, ça ne fait de mal à personne, non ? Personne n’en saura rien."
 
 # game/Scenes/Welch/welchphone.rpy:29
 translate french welchphone_d0c89101:
@@ -76,7 +76,7 @@ translate french welchphone_d41d8cd9_1:
 translate french welchphone_5ad25ed7:
 
     # sst "Hey, [pcname]. Glad to hear from you."
-    sst "Salut, [pcname]. Content d’avoir de tes nouvelles."
+    sst "Salut, [pcname]. Contente d’avoir de tes nouvelles."
 
 # game/Scenes/Welch/welchphone.rpy:36
 translate french welchphone_8fcbff0a:
@@ -94,13 +94,13 @@ translate french welchphone_ee6a99d8:
 translate french welchphone_00c1542e:
 
     # sst "Good, I'll be waiting for you then."
-    sst "Bien, je t’attendrai alors."
+    sst "Bien, je t'attends, alors."
 
 # game/Scenes/Welch/welchphone.rpy:54
 translate french welchphone_0ddcabe4:
 
     # "As soon as I get to her house, she opens the door, already stripped down to her underwear, and is all over me."
-    "Dès que j’arrive chez elle, elle ouvre la porte, déjà en sous-vêtements, et se jette sur moi."
+    "Dès que j'arrive chez elle, elle ouvre la porte, déjà en sous-vêtements, et se jette sur moi."
 
 # game/Scenes/Welch/welchphone.rpy:55
 translate french welchphone_9969adeb:
@@ -118,7 +118,7 @@ translate french welchphone_9a9bfdde:
 translate french welchphone_00c1542e_1:
 
     # sst "Good, I'll be waiting for you then."
-    sst "Bien, je t'attends alors."
+    sst "Bien, je t'attends, alors."
 
 # game/Scenes/Welch/welchphone.rpy:66
 translate french welchphone_0ddcabe4_1:
@@ -142,13 +142,13 @@ translate french welchphone_9a9bfdde_1:
 translate french welchphone_41ee225d:
 
     # sst "Uh, okay. Bye then."
-    sst "Euh, d'accord. À plus alors."
+    sst "Euh, d'accord. Au revoir, alors."
 
 # game/Scenes/Welch/welchphone.rpy:84
 translate french welchphone_f1c35fb8:
 
     # sst "Well, it was good talking to you, [pcname]. I should get some sleep though."
-    sst "Eh bien, ça m'a fait plaisir de te parler, [pcname]. Je devrais aller dormir quand même."
+    sst "Eh bien, ça m'a fait plaisir de te parler, [pcname]. Mais je devrais aller dormir."
 
 # game/Scenes/Welch/welchphone.rpy:85
 translate french welchphone_bf0c8718:
@@ -190,7 +190,7 @@ translate french welchdatesetup_5318235b:
 translate french welchdatesetup_55b55948:
 
     # sst "Sounds good. I'll text you the movie and time and sit in the back and wait for you."
-    sst "Ça me va. Je t'envoie un texto avec le film et l'heure, et je m'assois à l'arrière pour t'attendre."
+    sst "Ça me va. Je t'envoie un SMS avec le film et l'heure, et je m'assois au fond pour t'attendre."
 
 # game/Scenes/Welch/welchphone.rpy:105
 translate french welchdatesetup_e7bcdd16:
@@ -202,7 +202,7 @@ translate french welchdatesetup_e7bcdd16:
 translate french welchdatesetup_55b55948_1:
 
     # sst "Sounds good. I'll text you the movie and time and sit in the back and wait for you."
-    sst "Ça me va. Je t'envoie un texto avec le film et l'heure, et je m'assois à l'arrière pour t'attendre."
+    sst "Ça me va. Je t'envoie un SMS avec le film et l'heure, et je m'assois au fond pour t'attendre."
 
 # game/Scenes/Welch/welchphone.rpy:111
 translate french welchdatesetup_e7bcdd16_1:
@@ -214,7 +214,7 @@ translate french welchdatesetup_e7bcdd16_1:
 translate french welchdatesetup_55b55948_2:
 
     # sst "Sounds good. I'll text you the movie and time and sit in the back and wait for you."
-    sst "Ça me va. Je t'envoie un texto avec le film et l'heure, et je m'assois à l'arrière pour t'attendre."
+    sst "Ça me va. Je t'envoie un SMS avec le film et l'heure, et je m'assois au fond pour t'attendre."
 
 # game/Scenes/Welch/welchphone.rpy:117
 translate french welchdatesetup_e7bcdd16_2:
@@ -256,7 +256,7 @@ translate french welchlakedatesetup_a248948f:
 translate french welchlakedatesetup_ddf8a10e:
 
     # sst "Come pick me up then."
-    sst "Passe me chercher alors."
+    sst "Passe me chercher, alors."
 
 # game/Scenes/Welch/welchphone.rpy:157
 translate french welchlakedatesetup_3d8dfeb0:
@@ -268,7 +268,7 @@ translate french welchlakedatesetup_3d8dfeb0:
 translate french welchlakedatesetup_8ccf66da:
 
     # sst "I'll go put on a bikini then."
-    sst "Je vais enfiler mon bikini alors."
+    sst "Je vais enfiler un bikini, alors."
 
 # game/Scenes/Welch/welchphone.rpy:159
 translate french welchlakedatesetup_e7b554ea:
@@ -280,7 +280,7 @@ translate french welchlakedatesetup_e7b554ea:
 translate french welchlakedatesetup_1e8d0bcd:
 
     # sst "That sounds great. Come pick me up."
-    sst "Ça me dit bien. Viens me chercher."
+    sst "Ça me va très bien. Viens me chercher."
 
 # game/Scenes/Welch/welchphone.rpy:162
 translate french welchlakedatesetup_8caa4a9c:
