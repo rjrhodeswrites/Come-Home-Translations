@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Welch/welch11.rpy:13
 translate french welch11_b95ab385:
 
     # "In Ms. Welch's class, we have another test. I think I did pretty well on it."
-    "Dans la classe de Mme Welch, on a un autre contrôle. Je pense que je m'en suis plutôt bien sorti."
+    "Pendant le cours de Mme Welch, on a un autre examen. Je pense que je m'en suis plutôt bien sorti."
 
 # game/Scenes/Welch/welch11.rpy:16
 translate french welch11_eb69e04e:
@@ -16,7 +16,7 @@ translate french welch11_eb69e04e:
 translate french welch11_3027f462:
 
     # sst "Hey [pcname], can you stay behind and help me with something real quick?"
-    sst "Hé [pcname], tu peux rester un instant pour m'aider rapidement ?"
+    sst "Dis, [pcname], tu peux rester un instant pour m'aider avec un petit truc ?"
 
 # game/Scenes/Welch/welch11.rpy:18
 translate french welch11_9b01b33a:
@@ -28,7 +28,7 @@ translate french welch11_9b01b33a:
 translate french welch11_54028154:
 
     # "Adrian turns and waves goodbye to me."
-    "Adrian se retourne et me fait un signe de la main."
+    "Adrian se retourne et me fait un signe de la main pour me dire au revoir."
 
 # game/Scenes/Welch/welch11.rpy:23
 translate french welch11_d41d8cd9:
@@ -64,7 +64,7 @@ translate french welch11_aaedda96:
 translate french welch11_a888c0ff:
 
     # pc "What did you need help with?"
-    pc "Pour quoi avais-tu besoin d'aide ?"
+    pc "Tu avais besoin d'aide pour quoi ?"
 
 # game/Scenes/Welch/welch11.rpy:31
 translate french welch11_d51c7450:
@@ -148,7 +148,7 @@ translate french welch11_230136a1:
 translate french welch11_139feb55:
 
     # sst "Damn, I've been thinking about this dick constantly since the party."
-    sst "Putain, je n’ai pas arrêté de penser à cette bite depuis la fête."
+    sst "Putain, je n’ai pas arrêté de penser à cette bite depuis la soirée."
 
 # game/Scenes/Welch/welch11.rpy:62
 translate french welch11_5780489d:
@@ -172,7 +172,7 @@ translate french welch11_76535871:
 translate french welch11_fc1bd988:
 
     # "Then she goes all the way down, taking it deep into her throat."
-    "Puis elle s'enfonce jusqu'au bout, l'enfonçant profondément dans sa gorge."
+    "Puis elle s'enfonce jusqu'au bout, profondément, dans sa gorge."
 
 # game/Scenes/Welch/welch11.rpy:72
 translate french welch11_92094843:
@@ -232,7 +232,7 @@ translate french welch11_2b27dc8b:
 translate french welch11_5343d356:
 
     # "There's a little resistance at first, but then her throat relaxes and takes my full length."
-    "Il y a un peu de résistance au début, mais ensuite sa gorge se détend et l'enfonce jusqu'au fond."
+    "Il y a un peu de résistance au début, mais ensuite sa gorge se détend et l'accueille tout entière."
 
 # game/Scenes/Welch/welch11.rpy:87
 translate french welch11_6c11ae7f:
@@ -334,7 +334,7 @@ translate french welch11_adf4a7a0:
 translate french welch11_85085bd8:
 
     # "Then she pulls away and falls down to the floor, gasping for air."
-    "Puis elle s'écarte et s'effondre sur le sol, haletant pour reprendre son souffle."
+    "Puis elle s'écarte et s'effondre sur le sol, haletante, pour reprendre son souffle."
 
 # game/Scenes/Welch/welch11.rpy:120
 translate french welch11_fa75bbc3_1:
@@ -406,7 +406,7 @@ translate french welch11_2848d2ee:
 translate french welch11_bd1c5bdc:
 
     # "I leave Ms. Welch's classroom, feeling amazing, and rush to my next class."
-    "Je quitte la salle de classe de Mme Welch, me sentant au top, et je me précipite vers mon prochain cours."
+    "Je quitte la salle de classe de Mme Welch, sur un petit nuage, et je file à mon cours suivant."
 
 # game/Scenes/Welch/welch11.rpy:136
 translate french welch11_97c5b72c:
@@ -418,11 +418,11 @@ translate french strings:
 
     # game/Scenes/Welch/welch11.rpy:2
     old "A few days after the election party,"
-    new "Quelques jours après la fête électorale,"
+    new "Quelques jours après la soirée électorale,"
 
     # game/Scenes/Welch/welch11.rpy:3
     old "this scene will happen automatically in Ms. Welch's class."
-    new "cette scène se produira automatiquement dans la classe de Mme Welch."
+    new "cette scène aura lieu automatiquement pendant le cours de Mme Welch."
 
     # game/Scenes/Welch/welch11.rpy:36
     old "Uh yeah, absolutely"
