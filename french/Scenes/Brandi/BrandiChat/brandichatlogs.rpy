@@ -1,5 +1,5 @@
 ﻿# TODO: Translation updated at 2026-06-02 13:12
-(MEMO : ligne 7212)
+(MEMO : ligne 9048)
 
 translate french strings:
 
@@ -2569,7 +2569,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:921
     old "what a slut."
-    new "quelle pute."
+    new "quelle salope."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:921
     old "She's adorable."
@@ -7213,19 +7213,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "yes she is"
-    new "Oui, c'est vrai."
+    new "oui"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "A slut would be a woman who has many casual partners. This is the only guy we have ever seen Brandi with."
-    new "Une salope, c'est une femme qui a beaucoup de partenaires occasionnels. C'est le seul mec avec qui on ait jamais vu Brandi."
+    new "Une salope, c'est une femme qui a beaucoup de partenaires occasionnels. C'est le seul homme avec qui on l'ait vue."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "i love sluts"
-    new "J'adore les salopes."
+    new "j'adore les salopes."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "Nothing wrong with being a little slutty. I was a bit of a slut back in my day."
-    new "Y a rien de mal à être un peu salope. J'étais un peu salope à l'époque."
+    new "Il n'y a rien de mal à être un peu salope. J'étais un peu salope de mon temps."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "lol his ice cream fell off."
@@ -7233,7 +7233,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "I'm a slut. If the dick is good, I'll fuck just about anybody."
-    new "Je suis une salope. Si la bite est bonne, je baiserai à peu près n'importe qui."
+    new "Je suis une salope. Si la bite est bonne, je baise à peu près n'importe qui."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "I like when she is slutty."
@@ -7241,35 +7241,35 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "Look at this fucking loser dropping his ice cream."
-    new "Regarde ce putain de loser qui fait tomber sa glace."
+    new "Regardez ce putain de loser qui fait tomber sa glace."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "@TroutSmell we should hang out."
-    new "@TroutSmell, on devrait se voir."
+    new "@TroutSmell on devrait se voir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "LOL that was hilarious. I wish I could get an instant replay of that."
-    new "MDR, c'était hilarant. J'aimerais pouvoir revoir ça en replay."
+    new "LOL c'était hilarant. J'aimerais bien voir ça en replay."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "This is ridiculous! I'm so tired of this channel just being about her going on dates or talking to the camera. It should be about FOOD! Now you are disrespecting the food by allowing it to drop onto the table? If you don't get down there and eat that ice cream right now, I swear I am agoing to UNSUBSCRIBE!"
-    new "C'est ridicule ! J'en ai marre que cette chaîne ne parle que de ses rendez-vous ou de ses monologues devant la caméra. Ça devrait parler de NOURRITURE ! Maintenant, tu manques de respect à la nourriture en la laissant tomber sur la table ? Si tu ne te baisses pas pour manger cette glace tout de suite, je te jure que je vais me désabonner !"
+    new "Ça devient ridicule ! J'en ai marre que cette chaîne ne parle que de ses rendez-vous ou de ses monologues devant la caméra. C'est censé parler de NOURRITURE ! Et maintenant tu manques de respect à la nourriture en la laissant tomber sur la table ? Si tu ne te baisses pas pour manger cette glace tout de suite, je te jure que je vais me désabonner !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2537
     old "yeah, eat it!"
-    new "Ouais, mange-la !"
+    new "ouais, mange-la !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2554
     old "You should put the camera in your pussy. I want an internal view."
-    new "Tu devrais mettre la caméra dans ta chatte. Je veux une vue de l'intérieur."
+    new "Mets la caméra dans ta chatte. Je veux une vue de l'intérieur."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Best dollar I've ever spent."
-    new "Le meilleur dollar que j'ai jamais dépensé."
+    new "La meilleure affaire pour un dollar."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Title of your sex tape."
-    new "Le titre de ta sex tape."
+    new "Titre."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "I want to lick the lint out of her belly button."
@@ -7277,39 +7277,39 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "I'm just here to see which losers would pay a dollar to see tits. There's free tits all over the internet. Why would you ever pay for them?"
-    new "Je suis juste là pour voir quels losers paieraient un dollar pour voir des seins. Il y a des seins gratuits partout sur Internet. Pourquoi paierais-tu pour ça ?"
+    new "Je suis juste là pour voir quel genre de losers paierait un dollar pour voir des seins. Il y a des seins gratuits partout sur Internet. Pourquoi vous vous embêtez à payer ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Speaking of fre tits, did you know that Come Home by RJ Rhodes has a free version? Loads of content, for free!"
-    new "En parlant de seins gratuits, tu savais que Come Home de RJ Rhodes a une version gratuite ? Des tonnes de contenu, pour rien !"
+    new "En parlant de seins gratuits, saviez-vous que Come Home par RJ Rhodes a une version gratuite ? Des tonnes de contenu, gratuitement !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "ill pay more money to see pssy"
-    new "Je paierai plus cher pour voir une chatte"
+    new "je pai plus cher pr voir ta chatte"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "It's different when it's brandi's tits. I pay partially to see them, but mostly to help support her."
-    new "C'est différent quand c'est les seins de Brandi. Je paie en partie pour les voir, mais surtout pour l'aider financièrement."
+    new "C'est pas pareil quand c'est les seins de brandi. Je paie un peu pour les voir, mais surtout pour la soutenir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Did she say that her boyfriend is here watching too? Why doesn't he just go fuck her or something? Is he stupid?"
-    new "Elle a dit que son copain regardait aussi ? Pourquoi il ne va pas simplement la baiser ou un truc du genre ? Il est stupide ?"
+    new "Elle a dit que son copain regardait aussi ? Pourquoi il ne va pas directement la baiser ? Il est con ou quoi ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "i love dick in my ass"
-    new "J'adore avoir une bite dans le cul"
+    new "j'adore avoir une bite dans le cul"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "It seems like she's not going to eat anything else today, so I guess I am leaving. Enjoy your sex or whatever."
-    new "On dirait qu'elle ne va rien manger d'autre aujourd'hui, donc je crois que je m'en vais. Profite bien de ton sexe ou je ne sais quoi."
+    new "On dirait qu'elle ne va rien manger d'autre aujourd'hui, donc je vais y aller. Profitez bien du sexe..."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Show your asshole, bitch. I'm not paying any more than this."
-    new "Montre ton trou du cul, salope. Je ne paierai pas plus que ça."
+    new "Montre ton trou de balle, salope. Je paierai pas plus."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "I think that these tits are well worth a dollar. They're some of the best tits I've ever seen, that's for sure."
-    new "Je pense que ces seins valent bien un dollar. Ce sont parmi les meilleurs seins que j'ai jamais vus, ça c'est sûr."
+    new "Je pense que ces seins valent bien un dollar. Ils sont parmi les meilleurs seins que j'ai vus, ça c'est sûr."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Does this cost money?"
@@ -7317,23 +7317,23 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "I once paid $100 to sniff a woman's armpit. It was worth it."
-    new "Une fois, j'ai payé 100 $ pour renifler l'aisselle d'une femme. Ça en valait la peine."
+    new "Une fois j'ai payé 100 $ pour renifler l'aisselle d'une femme. Ça valait la peine."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "She should do cosplay. I want to see her get fucked in the ass while dressed as Mary Jane Watson."
-    new "Elle devrait faire du cosplay. Je veux la voir se faire enculer alors qu'elle est déguisée en Mary Jane Watson."
+    new "Elle devrait faire du cosplay. Je veux la voir se faire enculer déguisée en Mary Jane Watson."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "She's so gorgeous. Love you sweetie."
-    new "Elle est tellement magnifique. Je t'aime ma chérie."
+    new "Tu es tellement magnifique, ma chérie."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "Aw man, no cock today? Boo."
-    new "Oh mec, pas de bite aujourd'hui ? Bouh."
+    new "Oh non, pas de bite aujourd'hui ? Booouh."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2580
     old "I'm really looking forward tothis show. It's going to be so hot. Brandi is looking delicious today."
-    new "J'ai vraiment hâte de voir ce show. Ça va être tellement chaud. Brandi a l'air délicieuse aujourd'hui."
+    new "J'ai hâte de voir où va ce stream. Ça va être tellement chaud. Brandi a l'air délicieuse aujourd'hui."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old ",blankies"
@@ -7341,31 +7341,31 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Wow, what a pretty sight that is. I haven't had a great day today, but this instantly makes it better."
-    new "Waouh, quelle belle vue. Je n'ai pas passé une super journée aujourd'hui, mais ça la rend instantanément meilleure."
+    new "Waouh, quelle belle vue. J'ai pas passé une super journée aujourd'hui, mais là ça rattrape bien."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Her butt is almost perfect on a solely technical level."
-    new "Son cul est presque parfait d'un point de vue purement technique."
+    new "Son derrière est presque parfait d'un point de vue purement technique."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "It is a very nice butt. I really like you're underwear too, Brandi."
-    new "C'est un très joli cul. J'aime beaucoup tes sous-vêtements aussi, Brandi."
+    new "C'est un très joli cul. Et j'aime beaucoup tes sous-vêtements, Brandi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "i will show u my cock if u want troutsmell"
-    new "Je te montrerai ma bite si tu veux, troutsmell"
+    new "je te montre ma bite stv troutsmell"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Eh, at least you asked. Go ahead and send it, I guess."
-    new "Eh, au moins tu as demandé. Vas-y, envoie-la, je suppose."
+    new "Au moins tu as demandé. Bon vas-y, envoie."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Her boyfriend doesn't have to pay to watch the stream? That's bullshit. Why do we have to pay?"
-    new "Son copain n'a pas à payer pour regarder le stream ? C'est n'importe quoi. Pourquoi on doit payer ?"
+    new "Son copain n'a pas à payer pour regarder le stream ? C'est n'importe quoi. Pourquoi on doit payer, nous ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Because she doesn't to show it to you for free? But she doesn't mind showing it to him for free. It's not that hard of a concept, really."
-    new "Parce qu'elle ne veut pas te le montrer gratuitement ? Mais ça ne la dérange pas de le lui montrer gratuitement. C'est pas si compliqué à comprendre, en fait."
+    new "Parce qu'elle ne veut pas te le montrer gratuitement ? Et que ça ne la dérange pas de lui montrer gratuitement. C'est pas si compliqué à comprendre."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "SIMP"
@@ -7377,11 +7377,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "SIMP? Squirrels in my pants?"
-    new "SIMP ? Des écureuils dans mon pantalon ?"
+    new "SIMP ? Société Internationale des Mangeurs de Pâtes ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Nice butt! All right!"
-    new "Joli cul ! Super !"
+    new "Joli cul ! Génial !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Brandi is pulling her pants down and showing us her butt and panties."
@@ -7389,11 +7389,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "That sideboob is fucking magical. I can just imageine how havy and soft those things are."
-    new "Ce côté de poitrine est carrément magique. Je peux juste imaginer à quel point ces choses sont lourdes et douces."
+    new "Ses seins vus de côté, c'est carrément magique. J'imagine à peine comme ils sont lourds et tout doux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2603
     old "Brandi has the most amazingly talents magical set of ginger buns in the world."
-    new "Brandi a la paire de fesses rousses la plus incroyablement talentueuse et magique au monde."
+    new "Brandi a la paire de fesses rousses la plus à tomber au monde."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "Is she going to show her pussy?"
@@ -7401,15 +7401,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "OMG her pussy is perfect. It's so smoothand pretty."
-    new "OMG, sa chatte est parfaite. Elle est si lisse et jolie."
+    new "OMG sa chatte est parfaite. Toute lisse."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "It's gorgeous. Do you shave, Brandi?"
-    new "C’est magnifique. Tu te rases, Brandi ?"
+    new "Magnifique. Tu te rases, Brandi ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "She has to shave, right? Or wax? There's barely any hair down there. It's so clean and smooth."
-    new "Elle doit se raser, non ? Ou s'épiler à la cire ? Il n'y a presque pas de poils là-dessous. C'est tellement propre et lisse."
+    new "Elle doit bien se raser, non ? Ou s'épiler à la cire ? Il n'y a presque pas de poils. C'est tellement lisse."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "Ai! Tu gato es muy bonito!"
@@ -7429,7 +7429,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "I just didn't want to hurt your feelings or anything. You're the prettiest girl that has ever talked to me and I don't want you to think that I like Brandi more than you or anything."
-    new "Je voulais juste pas te blesser ou quoi que ce soit. T'es la plus jolie fille qui m'ait jamais parlé et je veux pas que tu penses que j'aime Brandi plus que toi ou quoi que ce soit."
+    new "Je voulais juste être sûr de pas te blesser. T'es la plus jolie fille qui m'ait jamais parlé et je veux pas que tu penses que j'aime Brandi plus que toi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "Don't worry about it! I like you and I'm not going to get mad at you for watching Brandi. We both like her a lot ,)"
@@ -7441,7 +7441,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "We're talking a lot on the phone mostly. We don't live near each other. But yeah, we like each other ,)"
-    new "On se parle surtout beaucoup au téléphone. On n'habite pas près l'un de l'autre. Mais oui, on s'apprécie ,)"
+    new "On se parle beaucoup au téléphone surtout. On n'habite pas près l'un de l'autre. Mais oui, on s'apprécie ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "That's awesome!"
@@ -7453,15 +7453,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "Yeah, that's crazy to meet somebody you actually like in a random chatroom like this."
-    new "Ouais, c'est dingue de rencontrer quelqu'un qui te plaît vraiment dans un salon de discussion aléatoire comme celui-ci."
+    new "Ouais, c'est dingue de rencontrer quelqu'un qui te plaît vraiment dans un chat random."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "Have you licked her asshole yet?"
-    new "Tu lui as déjà léché le trou du cul ?"
+    new "Tu lui as déjà léché le trou de balle ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "What? No!"
-    new "Quoi ? Non !"
+    new "Hein ? Non !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2625
     old "Not yet ,)"
@@ -7469,15 +7469,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "i wld burry my face in that pusssy 4 days"
-    new "Je plongerai mon visage dans cette chatte pendant 4 jours"
+    new "jenfouis mon visage ds 7 chatte pendant des jours"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "Wow, I always knew Brandi was beautiful , buit damn what I wouldn't give to sleep with her now."
-    new "Wow, j'ai toujours su que Brandi était belle, mais bon sang, qu'est-ce que je ne donnerais pas pour coucher avec elle maintenant."
+    new "Wow, j'ai toujours su que Brandi était belle, mais bon sang, qu'est-ce que je donnerais pas pour coucher avec elle."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "OMG her pussy is perfect. It's so smooth and pretty."
-    new "OMG, sa chatte est parfaite. Elle est si lisse et jolie."
+    new "OMG sa chatte est parfaite. Toute lisse."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "Does she shave her pubic hair?"
@@ -7485,11 +7485,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "brnadi, i wld eat ur pussy so good send me a msg, u don't have to use ur fingers i will make u cum whenever u want"
-    new "Brandi, je te lécherais la chatte tellement bien, envoie-moi un message, tu n'as pas besoin d'utiliser tes doigts, je te ferai jouir quand tu veux"
+    new "brnadi, je leche tres bi1 les chattes envoie moi un mp, pas besoin de t doigts je te fai jouir qd tu veux"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "I'm sure that she enjoys masturbating on her own. Many men and women would rather make themselves orgasm than have somebody else do it, because there is no expectation of reciprocation and they can be selfishly focusd on their own desires instead of worrying about what their partner's needs."
-    new "Je suis sûr qu'elle aime se masturber toute seule. Beaucoup d'hommes et de femmes préfèrent se faire jouir eux-mêmes plutôt que de laisser quelqu'un d'autre le faire, car il n'y a aucune attente de réciprocité et ils peuvent se concentrer égoïstement sur leurs propres désirs au lieu de se soucier des besoins de leur partenaire."
+    new "Je suis sûr qu'elle aime se stimuler elle-même. Beaucoup d'hommes et de femmes préfèrent se faire jouir eux-mêmes plutôt que de passer par quelqu'un d'autre, parce qu'il n'y a aucune attente de réciprocité et ils peuvent se concentrer égoïstement sur leurs propres désirs sans avoir à se préoccuper des besoins de leur partenaire."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "She is pulling her pussy lips to the side so we can get a better look at how wet she is."
@@ -7501,15 +7501,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "I masturbate because no woman could ever keep up wiuth how much I want to fuck. I'd need a harem of 20."
-    new "Je me masturbe parce qu’aucune femme ne pourrait jamais suivre mon envie de baiser. Il me faudrait un harem de 20 femmes."
+    new "Je me masturbe parce qu’aucune femme pourrait suivre mes envies de baiser. Il me faudrait un harem de 20 femmes."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "I masturbate because hot girls like Brandi only want to waste their time with losers like her boyfriend. I could give her so much more, but she wouldn't ever give me the time of day."
-    new "Je me masturbe parce que les filles sexy comme Brandi ne veulent perdre leur temps qu’avec des losers comme son copain. Je pourrais lui offrir tellement plus, mais elle ne m’accorderait jamais un regard."
+    new "Je me masturbe parce que les filles sexy comme Brandi veulent juste perdre leur temps avec des losers comme son copain. Je pourrais lui offrir tellement plus, mais jamais elle m’accordera un regard."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "Maybe because you're mean and jealous and you spend all day trolling on the internet? Her boyfriend got rizz. You got nothing."
-    new "Peut-être parce que tu es méchant et jaloux et que tu passes tes journées à troller sur Internet ? Son copain a du « rizz ». Toi, tu n'as rien."
+    new "Peut-être parce que tu es méchant et jaloux et que tu passes tes journées à troller sur Internet ? Son copain a du swag. Toi t'as rien."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "rip"
@@ -7517,7 +7517,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2648
     old "I don't know what rizz is, but I agree, her boyfriend is very nice and that's why girls like him."
-    new "Je ne sais pas ce qu'est le « rizz », mais je suis d'accord, son copain est très sympa et c'est pour ça que les filles l'aiment bien."
+    new "Je ne sais pas ce qu'est le swag, mais je suis d'accord, son copain est très sympa et c'est pour ça que les filles l'aiment bien."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "Me too. Brandy always makes me hard."
@@ -7525,31 +7525,31 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "I might have pulled out my vibrator as well. No reason to let the young people have all the fun."
-    new "J'aurais peut-être sorti mon vibromasseur moi aussi. Pas de raison de laisser les jeunes s'amuser tout seuls."
+    new "Il est possible que j'aie sorti mon vibromasseur. Pas de raison de laisser les jeunes s'amuser tous seuls."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "Wow, she's cumming so hard. Her face in pleasure looks so gorgeous. I wish I could see her make that face every day."
-    new "Wow, elle jouit tellement fort. Son visage de plaisir est tellement magnifique. J'aimerais pouvoir la voir faire cette tête tous les jours."
+    new "Wow, elle jouit super fort. Son expression est incroyable. Je voudrais la voir faire cette tête tous les jours."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "My face when I cum looks so stupid. It's really embarrassing."
-    new "Ma tête quand je jouis a l'air tellement stupide. C'est vraiment gênant."
+    new "J'ai l'air tellement con quand je jouis. C'est assez embarrassant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "I'm sure it's cure. I want to see it."
-    new "Je suis sûr que c'est mignon. Je veux voir ça."
+    new "Je suis sûre que c'est mignon. Je veux voir ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "ill nake u make that face evry minut of the day"
-    new "Je te ferai faire cette tête à chaque minute de la journée"
+    new "je te fai faire 7 tete chaque minute chaque jour"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "Even if you were to pleasure  her all day, the feelings would eventually subside and she would become numb to the sensations and would no longer make the faces that you desire."
-    new "Même si tu la faisais jouir toute la journée, les sensations finiraient par s'estomper, elle deviendrait insensible et ne ferait plus les grimaces que tu désires."
+    new "Même si tu la faisais jouir toute la journée, les sensations finiraient par s'estomper, elle deviendrait insensible et ne ferait plus les expressions faciales que tu recherches."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "your a geek ass nerd"
-    new "T'es un vrai geek"
+    new "t'es vraiment un geek"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "Is she cumming?"
@@ -7557,15 +7557,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "She might be faking it, but I'm definitely not."
-    new "Elle fait peut-être semblant, mais moi, c'est sûr que non."
+    new "C'est possible qu'elle simule, mais moi, carrément pas."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "She's not faking it. I've seen a few women have orgasms and this is a woman having an orgasm."
-    new "Elle ne fait pas semblant. J'ai vu quelques femmes avoir des orgasmes et là, c'est une femme qui a un orgasme."
+    new "Elle ne simule pas. J'ai vu quelques femmes avoir des orgasmes et là, c'est une femme qui a un orgasme."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "I came three times while watching today. A couple of people sent me pictures of thie dicks too. That helped. Plus I have some screenshots of BurgerBuddy's massive cock to drool over. If you ever get tired of Brandi, you know I'll be all over your cock in an instant. Or if you can convince her to share ;)"
-    new "J'ai joui trois fois en regardant ça aujourd'hui. Quelques personnes m'ont aussi envoyé des photos de leur bite. Ça m'a aidé. En plus, j'ai des captures d'écran de l'énorme bite de BurgerBuddy pour me faire saliver. Si jamais tu en as marre de Brandi, tu sais que je me jetterai sur ta bite en un clin d'œil. Ou si tu arrives à la convaincre de la partager ;)"
+    new "J'ai joui trois fois en regardant aujourd'hui. Il y a certains qui m'ont envoyé des photos de leur bite, ça m'a aidée. En plus, j'ai des screens de l'énorme bite de BurgerBuddy pour me faire saliver. Si jamais tu en as marre de Brandi, tu peux être sûr que je me jetterai sur ta bite en un clin d'œil. Ou si tu arrives à la convaincre de partager ;)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "NO NTR!"
@@ -7573,27 +7573,27 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "So many slutty low-quality women in here, damn. No man will ever want to marry any of you."
-    new "Y a tellement de salopes de mauvaise qualité ici, putain. Aucun homme ne voudra jamais épouser l'une d'entre vous."
+    new "Y a tellement de salopes basse qualité ici, putain. Aucun homme voudra jamais épouser une seule d'entre vous."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2665
     old "None of the women here are low quality. I'm low quality, but Brandi, BurgerChic, and TroutSmell are all top tier women, and you're just a sad, jealous man."
-    new "Aucune des femmes ici n'est de mauvaise qualité. C'est moi qui suis de mauvaise qualité, mais Brandi, BurgerChic et TroutSmell sont toutes des femmes de premier ordre, et tu n'es qu'un homme triste et jaloux."
+    new "Aucune des femmes ici n'est basse qualité. Je suis de mauvaise qualité, mais Brandi, BurgerChic et TroutSmell sont toutes des femmes de premier ordre, et tu n'es qu'un homme triste et jaloux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "Damn WastedOnMe! You got a lot cooler all of a sudden. If you ever want your dick sucked, just give me a call."
-    new "Putain, WastedOnMe ! Tu es devenu beaucoup plus cool d'un coup. Si jamais tu veux qu'on te suce la bite, appelle-moi."
+    new "Waw, WastedOnMe ! Tu viens de devenir vachement plus cool. Si jamais tu as envie de te faire sucer, appelle-moi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "Hey, I got to him first! I'll be doing the dick sucking."
-    new "Hé, c'est moi qui l'ai eu en premier ! C'est moi qui vais lui sucer la bite."
+    new "Hé, j'étais là en première ! C'est moi qui suce."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "u can suck my dick. im a feminist too"
-    new "Tu peux aller te faire foutre. Je suis féministe moi aussi."
+    new "vous pouvez me sucer. je suis feministe aussi"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "Oh wow, she's sucking on her fingers now. I bet that tastes delicious."
-    new "Oh wow, elle est en train de se sucer les doigts maintenant. Je parie que ça a un goût délicieux."
+    new "Oh wow, elle se suce les doigts. Je parie que ça a un goût délicieux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "You always have to give it a bit of a taste test."
@@ -7601,7 +7601,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "She looks so sexy. Thanks for the show, Brandi. I really enjoyed it."
-    new "Elle a l'air tellement sexy. Merci pour le spectacle, Brandi. J'ai vraiment apprécié."
+    new "Elle est tellement sexy. Merci pour le spectacle, Brandi. J'ai vraiment apprécié."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "I wish I could have a taste. You should bottle that stuff up and sell it Brandi."
@@ -7609,7 +7609,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "That's disgusting. How much would you charge though, if you did, Brandi?"
-    new "C'est dégoûtant. Combien tu demanderais si tu le faisais, Brandi ?"
+    new "C'est dégoûtant. Mais combien tu demanderais si tu le faisais, Brandi ? Je demande pour un ami."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "The camera angle kind sucked today. We can see your pussy now, but when your fingers were inside, it was covered by your hand. You should move the camera closer."
@@ -7617,15 +7617,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "if u need a camera man i can cum to ur house and hold the camra for u and also fuck ur ass no charge"
-    new "Si t'as besoin d'un caméraman, je peux venir chez toi pour tenir la caméra et aussi t'enculer, c'est gratuit."
+    new "si tu as besoin dun cameraman j peux venir chez toi pr tenir la camera et aussi tenculer c gratuit"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "I'm eating my jizz too. It tastes kind of like mushrooms and fish."
-    new "Je mange mon sperme aussi. Ça a un goût de champignons et de poisson."
+    new "Moi aussi je mange mon fluide. Ça a un goût de champignons et de poisson."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "I wish my jizz tasted like chili dogs. I'd eat it every day. All right!"
-    new "J'aimerais que mon sperme ait le goût de hot-dogs au chili. J'en mangerais tous les jours. Super !"
+    new "J'aimerais que mon sperme ait le goût de hot-dogs au chili. J'en mangerais tous les jours. Génial !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "She is sucking the pussy juices off of her fingers."
@@ -7637,15 +7637,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2683
     old "I'm not gay, but I'd be so down for a threesome with Brandi and BurgerBuddy. I'd suck his cum out of her."
-    new "Je suis pas gay, mais je serais carrément partant pour un plan à trois avec Brandi et BurgerBuddy. Je lui sucerais son sperme."
+    new "Je suis pas gay, mais je serais carrément partante pour un plan à trois avec Brandi et BurgerBuddy. J'aspirerais son sperme dans sa chatte."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Damn. I'd pay to see that."
-    new "Putain. Je paierais pour voir ça."
+    new "Putain. Je paye pour voir ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Or if Brandi ever wanted to get double teamed, I could help. You don't have to pay me or anything."
-    new "Ou si Brandi voulait se faire prendre à deux, je pourrais aider. T'as pas besoin de me payer ni rien."
+    new "Ou si Brandi veut se faire prendre à deux, je peux aider. Pas besoin de me payer ni rien."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "I think you'd have to jump in line for that opportunity."
@@ -7653,7 +7653,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Bye, Brandi! Loved the show! Hope you have a good night."
-    new "Au revoir, Brandi ! J'ai adoré le show ! Passe une bonne soirée."
+    new "Au revoir, Brandi ! J'ai adoré le stream ! Passe une bonne soirée."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Sleep well, you fucking goddess."
@@ -7661,7 +7661,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "I'm not watching any more of these shows until she's single. What's the point of watching her if she has a boyfriend already?"
-    new "Je ne regarderai plus ces shows tant qu'elle ne sera pas célibataire. À quoi ça sert de la regarder si elle a déjà un copain ?"
+    new "Je ne regarderai plus ces streams tant qu'elle sera pas célibataire. À quoi ça sert de la regarder si elle a déjà un copain ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "It doesn't make a difference if she is married, dating, or single. She would never get with you either way."
@@ -7669,23 +7669,23 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "You made me cum buckets Brandi. Good night!"
-    new "Tu m'as fait jouir à fond, Brandi. Bonne nuit !"
+    new "Tu m'as fait jouir à torrents, Brandi. Salut !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Good night, Brandi! That was fun!"
-    new "Bonne nuit, Brandi ! C'était sympa !"
+    new "Bonne soirée, Brandi ! C'était sympa !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Thanks for the show, Brandi! Hope you have a good night."
-    new "Merci pour le show, Brandi ! J'espère que tu passeras une bonne nuit."
+    new "Merci pour ce stream, Brandi ! Je te souhaite une bonne nuit."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Love you Brandi. Good night!"
-    new "Je t'aime Brandi. Bonne nuit !"
+    new "La bise Brandi. Bonsoir !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Good night, honey! Take care."
-    new "Bonne nuit, chérie ! Prends soin de toi."
+    new "Bonne nuit, ma chérie ! Prends soin de toi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Show me your asshole before you log out."
@@ -7693,19 +7693,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "I got disconnected, is the show over? Fuck! I didn't even cum."
-    new "J'ai été déconnecté, le show est fini ? Putain ! J'ai même pas joui."
+    new "J'ai été déconnecté, le stream est fini ? Putain ! J'ai même pas joui."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "gud night brandi next time u shld put stuff in ur butt"
-    new "Bonne nuit Brandi, la prochaine fois tu devrais te mettre des trucs dans le cul"
+    new "slt brandi la prochaine fois mets toi d trucs ds le q"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "That would be an interesting juxtaposition. Feeding your mouth for the first part of the show, then feeding your anus for the second part of the show. Two different paths to the same location."
-    new "Ça ferait un contraste intéressant. Te faire baiser la bouche pendant la première partie du show, puis te faire baiser l'anus pendant la deuxième partie. Deux chemins différents menant au même endroit."
+    new "Ça ferait un contraste intéressant. Nourrir ta bouche en première partie, et nourrir ton anus ensuite. Deux chemins différents menant au même endroit."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2704
     old "Uh, anyway. Good night."
-    new "Euh, bref. Bonne nuit."
+    new "Euh, enfin bref. Au revoir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Hi Brandi."
@@ -7713,7 +7713,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "This is going to be so fucking hot. If you were looking for another woman to have sex with, you should have DM'd me though, Brandi. How about a threesome with just girls? Throw that man away."
-    new "Ça va être tellement excitant. Si tu cherchais une autre femme avec qui coucher, tu aurais dû m'envoyer un message privé, Brandi. Que dirais-tu d'un plan à trois entre filles ? Laisse tomber ce mec."
+    new "Ça va être tellement excitant. Mais si tu cherchais une autre femme pour faire un plan, t'aurais dû me contacter plutôt, Brandi. Ça te dit un plan à trois entre filles ? Laisse tomber ce mec."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Brandi and her boyfriend are with another woman. She has blue hair."
@@ -7721,11 +7721,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Another stream with no food in sight. Guess I'm out."
-    new "Encore un stream sans nourriture en vue. Je crois que je me tire."
+    new "Encore un stream sans nourriture en vue. Je me tire."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "I agree with Bella. Get that dude out of here. The hot scene chick can stay."
-    new "Je suis d'accord avec Bella. Fais sortir ce mec d'ici. La nana sexy peut rester."
+    new "Je suis d'accord avec Bella. Fais dégager ce type. La nana sexy peut rester."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Is that TroutSmell?"
@@ -7733,7 +7733,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Hi Brandi! Hi TroutSmell! You all three look great. This is going to be fun ,)"
-    new "Salut Brandi ! Salut TroutSmell ! Vous êtes superbes toutes les trois. Ça va être sympa ,)"
+    new "Salut Brandi ! Salut TroutSmell ! Vous êtes superbes tous les trois. Ça va être sympa ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "That's a man. TroutSmell is a man."
@@ -7741,7 +7741,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Are you going to lick eachother's assholes? I want to see that. I want to see her licking your asshole while he fucks you. I want to see both your assholes covered in cum!"
-    new "Vous allez vous lécher le cul les unes les autres ? Je veux voir ça. Je veux la voir te lécher le cul pendant qu'il te baise. Je veux voir vos deux culs couverts de sperme !"
+    new "Vous allez vous lécher le cul les uns les autres ? Je veux voir ça. Je veux la voir te lécher le cul pendant qu'il te baise. Je veux voir vos deux culs couverts de sperme !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Hey Brandi and Troutsmell! You're so pretty!"
@@ -7753,55 +7753,55 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "You can't tell me that is a woman. He obviously has an adams apple. I can always tell."
-    new "Tu ne peux pas me dire que c'est une femme. Il a clairement une pomme d'Adam. Je le repère toujours."
+    new "Vous allez pas me dire que c'est une femme. Il a clairement une pomme d'Adam. Je le repère toujours."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Troutsmell is not trans. keep this up and I will start banning"
-    new "Troutsmell n'est pas trans. Continuez comme ça et je vais commencer à bannir"
+    new "Troutsmell n'est pas trans. continuez comme ça et je vais commencer à bannir"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Well, if that's a dude, he's got some nice tits!"
-    new "Bon, si c'est un mec, il a de jolis seins !"
+    new "Et bien, si c'est un mec, il a de beaux seins !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "Looks like a gorgeous lady to me. I'm so ready for this show."
-    new "Pour moi, ça ressemble à une superbe femme. Je suis trop prêt pour ce show."
+    new "Pour moi, c'est une femme superbe. Je suis à fond pour ce stream."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "She's so hot. If they start tribbing, I'm gonna cum so fast."
-    new "Elle est trop sexy. Si elles commencent à se frotter, je vais jouir en un rien de temps."
+    new "Elle est super sexy. Si elles commencent à se frotter, je vais jouir très vite."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2730
     old "I think she's even hotter than Brandi. Holy smokes. Is he going to fuck her too? I want to see her pussy stuffed with cock."
-    new "Je trouve qu’elle est encore plus sexy que Brandi. Bon sang. Est-ce qu’il va la baiser aussi ? Je veux voir sa chatte remplie de bite."
+    new "Je trouve qu’elle est encore plus sexy que Brandi. La vache. Est-ce qu’il va la baiser aussi ? Je veux voir sa chatte remplie de bite."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "First threesome? Wow! Welcome to the club Brandi. Group sex is the best. And Troutsmell looks sexy as hell."
-    new "Premier plan à trois ? Ouah ! Bienvenue au club, Brandi. Le sexe en groupe, c’est le top. Et Troutsmell a l’air super sexy."
+    new "Premier plan à trois ? Ooooh ! Bienvenue au club, Brandi. Le sexe en groupe, c’est le top. Et Troutsmell a l’air super sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "I've never been with a girl, but I watch a lot of girl on girl porn. Is that weird? Anyways, this is going to be super hot."
-    new "Je n’ai jamais été avec une fille, mais je regarde beaucoup de porno lesbien. C’est bizarre ? Bref, ça va être super chaud."
+    new "Je n’ai jamais été avec une fille, mais je regarde pas mal de porno lesbien. C’est bizarre ? En tout cas, ça va être super chaud."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "Is Brandi going to let him fuck Troutsmell? What an awesome girlfriend!"
-    new "Brandi va-t-elle le laisser baiser Troutsmell ? Quelle copine géniale !"
+    new "Et Brandi va le laisser baiser Troutsmell ? Quelle copine géniale !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "I'm good with finally seeing her have sex with a person who doesn't look like a douchebag."
-    new "Ça me va de la voir enfin baiser avec quelqu’un qui n’a pas l’air d’un connard."
+    new "Ça me va de la voir enfin baiser avec quelqu’un qui a pas une tête de connard."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "With a big juicy cock like his, I don't care if he's a douchebag. I'd love to feel that thing inside of me."
-    new "Avec une grosse bite juteuse comme la sienne, je m’en fous qu’il soit un connard. J'adorerais sentir ce truc en moi."
+    new "Avec une grosse bite juteuse comme la sienne, il peut bien avoir une tête de connard si il veut. Je veux sentir ce truc en moi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "Troutsmell is really hot. Wow. I'm excited to see more of her... from different angles."
-    new "Troutsmell est vraiment sexy. Waouh. J'ai hâte d'en voir plus d'elle... sous différents angles."
+    new "Troutsmell est vraiment sexy. Waouh. J'ai hâte d'en voir plus d'elle... sous toutes sortes d'angles."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "The idea that you can tell if the person is trans or cis by just looking at them is so blatantely false, it's laughable. She has some masculine facial features, but if scooter says she's not trans, she's likely not trans."
-    new "L'idée qu'on puisse savoir si une personne est trans ou cis juste en la regardant est tellement fausse que c'en est ridicule. Elle a des traits du visage un peu masculins, mais si Scooter dit qu'elle n'est pas trans, c'est probablement qu'elle ne l'est pas."
+    new "L'idée qu'on puisse savoir si une personne est trans ou cis juste en la regardant est si éhontément fausse que c'en est risible. Certains traits de son visage sont un peu masculins, mais si scooter dit qu'elle n'est pas trans, c'est probablement qu'elle ne l'est pas."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "Hey Brandi and Troutsmell! Looks like I got here just in time! This is going to be amazing!"
@@ -7809,7 +7809,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "I guess we'll see when she takes her pants off. For now it's like Schrodinger's dick."
-    new "On verra bien quand elle enlèvera son pantalon. Pour l'instant, c'est comme la bite de Schrödinger."
+    new "On verra bien quand elle enlèvera son pantalon. Pour l'instant, c'est la bite de Schrodinger."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "Troutsmell is touching his knee. Is Brandi okay with that?"
@@ -7821,35 +7821,35 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "She looks like a feminist college student. Generic slut."
-    new "Elle a l'air d'une étudiante féministe. Une salope comme les autres."
+    new "On dirait une féministe étudiante en fac. Une salope comme les autres."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2752
     old "I think she's gorgeous. They all are. Not as gorgeoous as BurgerChic, though. And for some reason, she likes me ,)"
-    new "Je la trouve magnifique. Elles le sont toutes. Mais pas autant que BurgerChic. Et pour une raison que j'ignore, elle m'aime bien ,)"
+    new "Je la trouve superbe. Elles le sont toutes. Mais pas autant que BurgerChic. Et pour une raison que j'ignore, elle m'aime bien ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "I think she's gorgeous. They all are. Not as gorgeous as BurgerChic, though. And for some reason, she likes me ,)"
-    new "Je la trouve magnifique. Elles le sont toutes. Mais pas autant que BurgerChic. Et pour une raison que j'ignore, elle m'aime bien ,)"
+    new "Je la trouve superbe. Elles le sont toutes. Mais pas autant que BurgerChic. Et pour une raison que j'ignore, elle m'aime bien ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "nipple rings ,("
-    new "Des piercings aux tétons ,("
+    new "des piercings aux tétons ,("
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "I think I like her tits even more than Brandi's! They're so perky."
-    new "Je crois que je préfère ses seins à ceux de Brandi ! Ils sont tellement fermes."
+    new "Je crois que je préfère ses seins à ceux de Brandi ! Ils sont bien remontés."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "He should fuck both of their tits at the same time. They hold them together and he just slides between. THen he could cum all over both of them."
-    new "Il devrait baiser leurs seins en même temps. Elles les serrent l'une contre l'autre et il se glisse juste entre les deux. Après, il pourrait jouir sur les deux."
+    new "Il faut qu'il baise leurs seins en même temps. Elles se les serrent les uns contre les autres et il se glisse entre les deux. Et après il jouit sur elles deux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "She does look nice, but I wish she didn't dye her hair. Every time you use chemicals on your hair like that, it makes the hair less healthy. She will be bald by the time she is forty probably."
-    new "Elle a l'air sympa, mais j'aimerais qu'elle ne se teigne pas les cheveux. Chaque fois qu'on utilise des produits chimiques comme ça sur ses cheveux, ça les rend moins sains. Elle sera probablement chauve à quarante ans."
+    new "Elle a l'air bien, mais j'aimerais qu'elle ne se teigne pas les cheveux. Chaque fois qu'on utilise ce genre de produits chimiques sur ses cheveux, ça les rend moins sains. Elle sera probablement chauve à quarante ans."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "Who cares? We're not watching her when she's forty. We're watching her right now. I think her blue hair is hot."
-    new "On s'en fiche ! On ne la regardera pas quand elle aura quarante ans. On la regarde maintenant. Je trouve ses cheveux bleus sexy."
+    new "On s'en fiche ! C'est pas quand elle aura quarante ans qu'on la regarde, c'est maintenant. Moi je trouve ses cheveux bleus sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "I want to suck on all of these titties, damn!"
@@ -7857,11 +7857,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "I tried dying my pubes once. I got a lot on my skin and had literal blue balls for weeks."
-    new "J'ai essayé de teindre mes poils pubiens une fois. J'en ai mis plein sur ma peau et j'ai eu littéralement les couilles bleues pendant des semaines."
+    new "J'ai essayé de me teindre les poils pubiens une fois. J'en ai mis plein sur ma peau et j'ai eu littéralement les couilles bleues pendant des semaines."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "I think both of their piercings are really hot. I like Brandi's big soft tits though."
-    new "Je trouve que leurs piercings à toutes les deux sont vraiment sexy. J'aime bien les gros seins doux de Brandi par contre."
+    new "Je trouve que leurs piercings à toutes les deux sont vraiment sexy. Même si je préfère les gros seins doux de Brandi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "They could be implants. I'm still saying that she's got a dick."
@@ -7869,35 +7869,35 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "My hair is all white now. I should dye it like hers. I bet I'd look cute with blue and green hair. Or maybe pink like in those Japanes cartoons."
-    new "Mes cheveux sont tout blancs maintenant. Je devrais les teindre comme les siens. Je parie que j'aurais l'air mignon avec des cheveux bleus et verts. Ou peut-être roses, comme dans ces dessins animés japonais."
+    new "Mes cheveux sont tout blancs maintenant. Je devrais les teindre. Je parie que je serais mignonne avec des cheveux bleus et verts. Ou peut-être roses, comme dans ces dessins animés japonais."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "Why did he take his shirt off? He thinks we want to see his tits too?"
-    new "Pourquoi il a enlevé son t-shirt ? Il pense qu'on veut voir ses seins aussi ?"
+    new "Pourquoi il a enlevé son t-shirt ? Il croit qu'on veut aussi voir ses nénés ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "Nipple piercings are so fucking hot. Bet they'd love to have them tugged on while they cum."
-    new "Les piercings aux tétons, c'est trop sexy. Je parie qu'ils adoreraient qu'on leur tire dessus pendant qu'ils jouissent."
+    new "Les piercings aux tétons, c'est trop sexy. Je parie qu'elles adoreraient qu'on leur tire dessus pendant qu'elles jouissent."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "Are they going to suck his dick now? Dude's so lucky."
-    new "Est-ce qu'ils vont lui sucer la bite maintenant ? Ce mec a trop de chance."
+    new "Elles vont le sucer ? Ce mec a trop de chance."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2770
     old "i wanna see blue-hair girl choke"
-    new "Je veux voir la fille aux cheveux bleus s'étouffer"
+    new "je veux voir la fille aux cheveux bleus s'étouffer"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Are they going to give him a blowjob?"
-    new "Est-ce qu'ils vont lui faire une pipe ?"
+    new "Est-ce qu'elles vont lui faire une pipe ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "I think they might."
-    new "Je pense qu'ils vont le faire."
+    new "Je pense qu'elles vont le faire."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "That cock looks so good. I'd love to gag myself on it."
-    new "Cette bite a l'air tellement bonne. J'adorerais m'étouffer dessus."
+    new "Cette bite a l'air tellement bonne. Je veux m'étouffer dessus."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Wow this is hot."
@@ -7913,19 +7913,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "They're so pretty. I bet he's feeling pretty good right about now. They're going to have a fun night."
-    new "Elles sont tellement jolies. Je parie qu'il se sent plutôt bien en ce moment. Elles vont passer une soirée sympa."
+    new "Elles sont tellement jolies. Il doit apprécier sa situation. Ils vont passer une bonne soirée."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "I think I would probably blast all over their faces immediately if I had two chicks on my dick. I came in my pants one time when a waitress put her hand on my shoulder."
-    new "Je pense que je jouirais probablement sur leurs visages tout de suite si j'avais deux filles sur ma bite. J'ai joui dans mon pantalon une fois quand une serveuse a posé sa main sur mon épaule."
+    new "Je crois que je jouirais sur leurs visages tout de suite si j'avais deux meufs sur ma bite. Une fois une serveuse a posé sa main sur mon épaule et j'ai joui dans mon pantalon."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Gotta learn to edge more. Need to practice holding back for as long as you can. Of course, with two beautiful women like this, blasting a little early is understandable."
-    new "Il faut que j'apprenne à mieux contrôler mon orgasme. Je dois m'entraîner à me retenir aussi longtemps que possible. Bien sûr, avec deux belles femmes comme ça, c'est compréhensible de jouir un peu trop tôt."
+    new "Il faut apprendre à mieux contrôler ton orgasme. Entraîne-toi à te retenir aussi longtemps que possible. Bien sûr, avec deux belles femmes comme ça, c'est compréhensible de jouir un peu tôt."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Yeah! Sometimes you gotta cum fast!"
-    new "Ouais ! Parfois, il faut jouir vite !"
+    new "Ouais ! Parfois il faut jouir vite !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "I'm not sure I could hold back either, but damn, I would love to try."
@@ -7933,7 +7933,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "If you cum early, you just wipe it off, get hard again, and keep on going."
-    new "Si tu jouis trop vite, tu n'as qu'à t'essuyer, bander à nouveau et continuer."
+    new "Si tu jouis trop vite, t'as qu'à t'essuyer, bander à nouveau et repartir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Easier if you're young. As you get older, your refractory period lengthens and it becomes more difficult to keep an erection after ejaculation."
@@ -7941,11 +7941,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Brandi and the other girl are licking his penis."
-    new "Brandi et l'autre fille lui lèchent la bite."
+    new "Brandi et l'autre fille lui lèchent le pénis."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Yes, yes they are."
-    new "Oui, c'est vrai."
+    new "Oui, c'est bien ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "I'm not jerking until I'm sure that Troutsmell doesn't have a dick."
@@ -7953,35 +7953,35 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "u crazy, she's hot, weather she has a dik or not. don matter i fuck her"
-    new "T'es fou, elle est canon, qu'elle ait une bite ou pas. Peu importe, je la baiserais."
+    new "t cingle, elle est canon, bitte ou pas. je men fou je la bez"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2790
     old "Yeah, I don't think she does, but even if she does, so what? She's sexy AF."
-    new "Ouais, je ne pense pas qu'elle en ait une, mais même si c'était le cas, et alors ? Elle est super sexy."
+    new "Ouais, je pense pas qu'elle en ait une, mais même si c'était le cas, et alors ? Elle est super sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "Damn, she really does love sucking on his dick. That's really hot."
-    new "Merde, elle adore vraiment lui sucer la bite. C'est vraiment excitant."
+    new "Merde, elle adore vraiment lui sucer la bite. C'est très chaud."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "I'm not gay. It's not hot unless I know she's female. I have to make sure she doesn't have a dick, or I'm not touching mine."
-    new "Je ne suis pas gay. Ce n'est excitant que si je sais qu'elle est une femme. Je dois m'assurer qu'elle n'a pas de bite, sinon je ne touche pas à la mienne."
+    new "Je suis pas gay. C'est excitant que si je sais que c'est une femme. Je dois être sûr qu'elle a pas de bite, ou je touche pas à la mienne."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "if she has a dick i hope Brandi sux it"
-    new "Si elle a une bite, j'espère que Brandi la suce."
+    new "si elle a 1 bite jesper que Brandi va la sucer"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "She went down on it pretty far! I'm impressed. I know how hard that is."
-    new "Elle l'a prise bien au fond ! Je suis impressionné. Je sais à quel point c'est difficile."
+    new "Elle l'a prise bien au fond ! Je suis impressionnée. Je sais à quel point c'est difficile."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "If she has a dick, I hope he sucks it. THen they both DP brandi and cum in her holes."
-    new "Si elle a une bite, j'espère qu'il la suce. Ensuite, ils font une double pénétration à Brandi et éjaculent dans ses orifices."
+    new "Si elle a une bite, je veux qu'il la suce. Et puis ils font une double pénétration à Brandi et jouissent dans ses trous."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "Brandi needs to get down there and suck the balls. Both girls on the dick at the same time. That's what I want."
-    new "Brandi doit descendre et lui sucer les couilles. Les deux filles sur la bite en même temps. C'est ce que je veux."
+    new "Brandi doit descendre lui sucer les couilles. Les deux filles sur la bite en même temps. Voilà ce que je veux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "If Brandi was sucking his balls right now, we wouldn't be able to see anything except her big poofy hair though."
@@ -7989,31 +7989,31 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "Wow, that's deep. I don't think I could do that."
-    new "Ouah, c'est profond. Je ne pense pas que je pourrais faire ça."
+    new "Ouah, c'est profond. Je pense pas que je pourrais faire ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "You wouldn't have to with me. I'm not very big."
-    new "Tu n'aurais pas à le faire avec moi. Je ne suis pas très bien membré."
+    new "Tu n'aurais pas à le faire avec moi. Je suis pas très bien membré."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "I like that though. Honestly, his looks too big. It kinda scares me."
-    new "J'aime bien ça, par contre. Honnêtement, le sien a l'air trop gros. Ça me fait un peu peur."
+    new "Oh, j'aime bien. Honnêtement, la sienne est vachement grosse. Ça me fait un peu peur."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "You'd like me then. I have an extremely tiny dick."
-    new "Alors tu m'aimerais bien. J'ai une bite extrêmement petite."
+    new "Alors tu m'aimerais bien. La mienne est extrêmement petite."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "Brandi looks like she's staring into my soul. It's freaking me out, man."
-    new "On dirait que Brandi me regarde droit dans l'âme. Ça me fout les jetons, mec."
+    new "On dirait que Brandi voit jusqu'aux tréfonds de mon âme. Ça me fout les jetons."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "Ain't nothing special about this guy's dick. Don't know how he gets two chicks on it and I can't get anything. Girls are fucking stupid."
-    new "Y'a rien de spécial avec la bite de ce mec. Je sais pas comment il arrive à avoir deux meufs dessus alors que moi, j'ai rien. Les filles sont vraiment stupides."
+    new "Y'a rien de spécial avec la bite de ce mec. Je sais pas comment il arrive à avoir deux meufs dessus alors que moi, j'ai rien. Les filles sont débiles."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "i have avg size penis u want to see burgrchik, u show me tits i show u dick"
-    new "J'ai une bite de taille moyenne, tu veux voir mon zizi, tu me montres tes seins, je te montre ma bite"
+    new "g une bite moyenne tu veux voir burgrchik, tu montre t seins je montre ma bite"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "Uh, no. Thanks."
@@ -8021,11 +8021,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2812
     old "You gotta get used to the big ones. You have to work up to them. And most guys with big dicks aren't going to expect you to swallow it all. That's crazy."
-    new "Il faut s'habituer aux grosses. Il faut y aller progressivement. Et la plupart des mecs avec une grosse bite ne s'attendent pas à ce que tu l'avales en entier. C'est dingue."
+    new "Il faut s'habituer aux grosses. Il faut y aller progressivement. Et la plupart des mecs avec une grosse bite ne s'attendent pas à ce que tu l'avales en entier. Ce serait dingue."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "I think having a big dick sounds like too much responsibility to me. I wouldn't want to accidentally hurt somebody."
-    new "Je trouve qu'avoir une grosse bite, ça me semble être trop de responsabilité. Je ne voudrais pas blesser quelqu'un par accident."
+    new "Je trouve qu'avoir une grosse bite, c'est trop de responsabilité. Je ne voudrais pas blesser quelqu'un par accident."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "At least I know that Brandi isn't a guy, so I can jerk off while she's sucking."
@@ -8033,7 +8033,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "Wow, she just swallowed it all down. Amazing."
-    new "Wow, elle vient de tout avaler. Incroyable."
+    new "Wow, elle vient d'avaler en entier. Incroyable."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "Brandi is the master. She can swallow anything."
@@ -8041,15 +8041,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "I once choked on a banana because i was attempting to deepthroat it while jerking off. I had to run out of my bed room with a sock on my dick and get my mom to give me the heimlich maneuver."
-    new "Une fois, je me suis étouffé avec une banane parce que j'essayais de la prendre en gorge profonde tout en me branlant. J'ai dû sortir en courant de ma chambre avec une chaussette sur la bite et demander à ma mère de me faire la manœuvre de Heimlich."
+    new "Une fois, je me suis étouffé avec une banane parce que j'essayais de la prendre en gorge profonde tout en me branlant. J'ai dû sortir en courant de ma chambre avec une chaussette sur la bite et demander à ma mère de me faire du bouche à bouche."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "that's weird cause i gave your mom the heimlich maneuver last night."
-    new "C'est bizarre parce que j'ai fait la manœuvre de Heimlich à ta mère hier soir."
+    new "c'est bizarre parce que j'ai fait du bouche à bouche à ta mère hier soir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "in her butt"
-    new "Dans le cul."
+    new "dans son cul"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "She's amazing. I don't know how she does it."
@@ -8065,51 +8065,51 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "Did she just eat that man's dick? Did we witness a castration on livestream? Oh my God, it's horrific!"
-    new "Elle vient de bouffer la bite de ce mec ? On a assisté à une castration en direct ? Oh mon Dieu, c'est horrible !"
+    new "Elle vient de lui bouffer la bite ? On vient d'assister à une castration en direct ? Oh mon dieu, c'est horrible !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "Um, actually a castration is when a man has his testicles removed. If she were to remove his penis, that would be an emasculation. But nothing is removed. It's just in her mouth and throat."
-    new "Euh, en fait, une castration, c'est quand on enlève les testicules d'un homme. Si elle lui enlevait le pénis, ce serait une émasculation. Mais rien n'est enlevé. C'est juste dans sa bouche et sa gorge."
+    new "Euh, en fait, une castration, c'est quand on enlève les testicules d'un homme. Si elle lui enlevait le pénis, ce serait une émasculation. Mais rien n'est enlevé. L'appareil est juste dans sa bouche et sa gorge."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "any girl wan 2 eat my dick? i just wan to stick it in sumthin"
-    new "Y a-t-il une fille qui veut me sucer la bite ? J'ai juste envie de la fourrer dans quelque chose"
+    new "1 fille veu me sucer ? g juste envie de la fourrer ds qqch"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2833
     old "That would be hilarious if she bit his dick off. I'd laugh so much"
-    new "Ce serait hilarant si elle lui arrachait la bite d'un coup de dent. Je rirais tellement"
+    new "Ce serait hilarant si elle lui arrachait la bite d'un coup de dent. Ça me ferait tellement rire"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "Are they both going to suck his dick at the same time?"
-    new "Est-ce qu'elles vont toutes les deux lui sucer la bite en même temps ?"
+    new "Est-ce qu'elles vont lui sucer la bite toutes les deux en même temps ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "That's so fucking hot. The way she's looking right at us while she sucks his balls. I love the POV cam."
-    new "C'est trop excitant. La façon dont elle nous regarde droit dans les yeux pendant qu'elle lui suce les couilles. J'adore la caméra POV."
+    new "C'est trop excitant. Cette façon de nous regarder droit dans les yeux pendant qu'elle lui suce les couilles. J'adore la caméra POV."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "It looks creepy to me. She has creepy eyes."
-    new "Je trouve ça flippant. Elle a un regard effrayant."
+    new "Je trouve ça flippant. Son regard est flippant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "You're crazy. Her eyes are beautiful. I'd love to have green eyes like that. My eyes are boring and brown."
-    new "T'es fou. Ses yeux sont magnifiques. J'adorerais avoir des yeux verts comme ça. Mes yeux sont ennuyeux et marron."
+    new "T'es dingue. Ses yeux sont magnifiques. J'adorerais avoir des yeux verts comme ça. Mes yeux sont marron et ennuyeux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "I like your boring brown eyes ,)"
-    new "J'aime bien tes yeux marron ennuyeux ,)"
+    new "J'aime tes yeux marron ennuyeux ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "He should cum in their eyes."
-    new "Il devrait jouir dans leurs yeux."
+    new "Il devrait leur jouir dans les yeux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "Her eyes are gorgeous. Green like Brandi's. I've always liked green eyes. Mine are also dark brown."
-    new "Ses yeux sont magnifiques. Verts comme ceux de Brandi. J'ai toujours aimé les yeux verts. Les miens sont aussi marron foncé."
+    new "Ses yeux sont magnifiques. Des verts, comme Brandi. J'ai toujours aimé les yeux verts. Les miens sont aussi marron foncé."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "brown eyes r not sexy but i still wld fuck u dm me"
-    new "Les yeux marron, c'est pas sexy, mais je te baiserais quand même, envoie-moi un message"
+    new "les yeux marron c pas sexy ms je te bez quand mm envoie moi un mp"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "What a great view."
@@ -8117,11 +8117,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "I'd kill to have two girl's mouths on my cock. I don't care what color their eyes are."
-    new "Je tuerais pour avoir la bouche de deux filles sur ma bite. Je m'en fous de la couleur de leurs yeux."
+    new "Je tuerais pour avoir les bouches de deux filles sur ma bite. Je m'en fous de la couleur de leurs yeux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "Brandi wins a cocksucking contest, but I wonder which of the two girls rides dick better. I want to see their asses bounce."
-    new "Brandi remporte le concours de fellation, mais je me demande laquelle des deux filles chevauche mieux une bite. Je veux voir leurs culs rebondir."
+    new "Brandi remporte le concours de fellation, mais je me demande laquelle des deux chevauche mieux une bite. Je veux voir leurs culs rebondir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "I just wish they would have shown what Troutsmell has between her legs before they started. This feels like a trap."
@@ -8137,11 +8137,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "i need a girl to suk my dick ,("
-    new "J'ai besoin d'une fille pour me sucer la bite, ("
+    new "g besoin dune fille pour me sucer ,("
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "Both of them are so hot. Brandi is hotter, but Troutsmell is smoking hot too. I would pay so much money just to be able to touch them. Like, if i could suck thrier boobs i'd give them a million dollars. if i had a million dollars, that is. i work in a shoe store."
-    new "Elles sont toutes les deux super sexy. Brandi est plus sexy, mais Troutsmell est canon aussi. Je paierais une fortune juste pour pouvoir les toucher. Genre, si je pouvais leur sucer les seins, je leur donnerais un million de dollars. Si j’avais un million de dollars, bien sûr. Je bosse dans un magasin de chaussures."
+    new "Elles sont toutes les deux super sexy. Brandi est plus sexy, mais Troutsmell est extrêmement canon. Je paierais une fortune juste pour pouvoir les toucher. Genre, pour leur sucer les seins, je donnerais un million de dollars. Si j’avais un million de dollars, bien sûr. Je bosse dans un magasin de chaussures."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2853
     old "Show us your asshole!!!!"
@@ -8153,15 +8153,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Damn, there's something about watching girls kiss that always makes me so horny."
-    new "Putain, y a quelque chose dans le fait de regarder des filles s’embrasser qui m’excite toujours à fond."
+    new "Putain, y a un truc avec les filles qui s’embrassent, ça m’excite à chaque fois."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "I'm with you. This is the hottest thing I've ever seen on a Brandi show. Damn."
-    new "Je suis d'accord avec toi. C'est la chose la plus excitante que j'ai jamais vue dans une émission de Brandi. Putain."
+    new "Je suis d'accord. C'est la chose la plus excitante que j'ai vue dans un stream de Brandi. Elles sont chaudes."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Eh, it's not as hot as that time Brandi accidentally left the stream on. It's so much hotter when you're not supposed to see it."
-    new "Eh, c'est pas aussi excitant que la fois où Brandi a accidentellement laissé le stream allumé. C'est tellement plus excitant quand on est pas censé le voir."
+    new "Eh, c'est pas aussi excitant que la fois où Brandi a laissé le stream ouvert. C'est tellement plus excitant quand on est pas censé voir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "I just like to see them having a good time, whatever they are doing."
@@ -8169,19 +8169,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Does anybody else see that guy standing back there staring at him? He's freaking me out man."
-    new "Quelqu'un d'autre voit ce type là-bas qui le fixe ? Il me fait flipper, mec."
+    new "Quelqu'un d'autre voit le type derrière qui les regarde ? Il me fait flipper."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Girls kissing is hot, but it would be hotter if they were both getting fucked in the asshole at the same time."
-    new "Les filles qui s'embrassent, c'est excitant, mais ce serait encore plus excitant si elles se faisaient toutes les deux enculer en même temps."
+    new "Les filles qui s'embrassent, c'est excitant, mais ça le serait encore plus si elles se faisaient toutes les deux enculer en même temps."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "yes i cld fuck them nthe asshole"
-    new "ouais, je pourrais les enculer"
+    new "ouai je peu les baiser ds le toru du q"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "I don't understand the point of watching girls kiss? Like, that's not a big deal girls kiss all the time. It would be different if they were kissing each other's pussies."
-    new "Je comprends pas l'intérêt de regarder des filles s'embrasser ? Franchement, c'est pas grand-chose, les filles s'embrassent tout le temps. Ce serait différent si elles se léchaient la chatte."
+    new "Je comprends pas l'intérêt de regarder des filles s'embrasser ? Franchement, c'est pas grand-chose, les filles s'embrassent tout le temps. Ce serait autre chose si elles se léchaient la chatte."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "She's his girlfriend right? She's cucking him right in front of his eyes. NO NTR!"
@@ -8189,23 +8189,23 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "I wonder if her boyfriend and Troutsmell are going to DP her."
-    new "Je me demande si son copain et Troutsmell vont la prendre en double pénétration."
+    new "Je me demande si son copain et Troutsmell vont lui faire une DP."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Hey Brandi, you think I could slip in there between you two? I think there's room. ;)"
-    new "Hé Brandi, tu crois que je pourrais me glisser entre vous deux ? Je pense qu'il y a de la place. ;)"
+    new "Hé Brandi, tu crois que je pourrais me glisser entre vous deux ? Il y a un peu de place. ;)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "One time I walked on my mom kissing my aunt like that. It was weird for a while."
-    new "Une fois, j’ai surpris ma mère en train d’embrasser ma tante comme ça. Ça a été bizarre pendant un moment."
+    new "Une fois j’ai surpris ma mère en train d’embrasser ma tante comme ça. Ça a été bizarre pendant un moment."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Shhh, I'm not sure if incest is allowed on this platform."
-    new "Chut, je ne suis pas sûr que l’inceste soit autorisé sur cette plateforme."
+    new "Chuuut, je suis pas sûr que l’inceste soit autorisé sur cette plateforme."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "Wait, are the two of them sisters?"
-    new "Attends, est-ce que ces deux-là sont sœurs ?"
+    new "Attendez, elles sont sœurs ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "No, Marty. They're not related. No rules are being broken here. Fuck off, Marty, nobody likes you.."
@@ -8213,23 +8213,23 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2876
     old "id fuck my sister"
-    new "Je baiserais ma sœur"
+    new "je veux bi1 baiser ma sœur"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "i'd fuck your sister too. what's her number?"
-    new "Je baiserais ta sœur aussi. C’est quoi son numéro ?"
+    new "moi aussi je veux bien. c’est quoi son numéro ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Oh look, it's a vagina. Is PugStain going to stop all his stupid transphobic bullshit now?"
-    new "Oh regarde, c'est un vagin. Est-ce que PugStain va arrêter toutes ses conneries transphobes maintenant ?"
+    new "Oh, regardez ça, un vagin. Est-ce que PugStain va arrêter ses conneries transphobes maintenant ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Seriously. All the 'I can always tell' stuff is so fucking stupid. Fuck off with that shit. She would have been gorgeous with a dick too, by the way."
-    new "Sérieusement. Tout ce truc du genre « je le vois tout de suite » est tellement stupide. Va te faire foutre avec tes conneries. Elle aurait été magnifique avec une bite aussi, d'ailleurs."
+    new 'Grave. "je le vois tout de suite", mon cul. Va te faire foutre avec tes conneries. Elle aurait été magnifique avec une bite aussi, d'ailleurs.'
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "I prefer her with the pussy though. Wish I could bury my face in that."
-    new "Je la préfère avec une chatte quand même. J'aimerais pouvoir y plonger mon visage."
+    new "Je la préfère quand même avec une chatte. J'ai envie d'y enfoncer mon visage."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Does it really smell like trout?"
@@ -8237,7 +8237,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "put ur tung in there"
-    new "Mets ta langue là-dedans"
+    new "mets ta langue dedans"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Does it smell like trout?"
@@ -8249,7 +8249,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Oh my. She is beautiful. I guess all the girls are shaving down there now."
-    new "Oh là là. Elle est magnifique. Je suppose que toutes les filles se rasent là en bas maintenant."
+    new "Oh là là. Elle est magnifique. Il faut croire que toutes les filles se rasent en bas maintenant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Can you fit your whole head inside of her, Brandi?"
@@ -8257,7 +8257,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Will PugStain apologize for being a jerk now that he was proven incorrect? I doubt it."
-    new "Est-ce que PugStain va s'excuser d'avoir été un connard maintenant qu'on a prouvé qu'il avait tort ? J'en doute."
+    new "PugStain s'excusera-t-il d'avoir été con maintenant qu'on a prouvé qu'il avait tort ? J'en doute."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "They should rub their pussies together and squirt all over guy's face."
@@ -8265,19 +8265,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "I bet she smells really good. She looks very clean and pretty."
-    new "Je parie qu'elle sent vraiment bon. Elle a l'air très propre et jolie."
+    new "Elle doit sentir super bon. Elle a l'air très propre et très jolie."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Let's see Brandi eat some pussy now."
-    new "Voyons voir Brandi lécher une chatte maintenant."
+    new "Ça y est, on va voir Brandi lécher une chatte."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "wtf is a trout?"
-    new "C'est quoi une truite, d'ailleurs ?"
+    new "c'est quoi une truite en fait ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "I've never done it before, but I kind of wish I could put my mouth on her. She's so sexy."
-    new "Je ne l'ai jamais fait avant, mais j'aimerais bien pouvoir poser ma bouche sur elle. Elle est tellement sexy."
+    new "Je l'ai jamais fait, mais j'aimerais bien pouvoir mettre ma bouche sur elle. Elle est tellement sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "I thought you were dating WastedOnMe"
@@ -8285,19 +8285,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "Oh we are. Sort of. Online at least, for now. But I don't think he'd mind."
-    new "Oh, c'est le cas. En quelque sorte. En ligne, du moins, pour l'instant. Mais je ne pense pas que ça le dérangerait."
+    new "Oh, c'est le cas. En quelque sorte. En ligne, pour l'instant. Mais je ne pense pas que ça le dérangerait."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "I wouldn't ,)"
-    new "Moi non plus, )"
+    new "Je confirme ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2898
     old "I don't know why anybody would mind their girlfriend bringing another girl into the bedroom. Sounds like a fun night to me."
-    new "Je ne vois pas pourquoi quelqu'un s'en prendrait à sa copine si elle amenait une autre fille dans la chambre. Ça m'a l'air d'être une soirée sympa."
+    new "Je ne vois pas pourquoi ça dérangerait quelqu'un que sa copine amène une autre fille dans la chambre. Pour moi c'est une bonne soirée qui s'annonce."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Wouldn't it be weird if your boyfriend brought another guy back to bed to fuck him in the ass though?"
-    new "Mais ça ne serait pas bizarre si ton mec ramenait un autre mec au lit pour le baiser dans le cul ?"
+    new "Mais ça serait pas bizarre si ton mec ramenait un autre mec au lit pour le baiser dans le cul ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Doesn't seem weird to me."
@@ -8309,31 +8309,31 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Look at her devour that pussy. Damn, she loves it!"
-    new "Regarde-la dévorer cette chatte. Putain, elle adore ça !"
+    new "Regardez-la dévorer cette chatte. Elle adore ça !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Can't blame her. It looks delicious."
-    new "Je peux pas lui en vouloir. Ça a l'air délicieux."
+    new "On peut pas lui en vouloir. Elle a l'air bonne."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Okay, I was wrong. She's not trans. I'm gonna shut up and jerk off now."
-    new "OK, j'avais tort. Elle est pas trans. Je vais la fermer et me branler maintenant."
+    new "OK, j'avais tort. Elle est pas trans. Maintenant je la ferme et je me branle."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "She should sit on Brandi's face. Then we could see her tits while she's eating pussy. That'd be so hot."
-    new "Elle devrait s'asseoir sur le visage de Brandi. Comme ça, on pourrait voir ses seins pendant qu'elle lui lèche la chatte. Ça serait trop excitant."
+    new "Il faut qu'elle s'asseoie sur le visage de Brandi. Comme ça on verrait ses seins pendant qu'elle lui lèche la chatte. Ça serait trop chaud."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Man, I can' believe a guy who got the opportunity to eat her pussy would say something that mean to her."
-    new "Mec, j'arrive pas à croire qu'un mec qui a eu la chance de lui bouffer la chatte puisse lui dire un truc aussi méchant."
+    new "Wow, j'arrive pas à croire qu'un mec qui a eu la chance de lui bouffer la chatte puisse lui dire un truc aussi méchant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "sumtimes pussies do be stinkin tho"
-    new "Parfois, les chattes puent quand même"
+    new "mais qd mm des fois les chattes puent"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Penises stink too though. Anything stinks if you don't wash it enough."
-    new "Les bites puent aussi par contre. Tout pue si tu te laves pas assez."
+    new "Les pénis aussi. Tout pue si tu te laves pas assez."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "My dick smells like old mushrooms."
@@ -8341,19 +8341,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "I don't think any part of Brandi could ever stink."
-    new "Je pense pas qu'une partie de Brandi puisse jamais puer."
+    new "J'imagine mal une quelconque partie de Brandi puer."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Brandi is licking that woman's vagina."
-    new "Brandi est en train de lécher le vagin de cette femme."
+    new "Brandi lèche le vagin de cette femme."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "I bet her mouth stinks like vagina now."
-    new "Je parie que sa bouche sent le vagin maintenant."
+    new "Sa bouche doit sentir le vagin maintenant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "This is your daily reminder to wash all your holes."
-    new "C'est ton rappel quotidien : lave tous tes orifices."
+    new "Ceci est votre rappel quotidien : lavez-vous tous les orifices."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Every pussy smells different, and they all smell good to me."
@@ -8361,15 +8361,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "i'll eat a dirty pussy, i don't care"
-    new "Je lécherai une chatte sale, je m'en fiche."
+    new "je leche une chatte sale, je m'en fiche."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "I think most girls try to keep it clean and smelling good. That's one of my biggest fears - that somebody will think I stink down there."
-    new "Je pense que la plupart des filles essaient de la garder propre et qu'elle sente bon. C'est l'une de mes plus grandes peurs : que quelqu'un pense que je pue là en bas."
+    new "Je pense que la plupart des filles essaient de la garder propre et qu'elle sente bon. C'est une de mes plus grandes peurs : que quelqu'un trouve qu'elle sente mauvais."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2923
     old "Oh honey, don't worry about it. Keep it clean, but the right guy is going to love your smell."
-    new "Oh chérie, ne t'en fais pas. Garde-la propre, mais le bon mec va adorer ton odeur."
+    new "Oh chérie, ne t'en fais pas. Garde-la propre, mais la bonne personne adorera ton odeur."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I came twice already."
@@ -8385,47 +8385,47 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I've never squirted. Is that a real thing or just made up for porn?"
-    new "Je n'ai jamais giclé. C'est vrai ou c'est juste inventé pour le porno ?"
+    new "J'ai jamais giclé. C'est un vrai truc ou c'est juste inventé pour le porno ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "Oh it's real."
-    new "Oh c'est vrai."
+    new "Oh oui, c'est un vrai truc."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I can sometimes squirt, when a big dick hits me in just the right spot."
-    new "Je peux parfois jouir, quand une grosse bite me touche juste au bon endroit."
+    new "Il m'arrive de gicler, quand une grosse bite me touche juste au bon endroit."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "It's just piss. Bitches be pissing all over the place."
-    new "C'est juste de la pisse. Les salopes pissent partout."
+    new "C'est juste de la pisse. En fait vous pissez partout."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "Actually, squirting, or female ejaculation, is different than urine. It is produced in the bladder and is pushed out the urethra, but it's a different substance, produced by the paraurethral glands."
-    new "En fait, l'éjaculation féminine est différente de l'urine. Elle est produite dans la vessie et expulsée par l'urètre, mais c'est une substance différente, produite par les glandes para-urétrales."
+    new "En fait, le giclage, ou éjaculat féminin, est différent de l'urine. Il est produit dans la vessie et expulsée par l'urètre, mais c'est une substance différente, produite par les glandes para-urétrales."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I love squirting."
-    new "J'adore l'éjaculation féminine."
+    new "J'adore le giclage."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "do you do it often?"
-    new "Tu le fais souvent ?"
+    new "t'en fais souvent ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I mean... no? Unless you count ejaculating."
-    new "Je veux dire... non ? À moins que tu ne comptes l'éjaculation."
+    new "Eeeuh... non ? À moins de compter les éjaculations."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "It makes sense to enjoy it from a guys perspective as it's more lubrication and it's extra stimulation while it's happening."
-    new "C'est logique d'apprécier ça du point de vue d'un mec, car ça apporte plus de lubrification et une stimulation supplémentaire pendant l'acte."
+    new "C'est logique d'apprécier ça en tant que mec, ça apporte plus de lubrification et une stimulation supplémentaire pendant l'acte."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "Granted I look at sex more with a clinical sense because I find it boring."
-    new "C'est vrai que je vois le sexe d'un œil plus clinique parce que je trouve ça ennuyeux."
+    new "Après, moi je vois le sexe d'un œil assez clinique, je trouve que c'est ennuyeux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "Squirting or female ejaculation?"
-    new "L'éjaculation féminine ?"
+    new "Giclage ou éjaculation féminine ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "Aren't they synonymous?"
@@ -8433,19 +8433,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I don't think sex with Brandi could ever be boring. I'd make her squirt loads."
-    new "Je ne pense pas que le sexe avec Brandi puisse jamais être ennuyeux. Je la ferais jouir à fond."
+    new "Je ne vois pas du tout le sexe avec Brandi être ennuyeux. Je la ferais jouir à fond."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I just find squirting/female ejaculation fun because it's a very visible display of a lady getting off. Super hot."
-    new "Je trouve juste l'éjaculation féminine amusante parce que c'est une démonstration très visible d'une femme qui prend son pied. Super excitant."
+    new "Je trouve juste le giclage (l'éjaculation féminine) amusant(e) parce que c'est une façon bien visible de voir qu'une femme prend son pied. Super excitant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "i can make any woman squirt."
-    new "Je peux faire jouir n'importe quelle femme."
+    new "je peux faire gicler n'importe quelle femme."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "I can barely make myself squirt."
-    new "J'arrive à peine à me faire jouir moi-même."
+    new "J'arrive à peine à me faire gicler moi-même."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2946
     old "These women are fucking hot."
@@ -8457,7 +8457,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "I never squirted until after I got pregnant. Then it happened almost every time my husband used his hands. He had magic fingers."
-    new "Je n'ai jamais giclé avant d'être enceinte. Après, ça arrivait presque à chaque fois que mon mari utilisait ses mains. Il avait des doigts magiques."
+    new "Je n'ai jamais giclé avant de tomber enceinte. Mais quand je l'étais, ça arrivait presque à chaque fois que mon mari utilisait ses mains. Ses doigts étaient magiques."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Damn, Brandi is making her cum right now. Fucking hot."
@@ -8465,7 +8465,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "I wish I could make anybody feel that good."
-    new "J'aimerais pouvoir faire du bien à n'importe qui comme ça."
+    new "J'aimerais pouvoir faire du bien à quelqu'un comme ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Choke her with your cock!"
@@ -8473,15 +8473,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Wow, Brandi made her cum fast! She's so sexy."
-    new "Wow, Brandi l'a fait jouir vite ! Elle est tellement sexy."
+    new "Wow, Brandi l'a faite jouir vite ! Elle est tellement sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "I wish they were reversed. I want to see Brandi's tits while the blue-haired girl eats her pussy."
-    new "J'aimerais qu'elles soient à l'envers. Je veux voir les seins de Brandi pendant que la fille aux cheveux bleus lui lèche la chatte."
+    new "J'aimerais l'inverse. Je veux voir les seins de Brandi pendant que la fille aux cheveux bleus lui lèche la chatte."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "i cld make her cum evne faster"
-    new "Je pourrais la faire jouir encore plus vite"
+    new "je peu la faire jouir encore + vite"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Troutsmell is having an orgasm."
@@ -8489,19 +8489,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "is she gunna eat her butt 2? u have to lick butt and pusy both 2 feel rly gud"
-    new "Elle va lui lécher le cul aussi ? Il faut lécher le cul et la chatte en même temps pour que ce soit vraiment bon"
+    new "elle va lui lecher le q aussi ? il fo lecher le q et la chatte en mm temps pr que ce soit vrmt bon"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Does a trickle count as squirting? Or does it need to be a gush?"
-    new "Est-ce qu'un petit filet compte comme un jet ? Ou faut-il que ce soit un grand jet ?"
+    new "Est-ce qu'un petit filet compte comme un jet ? Ou il faut que ce soit un grand jet ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "I wish Brandi would squirt on my face. I don't care if it's pee. She can use me for a toilet."
-    new "J'aimerais que Brandi m'éjacule sur le visage. Je m'en fiche si c'est du pipi. Elle peut m'utiliser comme toilettes."
+    new "J'aimerais que Brandi me gicle sur le visage. Je m'en fiche si c'est du pipi. Elle peut m'utiliser comme toilettes."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Is she squirting right now? They should have put towels down. That's going to stain the mattress."
-    new "Est-ce qu'elle est en train d'éjaculer en ce moment ? Ils auraient dû mettre des serviettes par terre. Ça va tacher le matelas."
+    new "Elle gicle là ? Ils auraient dû mettre des serviettes. Ça va tacher le matelas."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "I love seeing a woman have an orgasm. It's so hot. I feel like you don't really get that in most porn. It's all male-focused."
@@ -8509,15 +8509,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Show asshole plz"
-    new "Montre-moi son trou du cul, s'il te plaît"
+    new "montre ton cul stp"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "I'm almost out of lubricant. I'm going to sneak some olive oil out of the kitchen. Extra virgin hehehehehe"
-    new "Je n'ai presque plus de lubrifiant. Je vais chiper un peu d'huile d'olive dans la cuisine. Extra vierge, hé hé hé hé hé"
+    new "J'ai presque plus de lubrifiant. Je vais chiper de l'huile d'olive dans la cuisine. Extra vierge x)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Now it's Brandi's turn to cum right? I love seeing her face when she feels good."
-    new "Maintenant, c'est au tour de Brandi de jouir, non ? J'adore voir son visage quand elle prend son pied."
+    new "C'est à Brandi de jouir, non ? J'adore voir son visage quand elle prend son pied."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2971
     old "Wish I had Brandi between my thighs like that. *blush*"
@@ -8525,11 +8525,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "so say we all."
-    new "On est tous d'accord là-dessus."
+    new "comme nous tous."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "You can see her feet here showfeetguy. I know you probably want a closer look, but hey it's something, right?"
-    new "Tu peux voir ses pieds ici, showfeetguy. Je sais que tu voudrais sûrement les voir de plus près, mais bon, c'est déjà ça, non ?"
+    new "Ah, showfeetguy, on voit ses pieds. Je sais que tu voudrais sûrement les voir de plus près, mais bon, c'est déjà ça, non ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "Sometimes when I'm jerking off, I think of what it would be like to eat pasta from between Brandi's toes. So hot."
@@ -8537,23 +8537,23 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "Wow, those tits are amazing. Look how big and bouncy they are. IT's so fucking sexy."
-    new "Wow, ces seins sont incroyables. Regarde comme ils sont gros et rebondis. C'est trop sexy."
+    new "Wow, ces seins sont incroyables. Regardez comme ils sont gros et rebondis. C'est trop sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "she is showing feet. I see feet right now."
-    new "Elle montre ses pieds. Je vois ses pieds en ce moment même."
+    new "elle montre ses pieds. Je les vois là."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "shld fuck her feet. cum on her toes"
-    new "Je devrais baiser ses pieds. Éjaculer sur ses orteils."
+    new "fo quil baise ses pieds. et jouir sur c orteils."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "why you care about her feet? Feet are fucking gross. They stink and they get grimy and callouses and shit.She's got sexy tits and pussy right there and you're talking about her fucking feet. Bunch of weirdos."
-    new "Pourquoi tu t'intéresses à ses pieds ? Les pieds, c'est dégueulasse. Ça pue, c'est sale, y'a des callosités et tout ça. Elle a des seins et une chatte sexy juste là et tu parles de ses putains de pieds. Bande de tarés."
+    new "Pourquoi tu t'intéresses à ses pieds ? Les pieds, c'est dégueulasse. Ça pue, c'est sale, y'a des callosités et tout ça. Elle a des seins et une chatte bien sexy comme il faut et tu parles de ses putains de pieds. Bande de tarés."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "Speaking of a bunch of weirdos, have you checked out the discord server for Come Home by RJ Rhodes?"
-    new "En parlant de bande de tarés, t'as jeté un œil au serveur Discord de Come Home de RJ Rhodes ?"
+    new "En parlant de bande de tarés, avez-vous jeté un œil au serveur Discord de Come Home par RJ Rhodes ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "Brandi should stick her feet in that other girl's pussy. Would be so hot."
@@ -8561,7 +8561,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "People into different stuff, I guess. I think this is great right now. Troutsmell sucking his balls while Brandi rides him. Looks like heaven."
-    new "Chacun ses goûts, j’imagine. Je trouve ça génial en ce moment. Troutsmell lui suce les couilles pendant que Brandi le chevauche. Ça a l’air paradisiaque."
+    new "Chacun ses goûts, j’imagine. Ce qui est là, je trouve ça génial. Troutsmell lui suce les couilles pendant que Brandi le chevauche. Il doit être au paradis."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "He should pound her harder. She's barely moving because she's trying to give us a good view.."
@@ -8577,11 +8577,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "The view is great. The sexiest thing I've ever seen. I love this show."
-    new "La vue est superbe. C'est la chose la plus sexy que j'aie jamais vue. J'adore ce show."
+    new "La vue est superbe. C'est la chose la plus sexy que j'aie jamais vue. J'adore ce stream."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:2994
     old "fuck her asshole next!"
-    new "Baise-lui le cul ensuite !"
+    new "bez son cul apres !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "Holy shit that's sexy. She just sucking the pussy juices right off that dick."
@@ -8589,11 +8589,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "I want to taste Brandi's pussy so badly that I'd be willing to suck her juices of a dick, no homo."
-    new "J'ai tellement envie de goûter la chatte de Brandi que je serais prêt à sucer son jus sur une bite, pas homo."
+    new "J'ai tellement envie de goûter la chatte de Brandi que je serais prêt à sucer son jus sur une bite, no homo."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "No, I'm pretty sure that's a little homo."
-    new "Non, je suis presque sûr que c'est un peu homo."
+    new "Non, je suis assez sûr que c'est un peu homo."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "It's gay to want to suck pussy juices? I don't think so."
@@ -8601,11 +8601,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "If you're sucking it off a dick, I think so."
-    new "Si tu le suces sur une bite, je pense que oui."
+    new "Si tu le suces sur une bite, je pense que si."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "No, actually it would not be gay. You are using the penis as a utensil. It doesn't mean you are attracted to it. I put spoons in my mouth regularly, but that doesn't mean I'm attracted to spoons."
-    new "Non, en fait, ce ne serait pas gay. Tu utilises le pénis comme un ustensile. Ça ne veut pas dire que tu es attiré par lui. Je mets régulièrement des cuillères dans ma bouche, mais ça ne veut pas dire que je suis attiré par les cuillères."
+    new "Non, en fait, ce ne serait pas gay. Le pénis serait utilisé comme ustensile. Ça ne veut pas dire que tu es attiré par lui. Je mets régulièrement des cuillères dans ma bouche, mais ça ne veut pas dire que je suis attiré par les cuillères."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "So sucking dick isn't gay? What kind of woke nonsense is that?"
@@ -8629,19 +8629,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "I'd jerk off to Troutsmell. But I'd rather jerk off to both of them. Or jerk off to bad 3d porn games."
-    new "Je me branlerais sur Troutsmell. Mais je préférerais me branler sur les deux. Ou me branler sur de mauvais jeux pornos en 3D."
+    new "Je me branlerais sur Troutsmell. Mais je préférerais me branler sur les deux. Ou me branler sur des mauvais jeux pornos en 3D."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "I sometimes jerk off to old episodes of The Flintstones. Wilma is so hot. I can't turn down a redhead."
-    new "Je me branle parfois sur de vieux épisodes des Pierrafeu. Wilma est tellement sexy. Je ne peux pas résister à une rousse."
+    new "Je me branle parfois sur de vieux épisodes des Pierrafeu. Wilma est tellement sexy. Je résiste pas à une bonne rousse."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "I'd love to see Brandi do some Wilma cosplay. Brandi in a loincloth? Oh my God that'd be so hot."
-    new "J'adorerais voir Brandi faire un cosplay de Wilma. Brandi en pagne ? Oh mon Dieu, ça serait trop sexy."
+    new "J'adorerais voir Brandi faire un cosplay de Wilma. Brandi en pagne ? Oh mon dieu, ça serait trop sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3014
     old "There are literally three people having sex on screen and you are talking about the Flintstones? Bruh..."
-    new "Il y a littéralement trois personnes en train de baiser à l'écran et tu parles des Pierrafeu ? Mec..."
+    new "Il y a littéralement trois personnes en train de baiser à l'écran et vous parles des Pierrafeu ? Bruh... pour citer le poète."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "That expression, holy crap that's so sexy."
@@ -8649,11 +8649,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "any girl here wnt to voice chat? i wnt to jekr off with a girl"
-    new "Y a-t-il une fille ici qui veut discuter en voix ? Je veux me branler avec une fille"
+    new "1 meuf veut discuter en vocal ? je veu me branler avec une fille"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "call your mom."
-    new "Appelle ta mère."
+    new "appelle ta mère."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "Not interested. I'm chatting with WastedOnMe anyway. ,)"
@@ -8661,11 +8661,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "Dude, if both of them are there, who is holding the camera? ,O"
-    new "Mec, s'ils sont tous les deux là, c'est qui qui tient la caméra ? ,O"
+    new "Hmmm, si elles sont là toutes les deux, qui tient la caméra ? ,O"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "Her boyfriend is still there. He's holding the camera. I'm glad too. I like getting good views like this instead of just the laptop camera view all the time. It's awesome."
-    new "Son copain est toujours là. C'est lui qui tient la caméra. Je suis content aussi. J'aime bien avoir de bonnes vues comme ça au lieu d'avoir tout le temps la vue de la caméra de l'ordi. C'est génial."
+    new "Son copain est toujours là. C'est lui qui tient la caméra. Ça me va. J'aime bien avoir de bonnes vues comme ça au lieu d'avoir tout le temps la vue de la caméra de l'ordi. C'est génial."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "Is she really going to let her boyfriend fuck the other girl?"
@@ -8673,7 +8673,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "He better get up there and fuck that pussy. She's begging for it."
-    new "Il ferait mieux de monter là-haut et de baiser cette chatte. Elle en redemande."
+    new "Il ferait mieux de monter sur ce lit et de baiser cette chatte. Elle en redemande."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "What a great girlfriend. Love a girl that knows how to share."
@@ -8685,7 +8685,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "She's a trout. I'm a salmon. It seems we should be together. I'd treat you good, baby. You should give me a call sometime. You're so beautiful."
-    new "Elle est une truite. Je suis un saumon. On dirait qu'on devrait être ensemble. Je te traiterais bien, bébé. Tu devrais m'appeler un de ces jours. Tu es tellement belle."
+    new "Elle est une truite. Je suis un saumon. On dirait qu'on devrait être ensemble. Je te traiterais bien, bébé. Appelles-moi un de ces jours. Tu es tellement belle."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "She can't see your message, dumbass. Her face is buried in pussy."
@@ -8693,15 +8693,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "Where's the man at? I need to see more of that cock."
-    new "Où est le mec ? J'ai besoin de voir plus de cette bite."
+    new "Où est le mec ? Il me faut encore de cette bite."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "Seeing her pussy like that makes me want to rub my dick on the screen, but it never feels very good."
-    new "Voir sa chatte comme ça me donne envie de frotter ma bite contre l'écran, mais ça ne fait jamais très bon."
+    new "Voir sa chatte comme ça me donne envie de frotter ma bite contre l'écran, mais c'est jamais très agréable."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3034
     old "I hope he puts something in her butt. It looks so tight and sexy. I'd lick it and fuck it and pee in it."
-    new "J'espère qu'il va lui mettre quelque chose dans le cul. Il a l'air si serré et sexy. Je le lècherais, je le baiserais et j'urinerai dedans."
+    new "J'espère qu'il va lui mettre quelque chose dans le cul. Il a l'air tellement serré et sexy. Je le lècherais, je le baiserais et je pisserais dedans."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "What is that girl's name?"
@@ -8709,11 +8709,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Fuck yeah, pound her with that big juicy cock."
-    new "Putain ouais, défonce-la avec cette grosse bite juteuse."
+    new "Putain ouais, défonce-la avec cette bonne grosse bite."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Wish we could zoom in on her pussy. I want to see that tongue at work."
-    new "J'aimerais qu'on puisse zoomer sur sa chatte. Je veux voir cette langue à l'œuvre."
+    new "J'aimerais qu'on puisse zoomer sur sa chatte. Je veux voir cette langue à l'oeuvre."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Troutsmell has a great ass, but Brandi is a fucking goddess. Those tits are so soft and wonderful. I just want to lie on top of her."
@@ -8725,15 +8725,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Push her head down. Drown her in cunt."
-    new "Pousse-lui la tête vers le bas. Noie-la dans sa chatte."
+    new "Enfonce-lui la tête. Noie-la dans sa chatte."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Um, actually, even though Brandi is likely very wet down there, she is not actually liquid, so Troutsmell would technically be smothered in cunt, not drowned in it."
-    new "Euh, en fait, même si Brandi est sûrement très mouillée là en bas, elle n’est pas vraiment liquide, donc Troutsmell serait techniquement étouffée par la chatte, pas noyée dedans."
+    new "Euh, en fait, même si Brandi est sûrement très mouillée, elle n’est pas vraiment liquide, donc Troutsmell serait techniquement étouffée par la chatte, pas noyée dedans."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "duz any girl want to drown me with there cunt?"
-    new "Y a-t-il une fille qui veut me noyer avec sa chatte ?"
+    new "1 fille veu me noyer avc sa chatte ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "He's not even pounding her that hard. What's wrong with him?"
@@ -8745,11 +8745,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "He's probably trying to hold back. Don't want to cum too fast."
-    new "Il essaie probablement de se retenir. Il veut pas jouir trop vite."
+    new "Il essaie probablement de se retenir. Il ne veut pas jouir trop vite."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Yeah, I would have blasted already."
-    new "Ouais, moi j'aurais déjà giclé."
+    new "Ouais, moi j'aurais déjà balancé."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "Same. Too hot."
@@ -8757,15 +8757,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "i cn hold bk. i fuk 30 women b4 i wld cum"
-    new "Je peux me retenir. Je baiserais 30 femmes avant de jouir."
+    new "je peu me retenir. je peu baiser 30 femmes avt 2 jouir"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "They're movement is weird and unnatural. They are secretly robots, aren't they? What the fuck is this!? AI?!"
-    new "Leurs mouvements sont bizarres et pas naturels. Ce sont des robots en secret, non ? C'est quoi ce bordel ?! De l'IA ?!"
+    new "Leurs mouvements sont bizarres, pas très naturels. En fait c'est des robots, c'est ça ? C'est quoi ce bordel ?! De l'IA ?!"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3054
     old "There are feet on screen. That one guy should be happy. Where is he?"
-    new "On voit des pieds à l'écran. Ce mec devrait être content. Où est-il ?"
+    new "On voit des pieds à l'écran. L'autre devrait être content. Où est-il ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "When I see a closeup of Brandi's face, she looks just like she did when we were in high school. I wanted to fuck her so bad back then."
@@ -8793,15 +8793,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "I hope he's been saving it up. I want to see them absolutely drenched in cum."
-    new "J'espère qu'il l'a gardé pour elles. Je veux les voir complètement trempées de sperme."
+    new "J'espère qu'il en a gardé. Je veux les voir complètement trempées de sperme."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "any girls wnat my cum i alwys cum a buchn"
-    new "Y a des filles qui veulent mon sperme ? Je jouis toujours beaucoup."
+    new "y a des meuf ki veule mon sperme jen jouis tjrs pl1"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "WOmen don't actually like getting their faces cummed on. That shit is only in porn."
-    new "En fait, les femmes n'aiment pas qu'on leur éjacule sur le visage. C'est juste un truc de porno."
+    new "Les femmes aiment pas qu'on leur jouisse sur le visage. C'est juste un truc de porno."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "Yeah, should cum on their tits."
@@ -8813,7 +8813,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "I wouldn't mind it. It seems fun. Just don't get it in my eyes or my hair. Or if you do, I'll just take a shower afterwards, whatever. Still fun ,)"
-    new "Ça ne me dérangerait pas. Ça a l'air marrant. Tant que ça ne me tombe pas dans les yeux ou dans les cheveux. Ou si ça arrive, je prendrai juste une douche après, peu importe. C'est quand même marrant ,)"
+    new "Ça ne me dérangerait pas. Ça a l'air fun. Tant que ça ne me tombe pas dans les yeux ou dans les cheveux. Ou si ça arrive, je prendrai juste une douche après, peu importe. C'est quand même fun ,)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "He's about to cum on their faces."
@@ -8821,19 +8821,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "I've cum on a woman's face one time. She didn't see me and thought it was bird poop."
-    new "J'ai déjà éjaculé sur le visage d'une femme une fois. Elle ne m'a pas vu et a cru que c'était de la merde d'oiseau."
+    new "J'ai déjà joui sur le visage d'une femme une fois. Elle ne m'a pas vu et elle a cru que c'était de la fiente d'oiseau."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "wtf? That's fucked up. And illegal. And gross."
-    new "C'est quoi ce bordel ? C'est dégueulasse. Et illégal. Et dégoûtant."
+    new "wtf ? C'est immonde. Et illégal. Et dégoûtant."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "Yeah, I'd beat the shit out of you?"
-    new "Ouais, je te mettrais une raclée ?"
+    new "Ouais, je te mettrais une raclée"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3075
     old "This is gonna b eso hot. Fucking spray them!"
-    new "Ça va être trop chaud. Éjacule-leur dessus, putain !"
+    new "Ça va être trop chaud. Asperge-les, vas-y !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "This is gonna be so hot. Fucking spray them!"
@@ -8841,19 +8841,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "Not enough cum, but still hot. Now fuck their faces. Make them choke."
-    new "Pas assez de sperme, mais c'est quand même chaud. Maintenant, baise-leur le visage. Fais-les s'étouffer."
+    new "Pas assez de sperme, mais quand même chaud. Maintenant, baise-leur le visage. Fais-les s'étouffer."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "i will come add more cum 4 u brndy and fishsmell"
-    new "Je vais venir ajouter plus de sperme pour toi, Brandi et Fishsmell"
+    new "je vai venir ajouter + de sperme pr vous brandi et fishsmell"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "Oh my, that looks very good. So sexy."
-    new "Oh là là, ça a l'air très bien. Tellement sexy."
+    new "Oh là là, ça a l'air très bien. Très sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "OMG I would like to cum on Brandi's face. I would kiss the cum off her face just for the chance to put my mouth on her. SO sexy."
-    new "OMG, j'aimerais éjaculer sur le visage de Brandi. J'embrasserais le sperme sur son visage juste pour avoir la chance de poser ma bouche sur elle. TELLEMENT sexy."
+    new "OMG j'aimerais éjaculer sur le visage de Brandi. J'embrasserais le sperme sur son visage juste pour avoir la chance de poser ma bouche sur elle. TELLEMENT sexy."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "Wow, that's hot."
@@ -8869,7 +8869,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "Well... In that case... I couldn't ever tell you no."
-    new "Eh bien... Dans ce cas... Je ne pourrais jamais te dire non."
+    new "Eh bien... Dans ce cas... Je ne sais pas te dire non."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "That's not much cum. Dude jacks off too much, probably. I cum double that. Daily."
@@ -8881,19 +8881,19 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "They better lick that stuff off each other's faces. Should have cum in their mouths. It looks too good to waste."
-    new "Elles feraient mieux de se lécher ça sur le visage. Il aurait dû jouir dans leur bouche. Ça a l'air trop bon pour être gâché."
+    new "Il faut qu'elles se le lèchent sur le visage de l'autre. Il aurait dû jouir dans leur bouche. Ça a l'air trop bon pour être gâché."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "u can have my cum if you wnat. i waste it in a sock a cpl times a day"
-    new "Tu peux avoir mon sperme si tu veux. Je le gaspille dans une chaussette plusieurs fois par jour."
+    new "tu peu avoir mon sperme stv. j le gaspille ds 1 chausette plusieurs fois pr jour."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "That cock looks so delicious, I'd suck the cum out of it whenever he wanted."
-    new "Cette bite a l'air tellement délicieuse, je la sucerais pour en extraire le sperme quand il le voudrait."
+    new "Cette bite a l'air tellement bonne, je la suce jusqu'à en extraire le sperme quand il veut."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "Just looks like any other dick to me. A little bigger, I guess. What's the big deal?"
-    new "Pour moi, ça ressemble à n'importe quelle autre bite. Un peu plus grosse, je suppose. Où est le problème ?"
+    new "Pour moi, ça ressemble à n'importe quelle autre bite. Un peu plus grosse, je suppose. C'est quoi le délire ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "He ejaculated on their faces. Some of it got in their mouths."
@@ -8901,7 +8901,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3098
     old "He has good aim with that thing None in their hair, just a drop on Troutsmell's chest. Almost all on their faces."
-    new "Il a une bonne visée avec ce truc. Rien dans leurs cheveux, juste une goutte sur la poitrine de Troutsmell. Presque tout sur leurs visages."
+    new "Il vise bien avec son truc. Rien dans leurs cheveux, juste une goutte sur la poitrine de Troutsmell. Presque tout sur leurs visages."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "Look at that mess. So hot to watch Brandi licking it all up."
@@ -8913,11 +8913,11 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "i need a girl 2 cum clen my dick"
-    new "J'ai besoin d'une fille pour jouir sur ma bite"
+    new "g besoin d'1 fille pr nettoyer ma bite"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "Wish we could see him cum on their tits like that. I want to see Troutsmell suck the cum off Brandi's tits."
-    new "J'aimerais qu'on puisse le voir jouir sur leurs seins comme ça. Je veux voir Troutsmell lécher le sperme sur les seins de Brandi."
+    new "J'aimerais qu'on puisse le voir jouir sur leurs seins. Je veux voir Troutsmell lécher le sperme sur les seins de Brandi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "I want to lick the cum off their faces, then spit it into their pussies and get them pregnant."
@@ -8925,7 +8925,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "Thanks for the show. That was fucking hot. Is Troutsmell coming back again? She's so sexy. I love slutty women like that."
-    new "Merci pour le spectacle. C'était super excitant. Troutsmell va-t-elle revenir ? Elle est tellement sexy. J'adore les femmes salopes comme ça."
+    new "Merci du spectacle. C'était super excitant. Est-ce que Troutsmell reviendra ? Elle est tellement sexy. J'adore les femmes salopes comme ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "They're licking the cum off his penis."
@@ -8937,7 +8937,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "i'll focus on ur pussy if u want"
-    new "Je me concentrerai sur ta chatte si tu veux"
+    new "je me concentre sur ta chatte stv"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "I'd rather they show something else beside this guy's dick. I didn't pay to see dick."
@@ -8945,7 +8945,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "I did."
-    new "Moi, si."
+    new "Moi si."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "I just paid to see somebody experience true pleasure. I don't get to see that too often and it's worth the money."
@@ -8953,23 +8953,23 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "I didn't pay to see dick, but I paid to see Brandi do things to that dick. I'm not diappointed in the slightest. This show has been awesome."
-    new "Je n'ai pas payé pour voir une bite, mais j'ai payé pour voir Brandi s'occuper de cette bite. Je ne suis pas du tout déçu. Ce show était génial."
+    new "Je n'ai pas payé pour voir une bite, mais pour voir Brandi s'occuper de cette bite. Je ne suis pas du tout déçu. Ce stream était génial."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "How much do you think his cock weighs? It looks heavy, lying on her face like that."
-    new "À ton avis, combien pèse sa bite ? Elle a l'air lourde, posée comme ça sur son visage."
+    new "Vous pensez que sa bite pèse combien ? Elle a l'air lourde, posée comme ça sur son visage."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3121
     old "The human penis weighs about 17 grams per cubic inch. His looks to be roughly 9 inches long and around 6 inches in girth, so about 25 cubic inches, making it weigh 425 grams, or a little under a pound. My math is rough here though, so could be off a bit."
-    new "Le pénis humain pèse environ 17 grammes par pouce cube. Le sien semble mesurer environ 23 cm de long et 15 cm de circonférence, soit environ 400 cm³, ce qui lui donne un poids de 425 grammes, soit un peu moins d'une livre. Mais mon calcul est approximatif, donc ça peut être un peu inexact."
+    new "Le pénis humain pèse environ 1,038 grammes par centimètre cube. Le sien semble mesurer environ 23 cm de long et 15 cm de circonférence, soit environ 400 cm³, ce qui lui donne un poids de 415 grammes. Mais mon calcul est approximatif."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Great show! Hot womens!"
-    new "Super spectacle ! Des femmes sexy !"
+    new "Super stream ! Des femmes sexy !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Show was okay, I guess."
-    new "Le spectacle était pas mal, je suppose."
+    new "C'était pas trop mal."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Is that it? Is he going to pee on them now?"
@@ -8977,63 +8977,63 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "The show was enjoyable. It's nice to finally see you, Troutsmell. You are very pretty."
-    new "Le spectacle était sympa. Ça fait plaisir de te voir enfin, Troutsmell. Tu es très jolie."
+    new "Le spectacle était appréciable. Ça fait plaisir de te voir enfin, Troutsmell. Tu es très jolie."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Good show Brandi,thanks!"
-    new "Bon spectacle Brandi, merci !"
+    new "Bon stream Brandi, merci !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "My dick is sore. I cum to omuch ,("
-    new "J'ai mal à la bite. J'éjacule trop, ("
+    new "J'ai mal à la bite. J'ai trop joui ,("
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "that it? i wld cum at least 3 times on u brandi call me."
-    new "c'est tout ? Je jouirais au moins 3 fois sur toi Brandi, appelle-moi."
+    new "c tout ? je jouirais au - 3 fois sur toi brandi apele moi."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "A final shot at those tits. So sexy. Thanks Brandi, I love you!"
-    new "Un dernier plan sur ces seins. Tellement sexy. Merci Brandi, je t'aime !"
+    new "Un dernier plan sur ces seins. Tellement sexy. Merci Brandi, bisous !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "I would cum all over those feet. Then suck it off your toes."
-    new "Je jouirais partout sur ces pieds. Puis je le lécherais sur tes orteils."
+    new "Je jouirais partout sur ces pieds. Puis je te lécherais les orteils."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Feet are gross. >XO"
-    new "Les pieds, c'est dégoûtant. >XO"
+    new "Les pieds, c'est dégueu. >XO"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "You're both so hot. Loved the show!"
-    new "Vous êtes toutes les deux tellement sexy. J'ai adoré le show !"
+    new "Vous êtes tellement sexy les filles. J'ai adoré le stream !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Troutsmell is showing her feet before the end of the show."
-    new "Troutsmell montre ses pieds avant la fin du show."
+    new "Troutsmell montre ses pieds avant la fin du stream."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Bye ladies. You were great. Hopefully ShowFeetGuy sees this."
-    new "Au revoir les filles. Vous étiez géniales. J'espère que ShowFeetGuy verra ça."
+    new "Au revoir les filles. Vous étiez géniales. Avec de la chance, ShowFeetGuy a vu ça."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "It was fun seeing you Troutsmell! Great show! I may give you a call sometime ;)"
-    new "C'était sympa de te voir, Troutsmell ! Super show ! Je t'appellerai peut-être un de ces jours ;)"
+    new "C'était sympa de te voir, Troutsmell ! Super stream ! Je t'appellerai peut-être un de ces jours ;)"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "What a beautiful sight. Wish I was sandwiched between you two."
-    new "Quel beau spectacle. J'aimerais être coincé entre vous deux."
+    new "Quel beau spectacle. J'aimerais être en sandwich entre vous deux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Goodbye Brandi and Troutsmell. You are adorable. The boyfriend too. You're all so cute together. I'm glad you had a good time!"
-    new "Au revoir Brandi et Troutsmell. Vous êtes adorables. Le copain aussi. Vous êtes tous si mignons ensemble. Je suis content que vous vous soyez bien amusés !"
+    new "Au revoir Brandi et Troutsmell. Vous êtes adorables. Le copain aussi. Vous êtes tous si mignons ensemble. Je suis contente que vous vous soyez bien amusés !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Next time do a show with just you two and leave the guy out of it."
-    new "La prochaine fois, faites un show juste vous deux et laissez le mec de côté."
+    new "La prochaine fois, faites un stream juste vous deux, sans le mec."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "I like at least having him as the camera guy. The show was great, Brandi. And Troutsmell shoud start her own show! I'd support!"
-    new "J'aime bien qu'il soit au moins caméraman. Le show était génial, Brandi. Et Troutsmell devrait lancer son propre show ! Je la soutiendrais !"
+    new "Au moins, il est bien en caméraman. Le stream était génial, Brandi. Et Troutsmell devrait lancer sa propre chaîne ! Je la soutiendrais !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "Love watching you have fun! Y'all kids keep it up."
@@ -9041,7 +9041,7 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3141
     old "thx i cum"
-    new "Merci, je jouis"
+    new "mrc g joui"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "I bet he's paying for that dinner. Buying an expensive dinner for a girl to get her to fuck you is basically legalized prostitution."
