@@ -1,5 +1,5 @@
 ﻿# TODO: Translation updated at 2026-06-02 13:12
-(MEMO : ligne 9048)
+(MEMO : ligne 9108)
 
 translate french strings:
 
@@ -9045,15 +9045,15 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "I bet he's paying for that dinner. Buying an expensive dinner for a girl to get her to fuck you is basically legalized prostitution."
-    new "Je parie qu'il paie ce dîner. Offrir un dîner hors de prix à une fille pour qu'elle couche avec toi, c'est pratiquement de la prostitution légalisée."
+    new "Je parie qu'il paie ce dîner. Offrir un dîner hors de prix à une fille pour qu'elle accepte de coucher, c'est pratiquement de la prostitution légalisée."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "I'd buy her an Arby's Beef n' Cheddar for a blowjob"
-    new "Je lui offrirais un Beef n' Cheddar chez Arby's pour une pipe"
+    new "Je suis prêt à lui payer un bon burger pour une pipe"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "Do you idiots really think that she needs him to pay for the meal? Do you see how much money she's making just for people to watch her eat? Brandi is loaded."
-    new "Vous croyez vraiment, bande d'idiots, qu'elle a besoin qu'il paie le repas ? Tu vois combien d'argent elle gagne juste pour que les gens la regardent manger ? Brandi est riche à millions."
+    new "Vous êtes cons ou quoi, vous croyez vraiment qu'elle a besoin qu'il paie le repas ? Vous voyez combien d'argent elle gagne juste pour que les gens la regardent manger ? Brandi est riche à millions."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "Did he just say that he went to another world through a portal? What is he talking about?"
@@ -9065,43 +9065,43 @@ translate french strings:
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "Weird. I came in that portal last night too."
-    new "Bizarre. Je suis passé par ce portail hier soir aussi."
+    new "Marrant. Moi aussi je suis passé par ce portail, hier soir."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "It sounds like he needs to take some time off. Maybe he's been working too hard?"
-    new "On dirait qu'il a besoin de prendre un peu de repos. Peut-être qu'il a trop bossé ?"
+    new "On dirait qu'il a besoin de prendre un peu de repos. Peut-être qu'il a trop travaillé ?"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "Brandi show your tits so i can cum on them"
-    new "Brandi, montre tes seins pour que je puisse jouir dessus"
+    new "Brandi montre tes seins que je puisse jouir dessus"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "I assume he's just telling a story for entertainment purposes? It's weird though."
-    new "Je suppose qu'il raconte juste une histoire pour amuser la galerie ? C'est bizarre quand même."
+    new "Il doit juste inventer une histoire pour amuser la galerie ? C'est bizarre quand même."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "You guys don't know about the portals? Man there's portals to other worlds all over the place. Infinite portals to infinite worlds. That's where the lizard people come from. You have to watch out for them."
-    new "Vous ne connaissez pas les portails ? Mec, il y a des portails vers d'autres mondes partout. Des portails infinis vers des mondes infinis. C'est de là que viennent les hommes-lézards. Il faut faire gaffe à eux."
+    new "Vous connaissez pas les portails ? Il y a des portails vers d'autres mondes partout. Des portails infinis vers des mondes infinis. C'est de là que viennent les hommes-lézards. Il faut faire gaffe à eux."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "Damn he's looking good. I love a man in a suit. Of course, I love them even more OUT of the suit."
-    new "Putain, il a l'air en forme. J'adore les hommes en costume. Bien sûr, je les aime encore plus SANS costume."
+    new "Putain, il est canon. J'adore les hommes en costard. Bien sûr, je les aime encore plus SANS costard."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "I've never worn a suit, but I have worn one of those T-Rex costumes when I was spinning signs as a side job. It's cool because you can jerk off inside the costume without anybody knowing."
-    new "Je n'ai jamais porté de costume, mais j'ai porté un de ces costumes de T-Rex quand je faisais de la promotion avec des pancartes comme job d'appoint. C'est cool parce qu'on peut se branler à l'intérieur du costume sans que personne ne s'en aperçoive."
+    new "Je n'ai jamais porté de costard, mais j'ai porté un costume de T-Rex quand je faisais de la promotion avec des pancartes comme petit boulot. C'est cool parce qu'on peut se branler à l'intérieur du costume sans que personne le sache."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "I'm not going to dismiss the idea of there being some weird shit out in the world, but I will say that when people start talking like this, it's usually some form of mental illness. Or they're on some good drugs and they should share."
-    new "Je ne vais pas écarter l'idée qu'il y ait des trucs bizarres dans le monde, mais je dirais que quand les gens commencent à parler comme ça, c'est généralement une forme de maladie mentale. Ou alors ils sont sous l'emprise de bonnes drogues et ils devraient en partager."
+    new "Je ne rejette pas l'idée qu'il y ait des trucs bizarres dans le monde, mais je dirais que quand les gens commencent à parler comme ça, c'est généralement une forme de maladie mentale. Ou alors ils ont fumé de la bonne et ils devraient partager."
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "mrsquality i will wear a suit if u let me fuck ass"
-    new "mrsquality je porterai un costume si tu me laisses te baiser le cul"
+    new "mrsquality je porte un costar si tu me laisse baiser ton q"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3169
     old "Best show in a while, Brandi!"
-    new "Meilleure émission depuis longtemps, Brandi !"
+    new "Meilleur stream depuis longtemps, Brandi !"
 
     # game/Scenes/Brandi/BrandiChat/brandichatlogs.rpy:3190
     old "You can see her areolas through her shirt."
