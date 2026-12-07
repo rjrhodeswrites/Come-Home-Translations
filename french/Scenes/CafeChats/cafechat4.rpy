@@ -4,7 +4,7 @@
 translate french cafechat4_64806539:
 
     # "I look around the cafe and spot a face that's somewhat familiar."
-    "Je jette un coup d'œil autour de moi dans le café et j'aperçois un visage qui m'est vaguement familier."
+    "Je jette un coup d'œil autour de moi dans le café et j'aperçois un visage vaguement familier."
 
 # game/Scenes/CafeChats/cafechat4.rpy:20
 translate french cafechat4_8a6f50c9:
@@ -46,7 +46,7 @@ translate french cafechat4_c32fab7b:
 translate french cafechat4_f1addcd6:
 
     # bthtmilf "How are you? Are you and Lenora still a thing?"
-    bthtmilf "Comment vas-tu ? C'est toujours entre toi et Lenora ?"
+    bthtmilf "Comment vas-tu ? Ça marche toujours entre toi et Lenora ?"
 
 # game/Scenes/CafeChats/cafechat4.rpy:37
 translate french cafechat4_47389307:
@@ -58,7 +58,7 @@ translate french cafechat4_47389307:
 translate french cafechat4_ea5941e6:
 
     # bthtmilf "Ah, so you wouldn't be interested in spending some time with anybody else, huh?"
-    bthtmilf "Ah, donc tu ne serais pas intéressé par passer du temps avec quelqu'un d'autre, hein ?"
+    bthtmilf "Ah, donc ça ne t'intéresserait pas de passer du temps avec quelqu'un d'autre, hein ?"
 
 # game/Scenes/CafeChats/cafechat4.rpy:40
 translate french cafechat4_d573a01b:
@@ -76,7 +76,7 @@ translate french cafechat4_d6565961:
 translate french cafechat4_96c14f90:
 
     # bthtmilf "Then why did you even come over here to talk to me?"
-    bthtmilf "Alors pourquoi tu es venue me parler ?"
+    bthtmilf "Alors pourquoi tu es venu me parler ?"
 
 # game/Scenes/CafeChats/cafechat4.rpy:49
 translate french cafechat4_0f9c8e9f:
@@ -112,43 +112,43 @@ translate french cafechat4_edd42955:
 translate french cafechat4_718ca15d:
 
     # bthtmilf "My kids are at soccer practice right now."
-    bthtmilf "Mes enfants sont à l'entraînement de foot en ce moment."
+    bthtmilf "Mes enfants sont à leur entraînement de foot."
 
 # game/Scenes/CafeChats/cafechat4.rpy:63
 translate french cafechat4_3baa4d31:
 
     # bthtmilf "Don't worry. No husband. Just a horny single mom."
-    bthtmilf "Ne t'inquiète pas. Pas de mari. Juste une mère célibataire en chaleur."
+    bthtmilf "Ne t'inquiète pas. Pas de mari. Rien qu'une mère célibataire en chaleur."
 
 # game/Scenes/CafeChats/cafechat4.rpy:64
 translate french cafechat4_15f072cb:
 
     # bthtmilf "If you follow me back to my place, we could have a good 20 minutes before I have to leave to go pick them up from practice."
-    bthtmilf "Si tu me suis chez moi, on pourrait passer une bonne vingtaine de minutes ensemble avant que je doive partir les chercher à l'entraînement."
+    bthtmilf "Si tu me suis chez moi, on aura une bonne vingtaine de minutes devant nous avant que je doive partir les chercher à l'entraînement."
 
 # game/Scenes/CafeChats/cafechat4.rpy:65
 translate french cafechat4_da4cd950:
 
     # bthtmilf "I can keep a secret. If you {i}are{/i} still with Nora, she will never know."
-    bthtmilf "Je sais garder un secret. Si tu {i}es{/i} toujours avec Nora, elle ne le saura jamais."
+    bthtmilf "Je sais garder un secret. Si tu es toujours avec Nora, elle ne le saura jamais."
 
 # game/Scenes/CafeChats/cafechat4.rpy:66
 translate french cafechat4_4d0d41c9:
 
     # bthtmilf "I'm going to drive home right now either way. You can follow if you want."
-    bthtmilf "Je vais rentrer chez moi en voiture tout de suite de toute façon. Tu peux me suivre si tu veux."
+    bthtmilf "Je vais rentrer chez moi en voiture tout de suite dans tous les cas. Tu me suis si tu veux."
 
 # game/Scenes/CafeChats/cafechat4.rpy:69
 translate french cafechat4_01408567:
 
     # "She stands up and walks away, her hips swaying from side to side."
-    "Elle se lève et s’éloigne, ses hanches se balançant d’un côté à l’autre."
+    "Elle se lève et s’éloigne, roulant des hanches."
 
 # game/Scenes/CafeChats/cafechat4.rpy:77
 translate french cafechat4_5e5d9dd4:
 
     # "I decide that this isn't something I want to get involved in."
-    "Je décide que ce n’est pas quelque chose dans lequel je veux m’impliquer."
+    "Je décide que je n'ai pas envie de m'impliquer là-dedans."
 
 # game/Scenes/CafeChats/cafechat4.rpy:78
 translate french cafechat4_b2be98a0:
@@ -196,7 +196,7 @@ translate french cafechat4_ece7fdb1:
 translate french cafechat4_0520ec34:
 
     # bthtmilf "God that feels good."
-    bthtmilf "Mon Dieu, ça fait du bien."
+    bthtmilf "Mon dieu, c'est bon."
 
 # game/Scenes/CafeChats/cafechat4.rpy:95
 translate french cafechat4_b100b663:
@@ -214,13 +214,13 @@ translate french cafechat4_2cd2097e:
 translate french cafechat4_5be4fbfb:
 
     # bthtmilf "Holy shit! Is this thing for real?"
-    bthtmilf "Putain de merde ! C'est vrai, ce truc ?"
+    bthtmilf "Oh putain ! J'hallucine ou quoi ?"
 
 # game/Scenes/CafeChats/cafechat4.rpy:100
 translate french cafechat4_15baff1b:
 
     # bthtmilf "You're going to tear me up and I'm going to love it."
-    bthtmilf "Tu vas me déchirer et j'adore ça."
+    bthtmilf "Tu vas me déchirer et je vais adorer ça."
 
 # game/Scenes/CafeChats/cafechat4.rpy:102
 translate french cafechat4_20f2bb39:
@@ -238,13 +238,13 @@ translate french cafechat4_14e5f0f7:
 translate french cafechat4_8be0ee39:
 
     # "Her tongue goes wild around my cock and she's sucking so hard, like she can't wait to get my cum."
-    "Sa langue s'agite frénétiquement autour de ma bite et elle suce si fort, comme si elle ne pouvait pas attendre de recevoir mon sperme."
+    "Sa langue s'agite frénétiquement autour de ma bite et elle suce si fort, comme s'il fallait qu'elle recoive mon sperme."
 
 # game/Scenes/CafeChats/cafechat4.rpy:105
 translate french cafechat4_a49034d5:
 
     # "But I hold back. She said 20 minutes. No way I'm going to waste this chance by cumming early."
-    "Mais je me retiens. Elle a dit 20 minutes. Pas question que je gâche cette chance en jouant trop vite."
+    "Mais je me retiens. Elle a dit 20 minutes. Pas question que je gâche cette chance en jouissant trop vite."
 
 # game/Scenes/CafeChats/cafechat4.rpy:108
 translate french cafechat4_5b426956:
@@ -322,7 +322,7 @@ translate french cafechat4_d97743bf:
 translate french cafechat4_02953d93:
 
     # pc "I'm about to cum too!"
-    pc "Je vais jouir moi aussi !"
+    pc "Je vais jouir aussi !"
 
 # game/Scenes/CafeChats/cafechat4.rpy:128
 translate french cafechat4_fdc1ca04:
@@ -340,7 +340,7 @@ translate french cafechat4_6f914305:
 translate french cafechat4_1668ff32:
 
     # "I shoot my load all over her face and tits and in her mouth and she fucking loves it."
-    "Je gicle sur son visage, ses seins et dans sa bouche, et elle adore ça."
+    "Je gicle sur son visage, sur ses seins et dans sa bouche, et elle adore ça."
 
 # game/Scenes/CafeChats/cafechat4.rpy:133
 translate french cafechat4_75b7bc2e:
@@ -358,13 +358,13 @@ translate french cafechat4_a0b32baa:
 translate french cafechat4_c084e505:
 
     # bthtmilf "That was great. Maybe we could do it again sometime."
-    bthtmilf "C'était génial. On pourrait peut-être recommencer un de ces jours."
+    bthtmilf "C'était génial. On pourrait peut-être remettre ça un de ces jours."
 
 # game/Scenes/CafeChats/cafechat4.rpy:138
 translate french cafechat4_4c4cae6d:
 
     # bthtmilf "I'll see you around, blue-shirt khaki stud."
-    bthtmilf "À plus, beau gosse en chemise bleue et pantalon kaki."
+    bthtmilf "À plus, beau gosse en chemise bleue."
 
 # game/Scenes/CafeChats/cafechat4.rpy:139
 translate french cafechat4_da3f11bc:
@@ -400,7 +400,7 @@ translate french strings:
 
     # game/Scenes/CafeChats/cafechat4.rpy:43
     old "I might be"
-    new "Je vais peut-être"
+    new "Peut-être bien"
 
     # game/Scenes/CafeChats/cafechat4.rpy:71
     old "Follow her"

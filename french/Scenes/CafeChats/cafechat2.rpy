@@ -40,13 +40,13 @@ translate french cafechat2_9b838a0b:
 translate french cafechat2_9799d541:
 
     # pc "Hey, I just saw you from across the cafe and thought to myself, \"I have to go talk to this beautiful woman.\""
-    pc "Salut, je viens de te voir de l’autre côté du café et je me suis dit : « Il faut que j’aille parler à cette belle femme. »"
+    pc "Salut, je vous ai vu assise là dans le café, et je me suis dit \"Il faut que j’aille parler à cette belle femme.\""
 
 # game/Scenes/CafeChats/cafechat2.rpy:16
 translate french cafechat2_070c6efc:
 
     # "Woman" "Wow, you are smooth."
-    "Woman" "Waouh, tu es doué."
+    "Woman" "Waouh, tu sais être charmant."
 
 # game/Scenes/CafeChats/cafechat2.rpy:17
 translate french cafechat2_1715b678:
@@ -88,7 +88,7 @@ translate french cafechat2_fa35bcdd:
 translate french cafechat2_0a5e237b:
 
     # pc "So do you go to school here?"
-    pc "Alors, tu étudies ici ?"
+    pc "Alors, vous.. tu étudies ici ?"
 
 # game/Scenes/CafeChats/cafechat2.rpy:24
 translate french cafechat2_aa0ef110:
@@ -106,7 +106,7 @@ translate french cafechat2_3c028d10:
 translate french cafechat2_ac233c18:
 
     # cl "I graduated a few years ago, but I like to come here every once in a while to have a latte and write a bit."
-    cl "J'ai obtenu mon diplôme il y a quelques années, mais j'aime venir ici de temps en temps pour boire un café au lait et écrire un peu."
+    cl "J'ai obtenu mon diplôme il y a quelques années, mais j'aime venir ici de temps en temps pour boire un latte et écrire un peu."
 
 # game/Scenes/CafeChats/cafechat2.rpy:27
 translate french cafechat2_0f5b1f57:
@@ -148,7 +148,7 @@ translate french cafechat2_95ca4963:
 translate french cafechat2_dbb6b07b:
 
     # cl "Nothing wrong with that. You're a young, good-looking guy. I'm sure you could pick up a few of these college girls that hang around the café."
-    cl "Y a rien de mal à ça. T'es un jeune mec canon. Je suis sûre que tu pourrais draguer quelques-unes de ces étudiantes qui traînent au café."
+    cl "Y a rien de mal à ça. T'es un jeune homme canon. Je suis sûre que tu pourrais draguer quelques-unes de ces étudiantes qui traînent au café."
 
 # game/Scenes/CafeChats/cafechat2.rpy:34
 translate french cafechat2_4ed8ccca:
@@ -184,43 +184,43 @@ translate french cafechat2_070ec879:
 translate french cafechat2_703e945d:
 
     # cl "How about tomorrow night? You take me out for dinner and we'll see where that goes?"
-    cl "Que diriez-vous de demain soir ? Vous m'invitez à dîner et on verra bien où ça nous mène ?"
+    cl "Ça te dit demain soir ? Tu m'invites à dîner et on verra bien où ça nous mène ?"
 
 # game/Scenes/CafeChats/cafechat2.rpy:42
 translate french cafechat2_7547e9a7:
 
     # pc "Sounds good to me. You ever had Jackson Burger?"
-    pc "Ça me va. Vous avez déjà mangé chez Jackson Burger ?"
+    pc "Ça me va. Tu as déjà mangé chez Jackson Burger ?"
 
 # game/Scenes/CafeChats/cafechat2.rpy:43
 translate french cafechat2_feddb963:
 
     # cl "That old burger joint downtown? Yeah, I think I had them a few years back."
-    cl "Ce vieux fast-food du centre-ville ? Oui, je crois que j’y suis allée il y a quelques années."
+    cl "Le vieux fast-food du centre-ville ? Oui, je crois que j’y suis allée il y a quelques années."
 
 # game/Scenes/CafeChats/cafechat2.rpy:44
 translate french cafechat2_1bc6a483:
 
     # pc "Want to meet me there?"
-    pc "Vous voulez qu’on s’y retrouve ?"
+    pc "Tu veux qu’on s’y retrouve ?"
 
 # game/Scenes/CafeChats/cafechat2.rpy:45
 translate french cafechat2_c99d0cc2:
 
     # cl "You sure know how to charm a lady."
-    cl "Vous savez vraiment comment charmer une femme."
+    cl "Tu sais vraiment comment charmer une femme."
 
 # game/Scenes/CafeChats/cafechat2.rpy:46
 translate french cafechat2_a6b7aa6b:
 
     # cl "Sure, that sounds good."
-    cl "Bien sûr, ça me va."
+    cl "D'accord, ça me va."
 
 # game/Scenes/CafeChats/cafechat2.rpy:47
 translate french cafechat2_175a10a1:
 
     # pc "Great. Say about eight??"
-    pc "Super. Disons vers 20 h ?"
+    pc "Super. Disons vers 20h ?"
 
 # game/Scenes/CafeChats/cafechat2.rpy:48
 translate french cafechat2_d5121909:
@@ -232,7 +232,7 @@ translate french cafechat2_d5121909:
 translate french cafechat2_852e0dc5:
 
     # pc "I'll see you there then. I'll let you get back to your work."
-    pc "On se voit là-bas alors. Je te laisse retourner à ton travail."
+    pc "On se voit là-bas alors. Je te laisse à ton travail."
 
 # game/Scenes/CafeChats/cafechat2.rpy:50
 translate french cafechat2_535522c2:
@@ -256,7 +256,7 @@ translate french cafechat2_42e1608c:
 translate french cafechat2_cbeb0c08:
 
     # "She is really cute and seems to think that I was good-looking as well."
-    "Elle est vraiment mignonne et semble penser que je suis beau aussi."
+    "Elle est vraiment mignonne, et elle a l'air de me trouver beau."
 
 # game/Scenes/CafeChats/cafechat2.rpy:56
 translate french cafechat2_9ce2477c:

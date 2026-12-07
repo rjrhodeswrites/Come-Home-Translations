@@ -4,7 +4,7 @@
 translate french connie15_46a903ea:
 
     # con "Hey there, honey, how are you doing?"
-    con "Salut chérie, comment ça va ?"
+    con "Salut mon chou, comment ça va ?"
 
 # game/Scenes/Connie/connie15.rpy:17
 translate french connie15_7be16557:
@@ -28,13 +28,13 @@ translate french connie15_b2f9983e:
 translate french connie15_4156f555:
 
     # con "Here you go, hon. Hope you enjoy."
-    con "Voilà, chérie. J'espère que tu te régaleras."
+    con "Voilà, mon chou. J'espère que tu te régaleras."
 
 # game/Scenes/Connie/connie15.rpy:27
 translate french connie15_5cbdbd13:
 
     # con "I wanted to tell you that I saw what happened on Brandi's Kitch stream the other day. You know, when she accidentally left it on."
-    con "Je voulais te dire que j'ai vu ce qui s'est passé sur le stream de Brandi's Kitch l'autre jour. Tu sais, quand elle l'a laissé allumé par accident."
+    con "Je voulais te dire que j'ai vu ce qui s'est passé sur le stream de Brandi l'autre jour. Tu sais, quand elle l'a laissé allumé sans faire exprès."
 
 # game/Scenes/Connie/connie15.rpy:28
 translate french connie15_f2b88ca2:
@@ -76,13 +76,13 @@ translate french connie15_097ded2c:
 translate french connie15_c78884fd:
 
     # con "I'm sorry. That's too much info, I guess."
-    con "Désolée. C'est trop d'informations, je suppose."
+    con "Désolée. Tu aurais préféré ne pas savoir, j'imagine."
 
 # game/Scenes/Connie/connie15.rpy:42
 translate french connie15_c0fdaaab:
 
     # con "You just let me know if you need anything else."
-    con "Fais-moi savoir si tu as besoin d'autre chose."
+    con "Tu n'as qu'à me faire savoir si tu as besoin d'autre chose."
 
 # game/Scenes/Connie/connie15.rpy:45
 translate french connie15_e8bd9675:
@@ -100,7 +100,7 @@ translate french connie15_7f28cba4:
 translate french connie15_e47cf8c5:
 
     # con "Bye hon, have a good day."
-    con "Au revoir chérie, passe une bonne journée."
+    con "Au revoir mon chou, passe une bonne journée."
 
 # game/Scenes/Connie/connie15.rpy:57
 translate french connie15_1d851cab:
@@ -112,7 +112,7 @@ translate french connie15_1d851cab:
 translate french connie15_d45f636a:
 
     # con "You just let me know if you'd like {i}anything{/i} else."
-    con "Dis-moi juste si tu veux {i}autre chose{/i}."
+    con "Dis-moi juste si tu veux... autre chose."
 
 # game/Scenes/Connie/connie15.rpy:61
 translate french connie15_0ede46d0:
@@ -130,19 +130,19 @@ translate french connie15_4d8ce299:
 translate french connie15_e47cf8c5_1:
 
     # con "Bye hon, have a good day."
-    con "Au revoir chérie, passe une bonne journée."
+    con "Au revoir mon chou, passe une bonne journée."
 
 # game/Scenes/Connie/connie15.rpy:67
 translate french connie15_26f8e6cb:
 
     # pc "Good night, Connie."
-    pc "Bonne nuit, Connie."
+    pc "Bonne soirée, Connie."
 
 # game/Scenes/Connie/connie15.rpy:75
 translate french connie15_0c5bc594:
 
     # con "Oh, you {i}are{/i} flirty."
-    con "Oh, tu {i}es{/i} dragueur."
+    con "Oh, tu es charmeur."
 
 # game/Scenes/Connie/connie15.rpy:77
 translate french connie15_93c5e57e:
@@ -196,13 +196,13 @@ translate french connie15_cd3a4e4c:
 translate french connie15_6633b15a:
 
     # con "Are you really interested in me? I'm old enough to be your grandmother."
-    con "Tu t'intéresses vraiment à moi ? Je suis assez âgée pour être ta grand-mère."
+    con "Je te plais vraiment ? J'ai l'âge d'être ta grand-mère."
 
 # game/Scenes/Connie/connie15.rpy:94
 translate french connie15_c3018746:
 
     # pc "That doesn't matter to me. I think you're beautiful and you seemed like you could use some company."
-    pc "Ça m'importe peu. Je te trouve belle et j'ai l'impression que tu as besoin de compagnie."
+    pc "Peu m'importe. Je te trouve belle et j'ai l'impression que tu as besoin de compagnie."
 
 # game/Scenes/Connie/connie15.rpy:95
 translate french connie15_834d55be:
@@ -232,7 +232,7 @@ translate french connie15_415e4c4a:
 translate french connie15_6e02592c:
 
     # con "Why don't you go to the bedroom, take your pants off, and lie down?"
-    con "Pourquoi ne vas-tu pas dans la chambre, enlever ton pantalon et t'allonger ?"
+    con "Va donc dans la chambre, enlève ton pantalon et allonge-toi"
 
 # game/Scenes/Connie/connie15.rpy:102
 translate french connie15_d06809b0:
@@ -256,13 +256,13 @@ translate french connie15_68a3e7c4:
 translate french connie15_6ecc59cd:
 
     # "I don't even really know Connie that well, but here I am, naked in her bed."
-    "Je ne connais même pas vraiment Connie, mais me voilà, nue dans son lit."
+    "Je ne connais même pas vraiment Connie, mais me voilà, nu dans son lit."
 
 # game/Scenes/Connie/connie15.rpy:110
 translate french connie15_b111a553:
 
     # "Am I a ho?"
-    "Est-ce que je suis une traînée ?"
+    "Est-ce que je suis un gigole ?"
 
 # game/Scenes/Connie/connie15.rpy:113
 translate french connie15_cdfbf161:
@@ -340,13 +340,13 @@ translate french connie15_857a4620:
 translate french connie15_d658df93:
 
     # "Not to say that it's boring. It feels amazing. So good that I feel like I'm getting close..."
-    "Ce n’est pas pour dire que c’est ennuyeux. C’est incroyable. Tellement bon que j’ai l’impression d’être sur le point de jouir…"
+    "Ce n’est pas pour dire que c’est ennuyeux. C’est incroyable. Tellement bon que je crois que je suis sur le point de jouir…"
 
 # game/Scenes/Connie/connie15.rpy:132
 translate french connie15_f45265f0:
 
     # con "I can feel you're close."
-    con "Je sens que tu es sur le point de jouir."
+    con "Je sens que tu es proche."
 
 # game/Scenes/Connie/connie15.rpy:133
 translate french connie15_d42501d8:
@@ -418,7 +418,7 @@ translate french connie15_0fa6aba4:
 translate french connie15_4f5916a5:
 
     # pc "I'm going to put it in now."
-    pc "Je vais le mettre maintenant."
+    pc "Je vais la mettre maintenant."
 
 # game/Scenes/Connie/connie15.rpy:149
 translate french connie15_7dbaf0f2:
@@ -430,7 +430,7 @@ translate french connie15_7dbaf0f2:
 translate french connie15_6141c81c:
 
     # con "Ooh, that's big. We might need a little lube."
-    con "Ooh, il est gros. On va peut-être avoir besoin d’un peu de lubrifiant."
+    con "Ooh, elle est grosse. Il faudra peut-être un peu de lubrifiant."
 
 # game/Scenes/Connie/connie15.rpy:153
 translate french connie15_48ef70f7:
@@ -448,13 +448,13 @@ translate french connie15_6d6ad951:
 translate french connie15_b33ce3bc:
 
     # pc "You have a vibrator?"
-    pc "Vous avez un vibromasseur ?"
+    pc "Tu as un vibromasseur ?"
 
 # game/Scenes/Connie/connie15.rpy:156
 translate french connie15_7dd74992:
 
     # con "My husband died ten years ago. What do you think?"
-    con "Mon mari est mort il y a dix ans. Qu'est-ce que vous croyez ?"
+    con "Mon mari est mort il y a dix ans. Qu'est-ce que tu crois ?"
 
 # game/Scenes/Connie/connie15.rpy:159
 translate french connie15_31c9d5a6:
@@ -472,7 +472,7 @@ translate french connie15_081a5f41:
 translate french connie15_a50e4a70:
 
     # con "Try it again now."
-    con "Essayez encore."
+    con "Réessaye."
 
 # game/Scenes/Connie/connie15.rpy:164
 translate french connie15_e6ec5b6f:
@@ -532,13 +532,13 @@ translate french connie15_cc4f8d7d:
 translate french connie15_4fa16d56:
 
     # con "Ooh, it feels great, but my leg is cramping a bit. Can we try a different position?"
-    con "Ooh, c’est génial, mais j’ai un peu de crampes aux jambes. On peut essayer une autre position ?"
+    con "Ooh, c’est merveilleux, mais j’ai un peu de crampes aux jambes. On peut essayer une autre position ?"
 
 # game/Scenes/Connie/connie15.rpy:179
 translate french connie15_d50911dd:
 
     # pc "Sure, whatever feels better for you."
-    pc "Bien sûr, ce qui te fait le plus de bien."
+    pc "Bien sûr, tout ce qui peut t'être agréable."
 
 # game/Scenes/Connie/connie15.rpy:183
 translate french connie15_3e7ea477:
@@ -562,7 +562,7 @@ translate french connie15_b018da8a:
 translate french connie15_f57d835a:
 
     # con "Oh my. Oh yes!"
-    con "Oh mon Dieu. Oh oui !"
+    con "Oh mon dieu. Oh oui !"
 
 # game/Scenes/Connie/connie15.rpy:187
 translate french connie15_1ac91023:
@@ -598,13 +598,13 @@ translate french connie15_844241df:
 translate french connie15_20dcb8db:
 
     # con "Damn son, that's a lot of juice."
-    con "Bon sang, ça fait beaucoup de jus."
+    con "Bon sang, ça fait beaucoup de fluide."
 
 # game/Scenes/Connie/connie15.rpy:197
 translate french connie15_e30b7897:
 
     # con "Grab that towel over there, would you, honey?"
-    con "Tu peux aller chercher cette serviette là-bas, chérie ?"
+    con "Tu peux aller chercher cette serviette là-bas, mon chou ?"
 
 # game/Scenes/Connie/connie15.rpy:200
 translate french connie15_1fda941e:
@@ -616,19 +616,19 @@ translate french connie15_1fda941e:
 translate french connie15_a8fbf3ff:
 
     # con "You really know how to make a woman happy."
-    con "Tu sais vraiment comment rendre une femme heureuse."
+    con "Tu sais vraiment comment rendre heureuse une femme."
 
 # game/Scenes/Connie/connie15.rpy:202
 translate french connie15_64d3d99b:
 
     # pc "I'm glad I could. You definitely still have a few tricks up your sleeve too."
-    pc "Je suis content d’avoir pu. T’as certainement encore quelques tours dans ton sac, toi aussi."
+    pc "J'en suis ravi. Mais toi aussi, tu as encore quelques tours dans ton sac."
 
 # game/Scenes/Connie/connie15.rpy:203
 translate french connie15_88f76d9a:
 
     # con "You betcha."
-    con "Tu peux en être sûr."
+    con "Pour sûr."
 
 # game/Scenes/Connie/connie15.rpy:206
 translate french connie15_bee0b92a:
@@ -658,7 +658,7 @@ translate french connie15_7d74ff93:
 translate french connie15_98da17ed:
 
     # con "Right now, after that, a cigarette hits just right."
-    con "En ce moment, après ça, une cigarette, c’est exactement ce qu’il me faut."
+    con "Mais là, après ça, une cigarette, c’est exactement ce qu’il me faut."
 
 # game/Scenes/Connie/connie15.rpy:213
 translate french connie15_596c0f44:
@@ -670,7 +670,7 @@ translate french connie15_596c0f44:
 translate french connie15_6a75940e:
 
     # pc "Really? You and Jackson never had anything?"
-    pc "Vraiment ? Toi et Jackson, vous n’avez jamais rien eu ?"
+    pc "Vraiment ? Toi et Jackson, vous n’avez jamais rien fait ?"
 
 # game/Scenes/Connie/connie15.rpy:215
 translate french connie15_03c8c55b:
@@ -730,7 +730,7 @@ translate french connie15_8fb15acf:
 translate french connie15_acf7a854:
 
     # con "God, I miss him."
-    con "Mon Dieu, il me manque."
+    con "Mon dieu, il me manque."
 
 # game/Scenes/Connie/connie15.rpy:231
 translate french connie15_25ac1736:
@@ -742,7 +742,7 @@ translate french connie15_25ac1736:
 translate french connie15_4575dead:
 
     # con "One. A boy. Chase."
-    con "Un. Un garçon. Chase."
+    con "Oui. Un fils. Chase."
 
 # game/Scenes/Connie/connie15.rpy:233
 translate french connie15_5b0fb844:
@@ -760,7 +760,7 @@ translate french connie15_6c6d9416_1:
 translate french connie15_0fa6aba4_1:
 
     # con "It's okay."
-    con "Ce n’est pas grave."
+    con "Ça va."
 
 # game/Scenes/Connie/connie15.rpy:238
 translate french connie15_d075efd8:
@@ -772,7 +772,7 @@ translate french connie15_d075efd8:
 translate french connie15_454cba6d:
 
     # con "... and I'm just stuck here, waiting for my turn to go meet them."
-    con "… et je suis juste coincée ici, à attendre mon tour pour aller les rejoindre."
+    con "… et que je suis juste coincée ici, à attendre mon tour pour aller les rejoindre."
 
 # game/Scenes/Connie/connie15.rpy:242
 translate french connie15_19979052:
@@ -886,7 +886,7 @@ translate french connie15_313c822e:
 translate french connie15_f74a794a:
 
     # "And she gives a killer gummer."
-    "Et elle fait des bisous à tomber par terre."
+    "Et elle fait des pipes à tomber par terre."
 
 translate french strings:
 
@@ -896,7 +896,7 @@ translate french strings:
 
     # game/Scenes/Connie/connie15.rpy:55
     old "Age is just a number, baby"
-    new "L'âge, c'est juste un chiffre, bébé"
+    new "L'âge, c'est qu'un nombre, bébé"
 
     # game/Scenes/Connie/connie15.rpy:60
     old "Thanks, Connie"
@@ -904,5 +904,5 @@ translate french strings:
 
     # game/Scenes/Connie/connie15.rpy:72
     old "I wouldn't mind a piece of you"
-    new "Je ne dirais pas non à un petit bout de toi"
+    new "Je prendrais bien un peu de toi"
 

@@ -4,25 +4,25 @@
 translate french brandichat11_12a15b04:
 
     # "I wonder if Brandi is streaming right now. I open up the Kitch website and see her stream on the front page."
-    "Je me demande si Brandi est en direct en ce moment. J'ouvre le site web de Kitch et je vois son stream en première page."
+    "Je me demande si Brandi est en train de streamer. J'ouvre le site de Kitch et je vois son stream en page d'accueil."
 
 # game/Scenes/Brandi/brandichat11.rpy:16
 translate french brandichat11_10721f64:
 
     # "She's already in the middle of a conversation when I load up the stream."
-    "Elle est déjà en pleine conversation quand je charge le stream."
+    "Elle est déjà en pleine conversation quand j'ouvre le stream."
 
 # game/Scenes/Brandi/brandichat11.rpy:17
 translate french brandichat11_b8ff41b7:
 
     # fd "No guys, we went on a for real date! Just me and him."
-    fd "Non les gars, on est sortis pour un vrai rendez-vous ! Juste lui et moi."
+    fd "Non, je vous jure, on a fait un vrai rendez-vous ! Rien que lui et moi."
 
 # game/Scenes/Brandi/brandichat11.rpy:18
 translate french brandichat11_1d135968:
 
     # fd "Sorry I didn't bring you all along with us on this one, but I wanted some alone time, you know?"
-    fd "Désolée de ne pas vous avoir tous emmenés avec nous cette fois-ci, mais j'avais envie d'un peu de temps seule, vous voyez ?"
+    fd "Désolée de ne pas vous avoir emmenés avec nous cette fois-ci, mais j'avais envie d'un peu de temps seule, vous voyez ?"
 
 # game/Scenes/Brandi/brandichat11.rpy:19
 translate french brandichat11_fb8907cd:
@@ -76,7 +76,7 @@ translate french brandichat11_4ab06329:
 translate french brandichat11_c9c25f00:
 
     # fd "Sigh. Maybe soon."
-    fd "Soupir. Peut-être bientôt."
+    fd "Haaa. Peut-être bientôt."
 
 # game/Scenes/Brandi/brandichat11.rpy:32
 translate french brandichat11_817d358f:
@@ -94,7 +94,7 @@ translate french brandichat11_d41d8cd9:
 translate french brandichat11_b92cdc62:
 
     # fd "Be sure to subscribe and smash that bell icon so you'll be notified every time I go online!"
-    fd "N'oubliez pas de vous abonner et de cliquer sur l'icône en forme de cloche pour être prévenus chaque fois que je me connecte !"
+    fd "N'oubliez pas de vous abonner et de cliquer sur la cloche pour être prévenus chaque fois que je streame !"
 
 # game/Scenes/Brandi/brandichat11.rpy:37
 translate french brandichat11_d41d8cd9_1:
