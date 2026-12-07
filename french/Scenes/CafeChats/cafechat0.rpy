@@ -10,13 +10,13 @@ translate french cafechat0_6189c630:
 translate french cafechat0_a701de0e:
 
     # "Eventually, a cute woman comes in and sits by herself, working on her laptop."
-    "Finalement, une jolie femme entre et s’assoit seule, travaillant sur son ordinateur portable."
+    "Après un moment, une jolie femme entre et s’assoit seule, travaillant sur son ordinateur portable."
 
 # game/Scenes/CafeChats/cafechat0.rpy:9
 translate french cafechat0_87d5764a:
 
     # "I decide that she's the one and walk up to her."
-    "Je décide que c’est elle et je m’approche d’elle."
+    "Je décide que ce sera elle et je m’approche d’elle."
 
 # game/Scenes/CafeChats/cafechat0.rpy:10
 translate french cafechat0_b5117939:
@@ -40,13 +40,13 @@ translate french cafechat0_f2795711:
 translate french cafechat0_ef39114d:
 
     # pc "I just noticed you from across the café. I love your hair."
-    pc "Je viens de te repérer de l’autre côté du café. J’adore tes cheveux."
+    pc "J'étais assis là-bas et je vous ai vue. J’adore vos cheveux."
 
 # game/Scenes/CafeChats/cafechat0.rpy:14
 translate french cafechat0_944c8247:
 
     # "Woman" "Yeah, hold on a second, babe, there's some jerk here trying to talk to me."
-    "Woman" "Ouais, attends une seconde, chéri, y a un crétin qui essaie de me parler."
+    "Woman" "Ouais, attends une seconde, chéri, y a un con qui essaie de me parler."
 
 # game/Scenes/CafeChats/cafechat0.rpy:16
 translate french cafechat0_ef7a4ba1:
@@ -58,13 +58,13 @@ translate french cafechat0_ef7a4ba1:
 translate french cafechat0_3193f415:
 
     # "Woman" "Hey, I'm kinda busy here, guy."
-    "Woman" "Hé, je suis un peu occupée là, mec."
+    "Woman" "Hé, je suis un peu occupée, là."
 
 # game/Scenes/CafeChats/cafechat0.rpy:18
 translate french cafechat0_b2b83740:
 
     # "Woman" "Do I look like I would be interested in talking to some rando that walks up to me in a café?"
-    "Woman" "J'ai l'air d'être intéressée par une conversation avec un inconnu qui vient m'aborder dans un café ?"
+    "Woman" "J'ai l'air d'être intéressée par une conversation avec un inconnu qui m'aborde dans un café ?"
 
 # game/Scenes/CafeChats/cafechat0.rpy:19
 translate french cafechat0_3d85290d:
@@ -88,13 +88,13 @@ translate french cafechat0_42bd03ba:
 translate french cafechat0_888bf925:
 
     # "You would think that I would feel defeated after a rejection like that, but I don't."
-    "On pourrait penser que je me sentirais abattu après un rejet comme celui-là, mais ce n'est pas le cas."
+    "On pourrait penser que je me sentirais abattu après un rejet pareil, mais ce n'est pas le cas."
 
 # game/Scenes/CafeChats/cafechat0.rpy:24
 translate french cafechat0_26026dae:
 
     # "I feel more confident actually. I had been rejected - harshly rejected - but I'm still alive. I can deal with it."
-    "En fait, je me sens plus confiant. J'ai été rejeté – brutalement rejeté – mais je suis toujours en vie. Je peux gérer ça."
+    "En fait, je me sens plus confiant. J'ai été rejeté, brutalement, mais je suis toujours en vie. Je peux vivre avec."
 
 # game/Scenes/CafeChats/cafechat0.rpy:25
 translate french cafechat0_ed9a1144:
@@ -106,7 +106,7 @@ translate french cafechat0_ed9a1144:
 translate french cafechat0_73e222e6:
 
     # "For now, I head to class."
-    "Pour l'instant, je me dirige vers ma classe."
+    "Pour l'instant, je me dirige vers mon cours."
 
 # game/Scenes/CafeChats/cafechat0.rpy:34
 translate french cafechat0_fbe64787:
