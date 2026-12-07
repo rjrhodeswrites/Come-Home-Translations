@@ -4,13 +4,13 @@
 translate french brandichat13_12a15b04:
 
     # "I wonder if Brandi is streaming right now. I open up the Kitch website and see her stream on the front page."
-    "Je me demande si Brandi est en train de streamer en ce moment. J'ouvre le site web de Kitch et je vois son stream en première page."
+    "Je me demande si Brandi est en train de streamer. J'ouvre le site de Kitch et je vois son stream en page d'accueil."
 
 # game/Scenes/Brandi/brandichat13.rpy:16
 translate french brandichat13_10721f64:
 
     # "She's already in the middle of a conversation when I load up the stream."
-    "Elle est déjà en pleine conversation quand je charge le stream."
+    "Elle est déjà en pleine conversation quand j'ouvre le stream."
 
 # game/Scenes/Brandi/brandichat13.rpy:17
 translate french brandichat13_043da28e:
@@ -22,19 +22,19 @@ translate french brandichat13_043da28e:
 translate french brandichat13_50219991:
 
     # fd "Sorry there's nothing original here. Tacos are just so easy to cook and I love them."
-    fd "Désolée, y'a rien d'original là-dedans. Les tacos, c'est tellement facile à cuisiner et j'adore ça."
+    fd "Désolée, c'est pas très original. Mais ils sont tellement faciles à cuisiner, je les adore."
 
 # game/Scenes/Brandi/brandichat13.rpy:19
 translate french brandichat13_59d187b9:
 
     # fd "There's a few foods that I could eat practically every day. Tacos are one of them."
-    fd "Y'a quelques plats que je pourrais manger pratiquement tous les jours. Les tacos en font partie."
+    fd "Y a certains plats, je pourrais en manger pratiquement tous les jours. Les tacos en font partie."
 
 # game/Scenes/Brandi/brandichat13.rpy:22
 translate french brandichat13_cd191cde:
 
     # fd "Seriously, they're like... the perfect food."
-    fd "Sérieusement, c'est genre... le plat parfait."
+    fd "Sérieusement, c'est... le plat parfait."
 
 # game/Scenes/Brandi/brandichat13.rpy:23
 translate french brandichat13_60855393:
@@ -52,13 +52,13 @@ translate french brandichat13_4646adf9:
 translate french brandichat13_2a0e71d7:
 
     # fd "Wait, what the heck are y'all talking about in here?"
-    fd "Attendez, mais de quoi vous parlez ici, bon sang ?"
+    fd "Attendez, de quoi ça parle, là ?"
 
 # game/Scenes/Brandi/brandichat13.rpy:28
 translate french brandichat13_28107cf9:
 
     # fd "Oh gods, some dumb man is on here talking about how bad I am because I earn money doing something that he can't?"
-    fd "Oh mon Dieu, un mec stupide est en train de dire que je suis nulle parce que je gagne de l'argent en faisant quelque chose qu'il ne peut pas faire ?"
+    fd "Oh bon sang, un imbécile est en train de dire que je suis nulle parce que je gagne de l'argent en faisant quelque chose qu'il ne peut pas faire ?"
 
 # game/Scenes/Brandi/brandichat13.rpy:29
 translate french brandichat13_7872eeb2:
@@ -82,7 +82,7 @@ translate french brandichat13_75444af1:
 translate french brandichat13_b8abfd29:
 
     # fd "I come on here almost every night, talk to people, maybe share some food tips or restaurant reviews, and make people happy."
-    fd "Je viens ici presque tous les soirs, je discute avec les gens, je partage peut-être des conseils culinaires ou des critiques de restaurants, et je rends les gens heureux."
+    fd "Je viens ici presque tous les soirs, je discute avec les gens, parfois je partage des conseils culinaires ou des critiques de restaurants, et je rends les gens heureux."
 
 # game/Scenes/Brandi/brandichat13.rpy:33
 translate french brandichat13_c39541a9:
@@ -94,31 +94,31 @@ translate french brandichat13_c39541a9:
 translate french brandichat13_ed1fb37f:
 
     # fd "And you want me to stop because you're mad that you can't do it."
-    fd "Et tu veux que j'arrête parce que tu es furieux de ne pas pouvoir le faire toi-même."
+    fd "Et tu veux que j'arrête parce que tu es pas content de ne pas pouvoir le faire toi-même."
 
 # game/Scenes/Brandi/brandichat13.rpy:35
 translate french brandichat13_07eb1662:
 
     # fd "You're mad that I'm making money by doing something fun and just being me, and you can't do that because you're a miserable jerk."
-    fd "Tu es furieux que je gagne de l'argent en faisant quelque chose d'amusant et en étant simplement moi-même, et tu ne peux pas le faire parce que tu es un minable crétin."
+    fd "Tu es pas content que je gagne de l'argent en faisant quelque chose d'amusant et en étant simplement moi-même, et que tu ne peux pas faire parce que tu es un minable crétin."
 
 # game/Scenes/Brandi/brandichat13.rpy:36
 translate french brandichat13_1f8b563e:
 
     # fd "It doesn't have anything to do with you being a man. There are plenty of men who make a lot of money on the internet. YouTube and Twitch are full of them."
-    fd "Ça n’a rien à voir avec le fait que tu sois un homme. Il y a plein d’hommes qui gagnent beaucoup d’argent sur Internet. YouTube et Twitch en regorgent."
+    fd "Ça n’a rien à voir avec le fait que tu sois un homme. Il y a plein d’hommes qui gagnent beaucoup d’argent sur Internet. Y en a à la pelle sur YouTube ou Twitch."
 
 # game/Scenes/Brandi/brandichat13.rpy:37
 translate french brandichat13_1f911e81:
 
     # fd "You think they work any harder than I do? They don't even have to stay in shape!"
-    fd "Tu crois qu’ils bossent plus dur que moi ? Ils n’ont même pas besoin de rester en forme !"
+    fd "Tu crois qu’ils bossent plus dur que moi ? Ils ont même pas besoin de rester en forme !"
 
 # game/Scenes/Brandi/brandichat13.rpy:38
 translate french brandichat13_e7198da9:
 
     # fd "And they don't have to put up with men coming to their stream calling them sluts because they dared to show a couple inches of cleavage."
-    fd "Et ils n’ont pas à supporter que des mecs viennent sur leur stream les traiter de salopes parce qu’ils ont osé montrer quelques centimètres de décolleté."
+    fd "Et ils ont pas à supporter que des mecs viennent sur leur stream les traiter de salopes parce qu’ils ont osé montrer quelques centimètres de décolleté."
 
 # game/Scenes/Brandi/brandichat13.rpy:42
 translate french brandichat13_d41d8cd9:
@@ -130,7 +130,7 @@ translate french brandichat13_d41d8cd9:
 translate french brandichat13_4b8c65e7:
 
     # fd "They're just boobs, you fucking loser."
-    fd "Ce ne sont que des seins, espèce de loser."
+    fd "C'est que des seins, espèce de loser."
 
 # game/Scenes/Brandi/brandichat13.rpy:45
 translate french brandichat13_d41d8cd9_1:
@@ -154,7 +154,7 @@ translate french brandichat13_b27d7d88:
 translate french brandichat13_211e3b47:
 
     # fd "Even if I was a slut. Even if I popped my tits out right here for the views, that has nothing to do with you."
-    fd "Même si j’étais une salope. Même si je sortais mes seins ici même pour les vues, ça n’a rien à voir avec toi."
+    fd "Même si j’étais une salope. Même si je sortais mes seins là maintenant, pour les vues, ça n’a rien à voir avec toi."
 
 # game/Scenes/Brandi/brandichat13.rpy:50
 translate french brandichat13_d41d8cd9_2:
@@ -166,7 +166,7 @@ translate french brandichat13_d41d8cd9_2:
 translate french brandichat13_38107e93:
 
     # fd "If you don't like it, leave. But you don't get to decide what I do with my body. Only I do."
-    fd "Si ça ne te plaît pas, va-t’en. Mais tu n’as pas à décider de ce que je fais de mon corps. Moi seule en ai le droit."
+    fd "Si ça ne te plaît pas, va-t’en. Mais tu n’as pas à décider de ce que je fais de mon corps. C'est moi qui décide."
 
 # game/Scenes/Brandi/brandichat13.rpy:52
 translate french brandichat13_96e8fa0b:
@@ -196,7 +196,7 @@ translate french brandichat13_05cbbe5c:
 translate french brandichat13_60e04445:
 
     # fd "Hey guys, I'm sorry for going off like that. Some people just push my buttons sometimes."
-    fd "Salut tout le monde, désolée de m’être emportée comme ça. Il y a des gens qui me font sortir de mes gonds parfois."
+    fd "Pfouh. Tout le monde, désolée de m’être emportée. Il y a des gens, parfois, ils me font sortir de mes gonds."
 
 # game/Scenes/Brandi/brandichat13.rpy:60
 translate french brandichat13_1b80e2dc:
@@ -214,7 +214,7 @@ translate french brandichat13_7c74586d:
 translate french brandichat13_641205bb:
 
     # fd "I just want to say, support the people that you like, and ignore the ones you don't."
-    fd "Je veux juste dire : soutenez les gens que vous aimez, et ignorez ceux que vous n'aimez pas."
+    fd "Je veux juste dire : soutenez les gens que vous aimez, et ignorez les autres."
 
 # game/Scenes/Brandi/brandichat13.rpy:63
 translate french brandichat13_b51a507a:
@@ -226,7 +226,7 @@ translate french brandichat13_b51a507a:
 translate french brandichat13_8bc6e094:
 
     # fd "Alright, that's it. I'll step down from my soapbox now. It's about time for bed anyway."
-    fd "Bon, ça suffit. Je descends de ma tribune maintenant. Il est de toute façon l'heure d'aller me coucher."
+    fd "Bon, allez. Je descends de ma tribune maintenant. De toute façon c'est l'heure d'aller me coucher."
 
 # game/Scenes/Brandi/brandichat13.rpy:65
 translate french brandichat13_ef10a2a5:
@@ -250,15 +250,15 @@ translate french brandichat13_a914fe25:
 translate french brandichat13_31d20b9f:
 
     # "With that, she closes the stream."
-    "Sur ces mots, elle met fin au live."
+    "Sur ces mots, elle met fin au stream."
 
 translate french strings:
 
     # game/Scenes/Brandi/brandichat13.rpy:1
     old "Check out her live stream from your bedroom laptop in the evening or at night."
-    new "Regardez son live depuis l'ordi de votre chambre, en fin d'après-midi ou en soirée."
+    new "Regardez son stream depuis l'ordi de votre chambre, en fin d'après-midi ou en soirée."
 
     # game/Scenes/Brandi/brandichat13.rpy:2
     old "This scene will be available a few days after the last Brandi Chat scene."
-    new "Cette scène sera disponible quelques jours après la dernière scène de Brandi Chat."
+    new "Cette scène sera disponible quelques jours après la précédente scène avec le Brandi Chat."
 
