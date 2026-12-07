@@ -40,13 +40,13 @@ translate french cafechat1_7261b066:
 translate french cafechat1_d7a053d7:
 
     # pc "Hey, I just thought I'd come over and say hi. Can I get you a coffee or anything?"
-    pc "Salut, je voulais juste venir te dire bonjour. Je peux t’offrir un café ou autre chose ?"
+    pc "Salut, je voulais juste venir vous saluer. Je peux vous offrir un café ou autre chose ?"
 
 # game/Scenes/CafeChats/cafechat1.rpy:15
 translate french cafechat1_f288acdf:
 
     # "Woman" "Oh no, I'm sorry, I didn't mean to send you any signals."
-    "Woman" "Oh non, désolée, je ne voulais pas te donner de faux espoirs."
+    "Woman" "Oh non, désolée, j'étais pas en train de vous draguer."
 
 # game/Scenes/CafeChats/cafechat1.rpy:16
 translate french cafechat1_706c714c:
@@ -64,13 +64,13 @@ translate french cafechat1_18e49522:
 translate french cafechat1_2974e88a:
 
     # pc "Not even for just a few minutes."
-    pc "Même pas juste pour quelques minutes."
+    pc "Même pas juste pour quelques minutes ?"
 
 # game/Scenes/CafeChats/cafechat1.rpy:19
 translate french cafechat1_448eb64d:
 
     # "Woman" "I'm actually here with somebody."
-    "Woman" "En fait, je suis ici avec quelqu’un."
+    "Woman" "En fait, je suis venue avec quelqu’un."
 
 # game/Scenes/CafeChats/cafechat1.rpy:20
 translate french cafechat1_1f34339e:
@@ -106,7 +106,7 @@ translate french cafechat1_84475cd1:
 translate french cafechat1_9c8103c3:
 
     # "I leave the café and head to class."
-    "Je quitte le café et me dirige vers la salle de cours."
+    "Je quitte le café et me dirige vers mon cours."
 
 # game/Scenes/CafeChats/cafechat1.rpy:38
 translate french cafechat1_f5c89a33:
