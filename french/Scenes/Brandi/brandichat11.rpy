@@ -4,7 +4,7 @@
 translate french brandichat11_12a15b04:
 
     # "I wonder if Brandi is streaming right now. I open up the Kitch website and see her stream on the front page."
-    "Je me demande si Brandi est en direct en ce moment. J'ouvre le site de Kitch et je vois son stream en page d'accueil."
+    "Je me demande si Brandi est en train de streamer. J'ouvre le site de Kitch et je vois son stream en page d'accueil."
 
 # game/Scenes/Brandi/brandichat11.rpy:16
 translate french brandichat11_10721f64:
