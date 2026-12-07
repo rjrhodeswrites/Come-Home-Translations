@@ -4,13 +4,13 @@
 translate french brandichat12_12a15b04:
 
     # "I wonder if Brandi is streaming right now. I open up the Kitch website and see her stream on the front page."
-    "Je me demande si Brandi est en train de streamer en ce moment. J'ouvre le site web de Kitch et je vois son stream en première page."
+    "Je me demande si Brandi est en train de streamer. J'ouvre le site de Kitch et je vois son stream en page d'accueil."
 
 # game/Scenes/Brandi/brandichat12.rpy:16
 translate french brandichat12_10721f64:
 
     # "She's already in the middle of a conversation when I load up the stream."
-    "Elle est déjà en pleine conversation quand je charge le stream."
+    "Elle est déjà en pleine conversation quand j'ouvre le stream."
 
 # game/Scenes/Brandi/brandichat12.rpy:17
 translate french brandichat12_0d5069a3:
@@ -22,13 +22,13 @@ translate french brandichat12_0d5069a3:
 translate french brandichat12_bc7b380e:
 
     # fd "Turn on some music and cook something simple."
-    fd "Mettre un peu de musique et cuisiner quelque chose de simple."
+    fd "Mettre un peu de musique, cuisiner quelque chose de simple."
 
 # game/Scenes/Brandi/brandichat12.rpy:19
 translate french brandichat12_594b61b1:
 
     # fd "But then when it's time to sit down to eat, I occasionally get a little lonely."
-    fd "Mais ensuite, quand vient le moment de s'asseoir pour manger, je me sens parfois un peu seule."
+    fd "Mais ensuite, quand vient le moment de s'asseoir pour manger, parfois je me sens un peu seule."
 
 # game/Scenes/Brandi/brandichat12.rpy:20
 translate french brandichat12_06cd920a:
@@ -40,7 +40,7 @@ translate french brandichat12_06cd920a:
 translate french brandichat12_f1f43ed7:
 
     # fd "Oh gods, guys, these tacos are so good."
-    fd "Oh mon Dieu, les gars, ces tacos sont trop bons."
+    fd "Oh mon dieu, les amis, ces tacos sont trop bons."
 
 # game/Scenes/Brandi/brandichat12.rpy:24
 translate french brandichat12_fd1394fc:
@@ -52,7 +52,7 @@ translate french brandichat12_fd1394fc:
 translate french brandichat12_0dfc4900:
 
     # fd "Friggin delicious."
-    fd "C’est sacrément délicieux."
+    fd "C’est putain de délicieux."
 
 # game/Scenes/Brandi/brandichat12.rpy:28
 translate french brandichat12_7182f3c3:
@@ -64,7 +64,7 @@ translate french brandichat12_7182f3c3:
 translate french brandichat12_c8a8620f:
 
     # fd "I don't usually respond to negativity in the chat, but I want to say that food gatekeeping is one of my pet peeves."
-    fd "D’habitude, je ne réponds pas aux commentaires négatifs dans le chat, mais je tiens à dire que le « food gatekeeping » (le fait de juger ce que les autres mangent) est l’une de mes bêtes noires."
+    fd "D’habitude, je ne réponds pas aux commentaires négatifs dans le chat, mais je tiens à dire que l'élitisme sur la bouffe, ça me fiche en rogne."
 
 # game/Scenes/Brandi/brandichat12.rpy:31
 translate french brandichat12_d41d8cd9:
@@ -76,7 +76,7 @@ translate french brandichat12_d41d8cd9:
 translate french brandichat12_780b1a4b:
 
     # fd "Why do you care what I put in my taco? It's my friggin taco!"
-    fd "Pourquoi vous souciez-vous de ce que je mets dans mon taco ? C'est mon foutu taco !"
+    fd "Pourquoi vous vous souciez de ce que je mets dans mon taco ? C'est mon taco, et c'est tout !"
 
 # game/Scenes/Brandi/brandichat12.rpy:33
 translate french brandichat12_0f596c04:
@@ -106,7 +106,7 @@ translate french brandichat12_4d361cba:
 translate french brandichat12_b9ae8b54:
 
     # fd "I enjoyed chatting with some of you all too. Thanks for joining me."
-    fd "J'ai aussi apprécié discuter avec certains d'entre vous. Merci de m'avoir rejointe."
+    fd "J'ai aussi aimé discuter avec certains d'entre vous. Merci de m'avoir rejointe."
 
 # game/Scenes/Brandi/brandichat12.rpy:40
 translate french brandichat12_58f2fe35:
