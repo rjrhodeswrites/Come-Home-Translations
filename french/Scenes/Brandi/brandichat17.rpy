@@ -10,7 +10,7 @@ translate french brandichat17_d7345d86:
 translate french brandichat17_9a665f25:
 
     # fd "I'm about to raise the buy-in guys. Be sure to get in if you want to watch me finger myself until I cum."
-    fd "Je vais augmenter la mise, les gars. Assurez-vous d’être dans le coup si vous voulez me regarder me doigter jusqu’à ce que je jouisse."
+    fd "Je vais monter le prix. Assurez-vous de participer si vous voulez me regarder me doigter jusqu’à ce que je jouisse."
 
 # game/Scenes/Brandi/brandichat17.rpy:20
 translate french brandichat17_29a432e0:
@@ -22,13 +22,13 @@ translate french brandichat17_29a432e0:
 translate french brandichat17_160a04e0:
 
     # fd "You don't have to pay. Boyfriend privileges."
-    fd "Tu n’as pas besoin de payer. Privilèges de petit ami."
+    fd "T’as pas besoin de payer. Mon petit ami a ses privilèges."
 
 # game/Scenes/Brandi/brandichat17.rpy:24
 translate french brandichat17_124efb4b:
 
     # fd "Let's get these things out of the way."
-    fd "Finissons-en avec tout ça."
+    fd "Enlevons un peu tous ces trucs."
 
 # game/Scenes/Brandi/brandichat17.rpy:25
 translate french brandichat17_58797288:
@@ -40,13 +40,13 @@ translate french brandichat17_58797288:
 translate french brandichat17_95b86aad:
 
     # fd "Thinking about all of you out there watching me gets me that way."
-    fd "C'est le fait de penser à vous tous qui me regardez qui me fait cet effet-là."
+    fd "C'est de penser à vous tous qui me regardez qui me fait cet effet."
 
 # game/Scenes/Brandi/brandichat17.rpy:29
 translate french brandichat17_d11ad8c7:
 
     # fd "I see some people asking if I shave."
-    fd "Je vois que certains me demandent si je me rase."
+    fd "Je vois que certains se demandent si je me rase."
 
 # game/Scenes/Brandi/brandichat17.rpy:30
 translate french brandichat17_9128e1e3:
@@ -58,19 +58,19 @@ translate french brandichat17_9128e1e3:
 translate french brandichat17_39133fda:
 
     # fd "Here, I'll move you a little closer so you can see better."
-    fd "Tiens, je vais me rapprocher un peu pour que tu voies mieux."
+    fd "Tiens, je vais me rapprocher un peu pour que vous voyiez mieux."
 
 # game/Scenes/Brandi/brandichat17.rpy:34
 translate french brandichat17_4fc44e46:
 
     # fd "See. All smooth."
-    fd "Tu vois. Tout lisse."
+    fd "Vous voyez. Tout lisse."
 
 # game/Scenes/Brandi/brandichat17.rpy:35
 translate french brandichat17_a1ccc8ba:
 
     # fd "Do you like it?"
-    fd "Tu aimes ça ?"
+    fd "Vous aimez ça ?"
 
 # game/Scenes/Brandi/brandichat17.rpy:36
 translate french brandichat17_dd42e7e7:
@@ -118,7 +118,7 @@ translate french brandichat17_af2b1713:
 translate french brandichat17_17087eb3:
 
     # fd "Your hips slapping against my ass as your cock slams into me over and over."
-    fd "Tes hanches claquent contre mon cul tandis que ta bite me pénètre encore et encore."
+    fd "Tes hanches qui claquent contre mon cul pendant que ta bite me pénètre encore et encore."
 
 # game/Scenes/Brandi/brandichat17.rpy:46
 translate french brandichat17_f23afbe2:
@@ -130,7 +130,7 @@ translate french brandichat17_f23afbe2:
 translate french brandichat17_bbbcc298:
 
     # fd "I'm getting close to cumming guys."
-    fd "Je vais bientôt jouir, les gars."
+    fd "Je vais bientôt jouir, tout le monde."
 
 # game/Scenes/Brandi/brandichat17.rpy:48
 translate french brandichat17_99fbc0d3:
@@ -160,7 +160,7 @@ translate french brandichat17_b0cc4966:
 translate french brandichat17_677bb264:
 
     # fd "Oh gods, it feels so good."
-    fd "Oh mon Dieu, c'est tellement bon."
+    fd "Oh mon dieu, c'est tellement bon."
 
 # game/Scenes/Brandi/brandichat17.rpy:57
 translate french brandichat17_a97373f2:
@@ -172,13 +172,13 @@ translate french brandichat17_a97373f2:
 translate french brandichat17_67806e87:
 
     # fd "I bet you wish you could taste my pussy juices. So sweet and yummy."
-    fd "Je parie que tu aimerais goûter le jus de ma chatte. C'est si doux et délicieux."
+    fd "Je parie que vous avez envie goûter le jus de ma chatte. Il est délicieux."
 
 # game/Scenes/Brandi/brandichat17.rpy:61
 translate french brandichat17_7a4a73ba:
 
     # fd "Damn, guys, now I'm exhausted."
-    fd "Merde, les gars, maintenant je suis épuisée."
+    fd "Pfou, maintenant je suis essoufflée."
 
 # game/Scenes/Brandi/brandichat17.rpy:62
 translate french brandichat17_647d1db7:
@@ -196,7 +196,7 @@ translate french brandichat17_7ba686a7:
 translate french brandichat17_bd4d2a73:
 
     # fd "Love you guys! See you next time!"
-    fd "Je vous aime les gars ! À la prochaine !"
+    fd "Je vous aime tout le monde ! À la prochaine !"
 
 # game/Scenes/Brandi/brandichat17.rpy:68
 translate french brandichat17_af78d19e:
