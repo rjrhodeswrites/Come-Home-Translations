@@ -256,7 +256,7 @@ translate french strings:
 
     # game/Scenes/Brandi/brandichat13.rpy:1
     old "Check out her live stream from your bedroom laptop in the evening or at night."
-    new "Regardez son stream depuis l'ordi de votre chambre, en fin d'après-midi ou en soirée."
+    new "Regarde son stream depuis l'ordi de votre chambre, en fin d'après-midi ou en soirée."
 
     # game/Scenes/Brandi/brandichat13.rpy:2
     old "This scene will be available a few days after the last Brandi Chat scene."
